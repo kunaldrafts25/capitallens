@@ -1,6 +1,6 @@
 # CapitalLens — API & Domain Contracts
 
-**Version**: `1.0.0` (Phase 1 Contract Baseline)  
+**Version**: `1.1.0` (Phase 1 Contract Baseline — Complete Specification)  
 **Product**: CapitalLens — *Intelligent Capital Budgeting and Investment Decision Support*  
 **Academic Context**: MAHE MBA Finance (Sem 4, MBO649 Capstone Project, Track 2B), Student: Sweta Kumari  
 **Base URL**: `/api/v1`
@@ -13,10 +13,11 @@ This document is the single source of truth shared by `backend/` (FastAPI + Pyda
 
 ### 1.1 Monetary Values
 - **Internal & Wire Units**: Base currency units as `float` / JSON `number` (e.g., `2500000.0` for ₹25,00,000). Never store or transmit amounts pre-scaled in thousands, lakhs, or millions.
-- **Default Currency**: `"INR"` (`₹`). Secondary display currencies (if added later in Settings) must still declare `currency: "INR" | "USD" | "EUR" | "GBP"`.
+- **Default Currency**: `"INR"` (`₹`). Secondary display currencies must still declare `currency: "INR" | "USD" | "EUR" | "GBP"`.
 - **Sign Convention**:
   - Year 0 investment outlays in cash flow schedules are **negative** (`-2500000.0`).
   - Input field `initial_outlay` on project assumptions is stored as a **positive magnitude** (`2500000.0`) and converted to `-initial_outlay` at `period = 0`.
+  - Optional Year 0 breakdown fields (`software_license_cost`, `infrastructure_cost`, `implementation_cost`, `training_cost`) are informational/UI breakdown fields; `initial_outlay` remains the canonical Year 0 CapEx total (never double-counted on top of `initial_outlay`).
   - Negative INR currency display places the minus sign before the symbol: `-₹6,97,611.90`.
 - **Indian Numbering Format**: Use `en-IN` grouping (`₹25,00,000.00`, `₹2,03,582.15`).
 
@@ -25,6 +26,7 @@ This document is the single source of truth shared by `backend/` (FastAPI + Pyda
   - `12%` hurdle rate → `0.12`
   - `15.238237%` IRR → `0.15238237`
   - `25%` tax rate → `0.25`
+  - `100%` savings realization → `1.0`
   - `50%` ROI → `0.50`
 - **UI Input Rule**: UI percentage fields may render `12` with a `%` adornment, but must convert `value / 100` before API mutation and `value * 100` when hydrating from API responses.
 - **Profitability Index (PI)**: Ratio `> 0` (not percentage):
@@ -34,11 +36,15 @@ This document is the single source of truth shared by `backend/` (FastAPI + Pyda
   - `total_roi = (sum(CF_1..N) - abs(CF_0)) / abs(CF_0)` (decimal, e.g., `0.50`)
   - `annualized_roi = total_roi / horizon_years` (decimal, e.g., `0.10`)
 
-### 1.3 Time & Payback
+### 1.3 Time, Implementation Delay & Price Basis Rules
 - `horizon_years`: integer `>= 1` (canonical default `5`).
 - Cash flow array always contains `horizon_years + 1` rows indexed `period = 0, 1, ..., horizon_years`.
+- `implementation_delay_months`: integer `0..24` (default `0`). When `> 0`, recurring annual operating savings and revenue begin after the delay; active operating fraction in year `t >= 1` is `max(0.0, min(12.0, 12.0 * t - implementation_delay_months)) / 12.0` (while `operating_cost` runs full or prorated consistently by Mode B policy, clearly disclosed in `CashFlowPeriodRow`).
+- `price_basis`: `"nominal" | "real"` (default `"nominal"`).
+  - `"nominal"`: recurring cash flows escalate using `revenue_growth_rate` / `cost_inflation_rate` and are discounted at nominal `discount_rate`.
+  - `"real"`: recurring cash flows remain in real constant terms and are discounted using the Fisher real rate `((1 + discount_rate) / (1 + inflation_rate)) - 1`.
 - `simple_payback_years` and `discounted_payback_years`: fractional years as `float | null`. Returns `null` if cumulative cash flow / cumulative PV never recovers the initial outlay within `horizon_years`.
-- Note on Payback with Non-Conventional Flows: Simple and discounted payback record the **first** crossing to `>= 0` after initial outlay (or `null` if Year 0 is already positive / non-investing without recovery meaning).
+- Non-Conventional Payback Note: Simple and discounted payback record the **first** crossing to `>= 0` after initial outlay (or `null` if Year 0 is non-negative).
 
 ### 1.4 Null / Non-Finite JSON Safety
 - JSON responses **MUST NEVER** emit `NaN`, `Infinity`, or `-Infinity`.
@@ -79,6 +85,7 @@ All engines, tests, seed records, research scripts, and Excel formulas must matc
 export type CurrencyCode = "INR" | "USD" | "EUR" | "GBP";
 export type CashFlowMode = "mode_a_direct" | "mode_b_detailed_fcf";
 export type DepreciationMethod = "straight_line" | "wdv";
+export type PriceBasis = "nominal" | "real";
 export type IrrStatus =
   | "single_root"
   | "multiple_roots"
@@ -86,11 +93,19 @@ export type IrrStatus =
   | "all_zero"
   | "negative_irr";
 export type DistributionType = "uniform" | "triangular" | "normal" | "lognormal";
+export type CorrelationMode = "independent" | "correlated";
 export type DecisionVerdict =
   | "APPROVE"
   | "CONDITIONAL_APPROVE"
+  | "FINANCIAL_BREAKEVEN"
   | "REJECT"
   | "DEFER_FOR_REVIEW";
+export type DecisionStatusLabel =
+  | "Financially Viable"
+  | "Conditionally Viable with Risk Concerns"
+  | "Financial Break-Even"
+  | "Financially Unviable"
+  | "Insufficient Information";
 ```
 
 ### 3.2 Project & Assumptions DTOs
@@ -102,24 +117,42 @@ export interface YearOverride {
   capex_outflow?: number | null;
   delta_working_capital?: number | null;
   one_off_adjustment?: number | null;
+  direct_net_cash_flow?: number | null; // Mode A Direct arbitrary CF override (e.g. negative, zero, multi-sign)
 }
 
 export interface ProjectAssumptions {
   mode: CashFlowMode;
   currency: CurrencyCode;
   horizon_years: number; // integer >= 1
-  initial_outlay: number; // >= 0 (mapped to Year 0 capex_outflow)
+  initial_outlay: number; // >= 0 (canonical Year 0 CapEx total -> -initial_outlay)
   one_time_implementation_cost_y0: number; // >= 0
+
+  // Year 0 CapEx breakdown (informational component split; initial_outlay remains canonical total)
+  software_license_cost: number; // >= 0, default 0.0
+  infrastructure_cost: number; // >= 0, default 0.0
+  implementation_cost: number; // >= 0, default 0.0
+  training_cost: number; // >= 0, default 0.0
+
   discount_rate: number; // decimal, e.g. 0.12
   reinvestment_rate?: number | null; // defaults to discount_rate for MIRR
   finance_rate?: number | null; // defaults to discount_rate for MIRR
 
-  // Mode A Direct parameters
+  // Mode A Direct & shared recurring benefit/cost parameters
   annual_gross_savings: number;
   annual_operating_cost: number;
   residual_value: number;
 
-  // Mode B Detailed FCF parameters (ignored in Mode A)
+  // Mode B Detailed FCF parameters (ignored in Mode A Direct)
+  additional_annual_revenue: number; // default 0.0
+  savings_realization_pct: number; // decimal, default 1.0 (100% realization)
+  implementation_delay_months: number; // integer 0..24, default 0
+  replacement_capex_year?: number | null; // optional 1..horizon_years
+  replacement_capex_amount: number; // >= 0, default 0.0
+  initial_working_capital: number; // >= 0, default 0.0
+  allow_negative_tax_shield: boolean; // default false
+  price_basis: PriceBasis; // default "nominal"
+  inflation_rate: number; // decimal, default 0.0
+
   revenue_growth_rate: number; // decimal, default 0.0
   cost_inflation_rate: number; // decimal, default 0.0
   tax_rate: number; // decimal [0, 1], default 0.25
@@ -157,18 +190,18 @@ export interface ProjectResponse extends ProjectCreate {
 export interface CashFlowPeriodRow {
   period: number; // 0..horizon_years
   label: string; // "Year 0", "Year 1", ...
-  gross_benefit: number;
+  gross_benefit: number; // gross savings * realization * delay + additional_annual_revenue
   operating_cost: number;
   ebitda: number;
   depreciation: number;
   ebit: number;
-  tax: number;
+  tax: number; // max(0, ebit * tax_rate) unless allow_negative_tax_shield === true
   nopat: number;
-  capex_outflow: number; // positive number representing cash spent
+  capex_outflow: number; // positive number representing cash spent (Y0 initial_outlay + replacement_capex)
   delta_working_capital: number; // +ve = cash outflow (NWC build), -ve = cash inflow (NWC release)
   terminal_value: number; // after-tax residual / salvage inflow
-  net_cash_flow: number; // nopat + depreciation - capex_outflow - delta_working_capital + terminal_value (Mode A: gross_benefit - operating_cost - capex_outflow + terminal_value)
-  discount_factor: number; // 1 / (1 + discount_rate)^period
+  net_cash_flow: number; // final signed cash flow (Mode A override if direct_net_cash_flow set)
+  discount_factor: number; // 1 / (1 + effective_discount_rate)^period
   present_value: number; // net_cash_flow * discount_factor
   cumulative_cash_flow: number;
   cumulative_present_value: number;
@@ -196,8 +229,8 @@ export interface ValuationSummary {
 }
 
 export interface ValuationResult extends ValuationSummary {
-  pv_of_inflows: number; // sum of PV of positive cash flows (or t >= 1 inflows)
-  pv_of_outflows: number; // positive magnitude of PV of outflows (e.g. initial outlay)
+  pv_of_inflows: number; // sum of PV of positive cash flows (t >= 1 inflows)
+  pv_of_outflows: number; // positive magnitude of PV of outflows
   irr_roots: number[]; // all real roots in (-1, +inf) sorted ascending
   sign_changes_count: number;
   irr_warning: string | null;
@@ -209,8 +242,8 @@ export interface ValuationResult extends ValuationSummary {
 ```
 
 **IRR Policy**:
-- When `sign_changes_count == 0` or no real root exists in `(-1.0, 100.0)`: `irr_status = "no_real_root"`, `irr = null`, `irr_roots = []`.
 - When all cash flows are `0`: `irr_status = "all_zero"`, `irr = null`, `irr_roots = []`.
+- When `sign_changes_count == 0` or no real root exists in `(-1.0, 100.0)`: `irr_status = "no_real_root"`, `irr = null`, `irr_roots = []`.
 - When `len(irr_roots) > 1`: `irr_status = "multiple_roots"`, `irr = null` (so ambiguous IRR is never presented as unique truth), `irr_roots = [...]`, `irr_warning = "Multiple real IRRs detected..."`.
 - When `len(irr_roots) == 1` and `irr_roots[0] < 0`: `irr_status = "negative_irr"`, `irr = irr_roots[0]`.
 - When `len(irr_roots) == 1` and `irr_roots[0] >= 0`: `irr_status = "single_root"`, `irr = irr_roots[0]`.
@@ -275,7 +308,8 @@ export type SensitivityVariableKey =
   | "initial_outlay"
   | "discount_rate"
   | "residual_value"
-  | "horizon_years";
+  | "horizon_years"
+  | "savings_realization_pct";
 
 export interface TornadoItem {
   variable_key: SensitivityVariableKey;
@@ -316,15 +350,21 @@ export interface BreakEvenItem {
 }
 ```
 
+`POST /projects/{project_id}/breakeven` computes all 5 required break-even drivers (`annual_gross_savings`, `initial_outlay`, `annual_operating_cost`, `discount_rate`, `savings_realization_pct`).
+
 ### 3.8 Monte Carlo Simulation DTOs
 ```ts
+export type MonteCarloVariableKey =
+  | "annual_gross_savings"
+  | "annual_operating_cost"
+  | "initial_outlay"
+  | "discount_rate"
+  | "residual_value"
+  | "revenue_growth_rate"
+  | "implementation_delay_months";
+
 export interface DistributionSpec {
-  variable_key:
-    | "annual_gross_savings"
-    | "annual_operating_cost"
-    | "initial_outlay"
-    | "discount_rate"
-    | "residual_value";
+  variable_key: MonteCarloVariableKey;
   distribution: DistributionType;
   params: {
     min?: number;
@@ -340,6 +380,7 @@ export interface MonteCarloRequest {
   seed: number; // default 42
   bins: number; // default 30
   distributions: DistributionSpec[];
+  correlation_matrix?: number[][] | null; // optional KxK symmetric PSD matrix with unit diagonal
 }
 
 export interface MonteCarloResponse {
@@ -347,6 +388,8 @@ export interface MonteCarloResponse {
   iterations: number;
   seed: number;
   hurdle_rate: number;
+  correlation_mode: CorrelationMode; // "independent" | "correlated"
+  disclaimer: string;
   mean_npv: number;
   median_npv: number;
   std_npv: number;
@@ -378,16 +421,16 @@ export interface MonteCarloResponse {
 }
 ```
 
-### 3.9 IRR Limitations Laboratory DTOs
+### 3.9 IRR Limitations Laboratory DTOs (7 Mandatory Cases)
 ```ts
 export type IrrLabCaseId =
-  | "scale_disparity"
-  | "timing_crossover"
   | "multiple_roots"
   | "no_real_irr"
+  | "scale_disparity"
+  | "timing_crossover"
   | "reinvestment_assumption"
-  | "borrowing_vs_investing"
-  | "negative_and_zero_boundary";
+  | "negative_irr"
+  | "npv_irr_ranking_conflict";
 
 export interface IrrLabOptionResult {
   label: string;
@@ -402,14 +445,32 @@ export interface IrrLabCaseResult {
   discount_rate: number;
   options: IrrLabOptionResult[];
   crossover_rate: number | null;
+  incremental_cash_flows?: number[] | null;
+  incremental_valuation?: ValuationResult | null;
   naive_irr_choice: string;
   npv_recommended_choice: string;
   explanation: string;
 }
 ```
 
+Mandatory canonical test cases covered by `GET /irr-lab/cases`:
+1. `multiple_roots`: `[-100, +230, -132]` (roots `10%` and `20%`, 2 sign changes)
+2. `no_real_irr`: Non-conventional / all-positive stream with no real IRR in `(-1, +inf)`
+3. `scale_disparity`: `₹1,00,000 → ₹1,40,000` (40% IRR, lower NPV) vs `₹10,00,000 → ₹13,00,000` (30% IRR, higher NPV) at `10%` hurdle
+4. `timing_crossover`: Early vs back-loaded cash flows demonstrating Fisher intersection crossover rate
+5. `reinvestment_assumption`: High IRR project distorted by implicit IRR reinvestment vs realistic corporate hurdle MIRR
+6. `negative_irr`: Total undiscounted inflows `<` initial outlay yielding negative IRR `< 0`
+7. `npv_irr_ranking_conflict`: Mutually exclusive Option A vs Option B ranking conflict resolved via NPV and incremental cash flow `(B - A)` evaluation
+
 ### 3.10 Explainable Decision Engine DTOs
 ```ts
+export interface DecisionPreferences {
+  max_payback_years?: number | null; // defaults to min(4.0, horizon_years) or project horizon
+  max_negative_npv_prob?: number | null; // decimal [0, 1], default 0.25
+  npv_breakeven_tolerance?: number | null; // INR tolerance around 0, default 10000.0
+  min_pi?: number | null; // default 1.0
+}
+
 export interface DecisionCriterion {
   key: string;
   label: string;
@@ -424,14 +485,25 @@ export interface DecisionCriterion {
 export interface DecisionRecommendation {
   project_id: string;
   verdict: DecisionVerdict;
+  status_label: DecisionStatusLabel;
   confidence_score: number; // 0..100
   headline: string;
   executive_rationale: string;
   criteria: DecisionCriterion[];
+  contradictory_indicators: string[];
+  assumptions_impacting_decision: string[];
   key_risks: string[];
   recommended_actions: string[];
+  disclaimer: string;
 }
 ```
+
+**Verdict ↔ Status Label Mapping**:
+- `"APPROVE"` ↔ `"Financially Viable"`
+- `"CONDITIONAL_APPROVE"` ↔ `"Conditionally Viable with Risk Concerns"`
+- `"FINANCIAL_BREAKEVEN"` ↔ `"Financial Break-Even"` (when `abs(npv) <= npv_breakeven_tolerance`)
+- `"REJECT"` ↔ `"Financially Unviable"`
+- `"DEFER_FOR_REVIEW"` ↔ `"Insufficient Information"`
 
 ---
 
@@ -446,7 +518,10 @@ export interface DecisionRecommendation {
 | Projects | `PATCH /projects/{project_id}` | Update metadata or assumptions & recalculate |
 | Projects | `DELETE /projects/{project_id}` | Delete non-locked project |
 | Projects | `POST /projects/{project_id}/clone` | Clone project for side-by-side comparison |
-| Projects | `POST /projects/seed-benchmark` | Ensure/restore canonical benchmark project |
+| Projects | `POST /projects/seed-benchmark` | Upsert/restore the 3 canonical hypothetical benchmark projects (Simplified Benchmark, Detailed Mode B, Alternative Comparison Option) without deleting user-created projects |
+| Import | `POST /projects/{project_id}/import-cashflows` | Multipart CSV/XLSX import (max 2 MB, safe parsing & formula-injection guard) updating `annual_overrides` & recalculating |
+| Import | `GET /projects/templates/cashflows.csv` | Download clean CSV cash flow import template |
+| Import | `GET /projects/templates/cashflows.xlsx` | Download clean XLSX cash flow import template |
 | Valuation | `POST /valuation/evaluate` | Stateless preview valuation from `ProjectAssumptions` |
 | Valuation | `POST /projects/{project_id}/evaluate` | Recompute & persist valuation snapshot |
 | WACC | `POST /wacc/calculate` | Stateless CAPM & WACC calculator |
@@ -456,13 +531,14 @@ export interface DecisionRecommendation {
 | Scenarios | `PUT /projects/{project_id}/scenarios` | Replace/update project scenarios & recalculate |
 | Sensitivity | `POST /projects/{project_id}/sensitivity/tornado` | 1-variable tornado sensitivity (`±pct` or explicit bounds) |
 | Sensitivity | `POST /projects/{project_id}/sensitivity/two-way` | 2-variable NPV/IRR heatmap matrix |
-| Break-Even | `POST /projects/{project_id}/breakeven` | Exact root-solved NPV=0 break-even values |
-| Monte Carlo | `POST /projects/{project_id}/monte-carlo` | Run seeded simulation (`1000/5000/10000`) & store summary |
+| Break-Even | `POST /projects/{project_id}/breakeven` | Exact root-solved NPV=0 break-even values (all 5 drivers) |
+| Monte Carlo | `POST /projects/{project_id}/monte-carlo` | Run seeded simulation (`1000/5000/10000`, independent or correlated) & store summary |
 | Monte Carlo | `GET /projects/{project_id}/monte-carlo/latest` | Retrieve most recent Monte Carlo run |
 | IRR Lab | `GET /irr-lab/cases` | Evaluate all 7 canonical IRR limitation cases |
 | IRR Lab | `POST /irr-lab/evaluate` | Evaluate custom cash flows in the IRR Laboratory |
 | Compare | `POST /projects/compare` | Side-by-side multi-project comparison matrix |
-| Decision | `GET /projects/{project_id}/decision` | Explainable verdict, scorecard, risks, actions |
+| Decision | `GET /projects/{project_id}/decision` | Explainable verdict, scorecard, contradictions, risks, actions (default preferences) |
+| Decision | `POST /projects/{project_id}/decision` | Explainable decision evaluation with custom `DecisionPreferences` |
 | Research | `GET /research/summary` | Read verified research benchmark & metadata |
 | Exports | `GET /projects/{project_id}/export/json` | Full structured JSON dossier download |
 | Exports | `GET /projects/{project_id}/export/csv` | Cash flow & valuation summary CSV download |
@@ -471,7 +547,7 @@ export interface DecisionRecommendation {
 
 ---
 
-## 5. Standard Error Envelope
+## 5. Standard Error Envelope & Upload Safety
 
 All `4xx` / `5xx` responses return:
 ```json
@@ -485,3 +561,9 @@ All `4xx` / `5xx` responses return:
   }
 }
 ```
+
+### CSV / XLSX Import Security Guardrails (`POST /projects/{project_id}/import-cashflows`)
+- Maximum upload size: `2 * 1024 * 1024` bytes (`2 MB`); return `413` / `400` if exceeded.
+- Accepted extensions & content types: `.csv`, `.xlsx`.
+- Formula-injection sanitization: string cells starting with `=`, `+`, `-`, `@`, `\t`, or `\r` are rejected or neutralized before persistence (numeric fields parsed strictly as finite floats).
+- Duplicate or out-of-range `period` rows (`< 0` or `> horizon_years`) return `422` validation errors with exact row/field details.
