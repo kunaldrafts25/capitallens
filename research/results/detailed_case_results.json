@@ -1,0 +1,322 @@
+{
+  "case_id": "detailed_mode_b_enterprise",
+  "is_hypothetical": true,
+  "organization_label": "Hypothetical Financial Services Organization",
+  "disclaimer": "All figures, workflows, cash flow schedules, and parameters represent a hypothetical financial services pricing operations automation case study developed strictly for academic evaluation. No real-world confidential corporate or HSBC data is used or claimed.",
+  "rationale": {
+    "year_0_capex_breakdown": "Sum of software_license_cost (10,50,000), infrastructure_cost (5,00,000), implementation_cost (10,00,000), and training_cost (3,00,000) equals canonical initial_outlay (28,50,000 INR), avoiding double counting.",
+    "savings_vs_capacity": "Gross operational efficiency capacity is 12,00,000 INR/yr, but only 85% (10,20,000 INR/yr) is treated as cash-realizable cost savings; the remaining 15% reflects non-monetizable productivity capacity excluded from cash inflows.",
+    "implementation_delay": "3-month onboarding and parallel-run stabilization reduces Year 1 active operating benefit fraction to 75% ((12 - 3)/12), while recurring AMC/support opex starts from Year 1.",
+    "tax_and_depreciation": "25% corporate tax rate with 5-year straight-line depreciation (5,70,000 INR/yr) on 28,50,000 INR initial capex; negative EBIT does not auto-generate cash refunds (allow_negative_tax_shield = false).",
+    "working_capital_and_terminal": "50,000 INR initial working capital plus 5% incremental working capital intensity on realized benefit, 100% recovered at Year 5 alongside 2,00,000 INR pre-tax salvage value adjusted for capital gain tax over ending book value."
+  },
+  "wacc_reference": {
+    "risk_free_rate": 0.068,
+    "beta": 1.05,
+    "equity_risk_premium": 0.065,
+    "size_or_specific_premium": 0.005,
+    "pre_tax_cost_of_debt": 0.088,
+    "tax_rate": 0.25,
+    "equity_weight": 0.75,
+    "debt_weight": 0.25,
+    "market_value_equity": null,
+    "market_value_debt": null,
+    "project_risk_adjustment": 0.0,
+    "cost_of_equity": 0.14125000000000001,
+    "after_tax_cost_of_debt": 0.066,
+    "wacc": 0.12243750000000002,
+    "recommended_hurdle_rate": 0.12243750000000002,
+    "warnings": []
+  },
+  "valuation": {
+    "discount_rate": 0.12,
+    "npv": 94417.12554166233,
+    "irr": 0.1317124487956894,
+    "irr_status": "single_root",
+    "mirr": 0.12719974712676607,
+    "profitability_index": 1.032557629497125,
+    "simple_payback_years": 3.7977992292770386,
+    "discounted_payback_years": 4.8634748083933985,
+    "total_roi": 0.48464711467241417,
+    "annualized_roi": 0.09692942293448284,
+    "pv_of_inflows": 2994417.125541663,
+    "pv_of_outflows": 2900000.0,
+    "irr_roots": [
+      0.1317124487956894
+    ],
+    "sign_changes_count": 1,
+    "irr_warning": null,
+    "mirr_finance_rate": 0.12,
+    "mirr_reinvestment_rate": 0.12,
+    "npv_profile": [
+      {
+        "rate": 0.0,
+        "npv": 1405476.6325500011
+      },
+      {
+        "rate": 0.01,
+        "npv": 1266080.6570911412
+      },
+      {
+        "rate": 0.02,
+        "npv": 1133285.4622809188
+      },
+      {
+        "rate": 0.03,
+        "npv": 1006700.79977825
+      },
+      {
+        "rate": 0.04,
+        "npv": 885963.5674757254
+      },
+      {
+        "rate": 0.05,
+        "npv": 770735.6576343239
+      },
+      {
+        "rate": 0.06,
+        "npv": 660701.9954555677
+      },
+      {
+        "rate": 0.07,
+        "npv": 555568.7495470145
+      },
+      {
+        "rate": 0.08,
+        "npv": 455061.6977021196
+      },
+      {
+        "rate": 0.09,
+        "npv": 358924.7331560571
+      },
+      {
+        "rate": 0.1,
+        "npv": 266918.49802236585
+      },
+      {
+        "rate": 0.11,
+        "npv": 178819.13198545808
+      },
+      {
+        "rate": 0.12,
+        "npv": 94417.12554166233
+      },
+      {
+        "rate": 0.13,
+        "npv": 13516.268164974637
+      },
+      {
+        "rate": 0.1317124487956894,
+        "npv": 1.3969838619232178e-09
+      },
+      {
+        "rate": 0.14,
+        "npv": -64067.31726122042
+      },
+      {
+        "rate": 0.15,
+        "npv": -138506.06154457433
+      },
+      {
+        "rate": 0.16,
+        "npv": -209961.76484634727
+      },
+      {
+        "rate": 0.17,
+        "npv": -278586.3472494972
+      },
+      {
+        "rate": 0.18,
+        "npv": -344522.539961779
+      },
+      {
+        "rate": 0.19,
+        "npv": -407904.52233337006
+      },
+      {
+        "rate": 0.2,
+        "npv": -468858.5093758027
+      },
+      {
+        "rate": 0.21,
+        "npv": -527503.2940268279
+      },
+      {
+        "rate": 0.22,
+        "npv": -583950.7480087513
+      },
+      {
+        "rate": 0.23,
+        "npv": -638306.2847709255
+      },
+      {
+        "rate": 0.24,
+        "npv": -690669.28768592
+      },
+      {
+        "rate": 0.25,
+        "npv": -741133.5063797752
+      },
+      {
+        "rate": 0.26,
+        "npv": -789787.4238160485
+      },
+      {
+        "rate": 0.27,
+        "npv": -836714.5965182832
+      },
+      {
+        "rate": 0.28,
+        "npv": -881993.9701032126
+      },
+      {
+        "rate": 0.29,
+        "npv": -925700.1721051373
+      },
+      {
+        "rate": 0.3,
+        "npv": -967903.7838984311
+      },
+      {
+        "rate": 0.31,
+        "npv": -1008671.5933680409
+      },
+      {
+        "rate": 0.32,
+        "npv": -1048066.8298355632
+      },
+      {
+        "rate": 0.33,
+        "npv": -1086149.3826194745
+      },
+      {
+        "rate": 0.34,
+        "npv": -1122976.004491023
+      },
+      {
+        "rate": 0.35,
+        "npv": -1158600.5011810309
+      }
+    ],
+    "cash_flows": [
+      {
+        "period": 0,
+        "label": "Year 0",
+        "gross_benefit": 0.0,
+        "operating_cost": 0.0,
+        "ebitda": 0.0,
+        "depreciation": 0.0,
+        "ebit": 0.0,
+        "tax": 0.0,
+        "nopat": 0.0,
+        "capex_outflow": 2850000.0,
+        "delta_working_capital": 50000.0,
+        "terminal_value": 0.0,
+        "net_cash_flow": -2900000.0,
+        "discount_factor": 1.0,
+        "present_value": -2900000.0,
+        "cumulative_cash_flow": -2900000.0,
+        "cumulative_present_value": -2900000.0
+      },
+      {
+        "period": 1,
+        "label": "Year 1",
+        "gross_benefit": 855000.0,
+        "operating_cost": 220000.0,
+        "ebitda": 635000.0,
+        "depreciation": 570000.0,
+        "ebit": 65000.0,
+        "tax": 16250.0,
+        "nopat": 48750.0,
+        "capex_outflow": 0.0,
+        "delta_working_capital": 42750.0,
+        "terminal_value": 0.0,
+        "net_cash_flow": 576000.0,
+        "discount_factor": 0.8928571428571428,
+        "present_value": 514285.71428571426,
+        "cumulative_cash_flow": -2324000.0,
+        "cumulative_present_value": -2385714.285714286
+      },
+      {
+        "period": 2,
+        "label": "Year 2",
+        "gross_benefit": 1185600.0,
+        "operating_cost": 231000.0,
+        "ebitda": 954600.0,
+        "depreciation": 570000.0,
+        "ebit": 384600.0,
+        "tax": 96150.0,
+        "nopat": 288450.0,
+        "capex_outflow": 0.0,
+        "delta_working_capital": 16530.0,
+        "terminal_value": 0.0,
+        "net_cash_flow": 841920.0,
+        "discount_factor": 0.7971938775510203,
+        "present_value": 671173.469387755,
+        "cumulative_cash_flow": -1482080.0,
+        "cumulative_present_value": -1714540.8163265309
+      },
+      {
+        "period": 3,
+        "label": "Year 3",
+        "gross_benefit": 1233024.0000000002,
+        "operating_cost": 242550.0,
+        "ebitda": 990474.0000000002,
+        "depreciation": 620000.0,
+        "ebit": 370474.00000000023,
+        "tax": 92618.50000000006,
+        "nopat": 277855.5000000002,
+        "capex_outflow": 150000.0,
+        "delta_working_capital": 2371.2000000000116,
+        "terminal_value": 0.0,
+        "net_cash_flow": 745484.3000000003,
+        "discount_factor": 0.7117802478134109,
+        "present_value": 530620.9997950073,
+        "cumulative_cash_flow": -736595.6999999997,
+        "cumulative_present_value": -1183919.8165315236
+      },
+      {
+        "period": 4,
+        "label": "Year 4",
+        "gross_benefit": 1282344.9600000002,
+        "operating_cost": 254677.50000000003,
+        "ebitda": 1027667.4600000002,
+        "depreciation": 620000.0,
+        "ebit": 407667.4600000002,
+        "tax": 101916.86500000005,
+        "nopat": 305750.59500000015,
+        "capex_outflow": 0.0,
+        "delta_working_capital": 2466.04800000001,
+        "terminal_value": 0.0,
+        "net_cash_flow": 923284.5470000003,
+        "discount_factor": 0.6355180784048311,
+        "present_value": 586764.0211303151,
+        "cumulative_cash_flow": 186688.84700000053,
+        "cumulative_present_value": -597155.7954012085
+      },
+      {
+        "period": 5,
+        "label": "Year 5",
+        "gross_benefit": 1333638.7584000002,
+        "operating_cost": 267411.37500000006,
+        "ebitda": 1066227.3834000002,
+        "depreciation": 620000.0,
+        "ebit": 446227.38340000017,
+        "tax": 111556.84585000004,
+        "nopat": 334670.5375500001,
+        "capex_outflow": 0.0,
+        "delta_working_capital": -114117.24800000002,
+        "terminal_value": 150000.0,
+        "net_cash_flow": 1218787.7855500001,
+        "discount_factor": 0.5674268557185992,
+        "present_value": 691572.9209428709,
+        "cumulative_cash_flow": 1405476.6325500007,
+        "cumulative_present_value": 94417.12554166245
+      }
+    ],
+    "warnings": [
+      "Implementation delay of 3 month(s) prorates gross benefits (Year 1: 75.0%, Year 2: 100.0%) while fixed annual operating expenses continue full-year.",
+      "Cash flows include negative outflows / CapEx beyond Year 0; standard Year-0 Profitability Index (PV(t>=1)/|CF0|) does not separate later capital outlays."
+    ]
+  }
+}

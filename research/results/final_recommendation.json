@@ -1,0 +1,178 @@
+{
+  "generated_at_utc": "2026-12-06T17:42:02.314592+00:00",
+  "is_hypothetical": true,
+  "academic_context": {
+    "institution": "Manipal Academy of Higher Education (MAHE)",
+    "program": "MBA Finance, Semester 4",
+    "course": "MBO649 \u2014 Capstone Project, Track 2B (Coursera Capstone Project)",
+    "student": "Sweta Kumari",
+    "reference_courses": [
+      "Introduction to Finance: The Basics (University of Illinois Urbana-Champaign \u2014 UIUC)",
+      "Corporate Finance Essentials (IESE Business School, Module 6)"
+    ],
+    "report_title": "Financial Feasibility and Investment Evaluation of Pricing Operations Automation Using NPV and IRR",
+    "submission_format": "Annexure 6"
+  },
+  "organization_label": "Hypothetical Financial Services Organization",
+  "mode_a_benchmark": {
+    "project_id": "benchmark-mode-a",
+    "verdict": "CONDITIONAL_APPROVE",
+    "status_label": "Conditionally Viable with Risk Concerns",
+    "confidence_score": 74.68,
+    "headline": "Conditionally Approve \u2014 Positive NPV (\u20b92,03,582.15) with Risk Concerns",
+    "executive_rationale": "Project generates positive NPV of \u20b92,03,582.15, but triggers risk/governance flags on downside probability threshold.",
+    "criteria": [
+      {
+        "key": "npv_value_creation",
+        "label": "Net Present Value (NPV)",
+        "actual_display": "\u20b92,03,582.15",
+        "threshold_display": "> \u20b910,000.00",
+        "passed": true,
+        "weight": 0.35,
+        "score": 83.4,
+        "rationale": "NPV of \u20b92,03,582.15 at 12.00% hurdle creates discounted economic value."
+      },
+      {
+        "key": "return_vs_hurdle",
+        "label": "Return Spread vs Hurdle (IRR / MIRR)",
+        "actual_display": "IRR 15.24%",
+        "threshold_display": "> 12.00%",
+        "passed": true,
+        "weight": 0.25,
+        "score": 72.95,
+        "rationale": "Unique IRR of 15.24% vs 12.00% hurdle (spread +3.24%)."
+      },
+      {
+        "key": "profitability_index",
+        "label": "Capital Efficiency (Profitability Index)",
+        "actual_display": "1.0814x",
+        "threshold_display": ">= 1.00x",
+        "passed": true,
+        "weight": 0.15,
+        "score": 77.21,
+        "rationale": "Profitability Index is 1.0814x against minimum 1.00x."
+      },
+      {
+        "key": "payback_recovery",
+        "label": "Capital Recovery (Simple Payback)",
+        "actual_display": "3.33 yrs",
+        "threshold_display": "<= 4.00 yrs",
+        "passed": true,
+        "weight": 0.15,
+        "score": 65.83,
+        "rationale": "Simple payback is 3.33 years (policy limit 4.00 years)."
+      },
+      {
+        "key": "downside_risk",
+        "label": "Probabilistic / Scenario Downside Resilience",
+        "actual_display": "P(NPV>0) = 58.0%",
+        "threshold_display": ">= 65.0%",
+        "passed": false,
+        "weight": 0.1,
+        "score": 58.01,
+        "rationale": "Monte Carlo (10000 runs, seed=42): P(NPV > 0) = 58.0%, VaR(5%) = -\u20b95,83,680.85."
+      }
+    ],
+    "contradictory_indicators": [
+      "Simple annualized ROI (10.00%) diverges from time-weighted IRR (15.24%) because simple ROI ignores timing."
+    ],
+    "assumptions_impacting_decision": [
+      "Cash flow methodology: Mode A Direct (pre-tax, excluding depreciation/working capital/inflation).",
+      "Hurdle rate 12.00% across a 5-year horizon with \u20b925,00,000.00 Year 0 outlay.",
+      "Projected Year 1 gross savings of \u20b99,00,000.00 and annual opex of \u20b91,50,000.00."
+    ],
+    "key_risks": [
+      "Narrow Annual Gross Savings margin of safety (6.28%); break-even occurs at \u20b98,43,524.33.",
+      "Narrow Initial Capital Outlay margin of safety (8.14%); break-even occurs at \u20b927,03,582.15.",
+      "Downside 'Pessimistic' scenario yields NPV = -\u20b96,97,611.90 (probability 25.0%).",
+      "5% tail Value-at-Risk (VaR) is -\u20b95,83,680.85; CVaR (Expected Shortfall) is -\u20b97,15,151.62."
+    ],
+    "recommended_actions": [
+      "Establish milestone gates and mitigation controls addressing: downside probability threshold.",
+      "Validate tax, depreciation, and working capital sensitivity in Mode B Detailed FCF."
+    ],
+    "disclaimer": "Evaluated on hypothetical/user-configured case assumptions for academic and decision-support illustration; not real corporate financial data. Deterministic rule-based decision scorecard reflects configured thresholds and supplied cash flow, scenario, and simulation inputs rather than binding fiduciary or investment advice."
+  },
+  "mode_b_detailed": {
+    "project_id": "detailed-mode-b",
+    "verdict": "CONDITIONAL_APPROVE",
+    "status_label": "Conditionally Viable with Risk Concerns",
+    "confidence_score": 66.55,
+    "headline": "Conditionally Approve \u2014 Positive NPV (\u20b994,417.13) with Risk Concerns",
+    "executive_rationale": "Project generates positive NPV of \u20b994,417.13, but triggers risk/governance flags on downside probability threshold.",
+    "criteria": [
+      {
+        "key": "npv_value_creation",
+        "label": "Net Present Value (NPV)",
+        "actual_display": "\u20b994,417.13",
+        "threshold_display": "> \u20b910,000.00",
+        "passed": true,
+        "weight": 0.35,
+        "score": 76.56,
+        "rationale": "NPV of \u20b994,417.13 at 12.00% hurdle creates discounted economic value."
+      },
+      {
+        "key": "return_vs_hurdle",
+        "label": "Return Spread vs Hurdle (IRR / MIRR)",
+        "actual_display": "IRR 13.17%",
+        "threshold_display": "> 12.00%",
+        "passed": true,
+        "weight": 0.25,
+        "score": 64.68,
+        "rationale": "Unique IRR of 13.17% vs 12.00% hurdle (spread +1.17%)."
+      },
+      {
+        "key": "profitability_index",
+        "label": "Capital Efficiency (Profitability Index)",
+        "actual_display": "1.0326x",
+        "threshold_display": ">= 1.00x",
+        "passed": true,
+        "weight": 0.15,
+        "score": 69.88,
+        "rationale": "Profitability Index is 1.0326x against minimum 1.00x."
+      },
+      {
+        "key": "payback_recovery",
+        "label": "Capital Recovery (Simple Payback)",
+        "actual_display": "3.80 yrs",
+        "threshold_display": "<= 4.00 yrs",
+        "passed": true,
+        "weight": 0.15,
+        "score": 61.77,
+        "rationale": "Simple payback is 3.80 years (policy limit 4.00 years)."
+      },
+      {
+        "key": "downside_risk",
+        "label": "Probabilistic / Scenario Downside Resilience",
+        "actual_display": "P(NPV>0) = 38.4%",
+        "threshold_display": ">= 65.0%",
+        "passed": false,
+        "weight": 0.1,
+        "score": 38.37,
+        "rationale": "Monte Carlo (10000 runs, seed=42): P(NPV > 0) = 38.4%, VaR(5%) = -\u20b96,97,187.06."
+      }
+    ],
+    "contradictory_indicators": [
+      "Simple annualized ROI (9.69%) diverges from time-weighted IRR (13.17%) because simple ROI ignores timing.",
+      "Deterministic base NPV is positive, yet Monte Carlo shows <50% probability of positive NPV (38.4%)."
+    ],
+    "assumptions_impacting_decision": [
+      "Cash flow methodology: Mode B Detailed FCF (tax=25.0%, dep=straight_line, basis=nominal).",
+      "Hurdle rate 12.00% across a 5-year horizon with \u20b928,50,000.00 Year 0 outlay.",
+      "Projected Year 1 gross savings of \u20b912,00,000.00 and annual opex of \u20b92,20,000.00."
+    ],
+    "key_risks": [
+      "Implementation delay of 3 month(s) prorates gross benefits (Year 1: 75.0%, Year 2: 100.0%) while fixed annual operating expenses continue full-year.",
+      "Cash flows include negative outflows / CapEx beyond Year 0; standard Year-0 Profitability Index (PV(t>=1)/|CF0|) does not separate later capital outlays.",
+      "Narrow Annual Gross Savings margin of safety (3.40%); break-even occurs at \u20b911,59,154.14.",
+      "Narrow Initial Capital Outlay margin of safety (3.31%); break-even occurs at \u20b929,44,417.13.",
+      "Narrow Discount / Hurdle Rate margin of safety (9.76%); break-even occurs at 0.1317.",
+      "Narrow Savings Realization % margin of safety (3.40%); break-even occurs at 0.8211.",
+      "5% tail Value-at-Risk (VaR) is -\u20b96,97,187.06; CVaR (Expected Shortfall) is -\u20b98,39,418.14."
+    ],
+    "recommended_actions": [
+      "Establish milestone gates and mitigation controls addressing: downside probability threshold."
+    ],
+    "disclaimer": "Evaluated on hypothetical/user-configured case assumptions for academic and decision-support illustration; not real corporate financial data. Deterministic rule-based decision scorecard reflects configured thresholds and supplied cash flow, scenario, and simulation inputs rather than binding fiduciary or investment advice."
+  }
+}

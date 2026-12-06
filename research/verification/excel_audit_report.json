@@ -1,0 +1,323 @@
+{
+  "status": "PASS",
+  "timestamp_utc": "2026-12-06T17:42:08.805840+00:00",
+  "workbook_path": "artifacts\\excel\\CapitalLens_Financial_Model.xlsx",
+  "sheets": [
+    "Executive_Summary",
+    "Base_Case_Model",
+    "Detailed_ModeB_FCF",
+    "WACC_Cost_of_Capital",
+    "Scenarios_Analysis",
+    "Sensitivity_Grid",
+    "IRR_Limitations_Lab"
+  ],
+  "total_formula_cells": 512,
+  "syntax_issues": [],
+  "npv_year0_violations": [],
+  "evaluation_errors": [],
+  "reconciled_checks_count": 33,
+  "reconciled_checks": [
+    {
+      "label": "Mode A NPV",
+      "cell": "Base_Case_Model!B28",
+      "excel_eval": 203582.15175875323,
+      "reference": 203582.1517587531,
+      "abs_diff": 1.1641532182693481e-10,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Mode A IRR",
+      "cell": "Base_Case_Model!B29",
+      "excel_eval": 0.1523823711663066,
+      "reference": 0.15238237116630662,
+      "abs_diff": 2.7755575615628914e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "Mode A MIRR",
+      "cell": "Base_Case_Model!B30",
+      "excel_eval": 0.1376742674301603,
+      "reference": 0.1376742674301603,
+      "abs_diff": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "Mode A PI",
+      "cell": "Base_Case_Model!B32",
+      "excel_eval": 1.0814328607035013,
+      "reference": 1.0814328607035013,
+      "abs_diff": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "Mode A Simple Payback",
+      "cell": "Base_Case_Model!B33",
+      "excel_eval": 3.3333333333333335,
+      "reference": 3.3333333333333335,
+      "abs_diff": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "Mode A Discounted Payback",
+      "cell": "Base_Case_Model!B34",
+      "excel_eval": 4.521624917333335,
+      "reference": 4.521624917333335,
+      "abs_diff": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "Mode A Break-Even Net CF",
+      "cell": "Base_Case_Model!B37",
+      "excel_eval": 693524.3298526218,
+      "reference": 693524.3298526217,
+      "abs_diff": 1.1641532182693481e-10,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Mode A Break-Even Gross Savings",
+      "cell": "Base_Case_Model!B38",
+      "excel_eval": 843524.3298526218,
+      "reference": 843524.3298526217,
+      "abs_diff": 1.1641532182693481e-10,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Exec Summary Mode A NPV",
+      "cell": "Executive_Summary!B18",
+      "excel_eval": 203582.15175875323,
+      "reference": 203582.1517587531,
+      "abs_diff": 1.1641532182693481e-10,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Exec Summary Mode B NPV",
+      "cell": "Executive_Summary!C18",
+      "excel_eval": 94417.1255416628,
+      "reference": 94417.12554166262,
+      "abs_diff": 1.7462298274040222e-10,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Exec Summary Scenario E[NPV]",
+      "cell": "Executive_Summary!E18",
+      "excel_eval": 203582.15175875323,
+      "reference": 203582.15175875308,
+      "abs_diff": 1.4551915228366852e-10,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Mode B NPV",
+      "cell": "Detailed_ModeB_FCF!B41",
+      "excel_eval": 94417.1255416628,
+      "reference": 94417.12554166262,
+      "abs_diff": 1.7462298274040222e-10,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Mode B IRR",
+      "cell": "Detailed_ModeB_FCF!B42",
+      "excel_eval": 0.13171244879568933,
+      "reference": 0.1317124487956834,
+      "abs_diff": 5.9396931817445875e-15,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "Mode B MIRR",
+      "cell": "Detailed_ModeB_FCF!B43",
+      "excel_eval": 0.12719974712676607,
+      "reference": 0.12719974712676607,
+      "abs_diff": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "Mode B PI",
+      "cell": "Detailed_ModeB_FCF!B45",
+      "excel_eval": 1.032557629497125,
+      "reference": 1.032557629497125,
+      "abs_diff": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "Mode B Simple Payback",
+      "cell": "Detailed_ModeB_FCF!B46",
+      "excel_eval": 3.7977992292770386,
+      "reference": 3.7977992292770386,
+      "abs_diff": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "Mode B Discounted Payback",
+      "cell": "Detailed_ModeB_FCF!B47",
+      "excel_eval": 4.8634748083933985,
+      "reference": 4.8634748083933985,
+      "abs_diff": 0.0,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "CAPM Cost of Equity",
+      "cell": "WACC_Cost_of_Capital!B18",
+      "excel_eval": 0.14125000000000001,
+      "reference": 0.14125000000000001,
+      "abs_diff": 0.0,
+      "tol": 1e-09,
+      "pass": true
+    },
+    {
+      "label": "After-Tax Cost of Debt",
+      "cell": "WACC_Cost_of_Capital!B19",
+      "excel_eval": 0.066,
+      "reference": 0.066,
+      "abs_diff": 0.0,
+      "tol": 1e-09,
+      "pass": true
+    },
+    {
+      "label": "Computed WACC",
+      "cell": "WACC_Cost_of_Capital!B21",
+      "excel_eval": 0.12243750000000002,
+      "reference": 0.12243750000000002,
+      "abs_diff": 0.0,
+      "tol": 1e-09,
+      "pass": true
+    },
+    {
+      "label": "Pessimistic NPV",
+      "cell": "Scenarios_Analysis!I6",
+      "excel_eval": -697611.8988274978,
+      "reference": -697611.898827498,
+      "abs_diff": 1.1641532182693481e-10,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Base NPV",
+      "cell": "Scenarios_Analysis!I7",
+      "excel_eval": 203582.15175875323,
+      "reference": 203582.1517587531,
+      "abs_diff": 1.1641532182693481e-10,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Optimistic NPV",
+      "cell": "Scenarios_Analysis!I8",
+      "excel_eval": 1104776.2023450043,
+      "reference": 1104776.202345004,
+      "abs_diff": 2.3283064365386963e-10,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Scenario Expected NPV",
+      "cell": "Scenarios_Analysis!B10",
+      "excel_eval": 203582.15175875323,
+      "reference": 203582.15175875308,
+      "abs_diff": 1.4551915228366852e-10,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Scenario Std Dev NPV",
+      "cell": "Scenarios_Analysis!B12",
+      "excel_eval": 637240.4243345107,
+      "reference": 637240.4243345106,
+      "abs_diff": 1.1641532182693481e-10,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Sensitivity Grid Base Cell (F19)",
+      "cell": "Sensitivity_Grid!F19",
+      "excel_eval": 203582.15175875602,
+      "reference": 203582.1517587531,
+      "abs_diff": 2.9103830456733704e-09,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Sensitivity Grid Pessimistic Cell (F14)",
+      "cell": "Sensitivity_Grid!F14",
+      "excel_eval": -697611.898827496,
+      "reference": -697611.898827498,
+      "abs_diff": 1.979060471057892e-09,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "Sensitivity Grid Optimistic Cell (F24)",
+      "cell": "Sensitivity_Grid!F24",
+      "excel_eval": 1104776.202345008,
+      "reference": 1104776.202345004,
+      "abs_diff": 3.958120942115784e-09,
+      "tol": 1e-05,
+      "pass": true
+    },
+    {
+      "label": "IRR Lab Multi-Root (Guess 0.05 -> 10%)",
+      "cell": "IRR_Limitations_Lab!K6",
+      "excel_eval": 0.10000000000000181,
+      "reference": 0.1,
+      "abs_diff": 1.8041124150158794e-15,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "IRR Lab Multi-Root (Guess 0.25 -> 20%)",
+      "cell": "IRR_Limitations_Lab!L6",
+      "excel_eval": 0.1999999999999992,
+      "reference": 0.2,
+      "abs_diff": 8.049116928532385e-16,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "IRR Lab No Real Root Guard",
+      "cell": "IRR_Limitations_Lab!K7",
+      "excel_eval": "No Real Root (#NUM!)",
+      "reference": "No Real Root (#NUM!)",
+      "abs_diff": 0.0,
+      "tol": 0.0,
+      "pass": true
+    },
+    {
+      "label": "IRR Lab Timing Crossover (Incremental IRR)",
+      "cell": "IRR_Limitations_Lab!K22",
+      "excel_eval": 0.16496474502143493,
+      "reference": 0.164964745021435,
+      "abs_diff": 5.551115123125783e-17,
+      "tol": 1e-08,
+      "pass": true
+    },
+    {
+      "label": "IRR Lab Ranking Conflict Crossover",
+      "cell": "IRR_Limitations_Lab!K23",
+      "excel_eval": 0.1181311189442266,
+      "reference": 0.11813111894422643,
+      "abs_diff": 1.8041124150158794e-16,
+      "tol": 1e-08,
+      "pass": true
+    }
+  ],
+  "host_recalc_disclosure": {
+    "libreoffice_soffice_available": false,
+    "excel_cli_available": false,
+    "cached_formula_values_note": "LibreOffice/Excel headless recalculation is not installed on this Windows host; all Excel formulas were parsed and evaluated via Python independent formula evaluator (scripts/audit_excel_model.py) and reconciled against numpy_financial and CapitalLens references."
+  }
+}

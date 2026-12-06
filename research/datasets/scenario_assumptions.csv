@@ -1,0 +1,4 @@
+scenario_name,probability,annual_gross_savings,annual_operating_cost,initial_outlay,discount_rate,residual_value,horizon_years,is_hypothetical,notes
+Pessimistic,0.25,650000.0,150000.0,2500000.0,0.12,0.0,5,true,Downside scenario with lower pricing exception automation uptake (Net CF = 500000.0/yr; canonical benchmark NPV = -697611.90).
+Base,0.50,900000.0,150000.0,2500000.0,0.12,0.0,5,true,Canonical simplified benchmark case (Net CF = 750000.0/yr; canonical benchmark NPV = 203582.15).
+Optimistic,0.25,1150000.0,150000.0,2500000.0,0.12,0.0,5,true,Upside scenario with higher straight-through pricing volume capture (Net CF = 1000000.0/yr; canonical benchmark NPV = 1104776.20).

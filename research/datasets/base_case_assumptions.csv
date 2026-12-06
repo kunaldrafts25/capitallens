@@ -1,0 +1,15 @@
+parameter_key,parameter_label,value,unit,category,is_hypothetical,rationale
+case_title,Case Study Title,Pricing Operations Automation — Simplified Benchmark (Hypothetical),text,metadata,true,Explicitly labeled hypothetical financial services case study; never uses real corporate or confidential data.
+organization_label,Organization Label,Hypothetical Financial Services Organization,text,metadata,true,Academic MBO649 Track 2B case study framing.
+mode,Cash Flow Mode,mode_a_direct,enum,scope,true,Mode A Direct simplified benchmark excluding tax depreciation inflation and working capital.
+currency,Base Currency,INR,code,scope,true,All cash flows modeled and formatted in Indian Rupees (INR).
+horizon_years,Evaluation Horizon,5,years,timing,true,Standard 5-year automation software lifecycle evaluation window.
+initial_outlay,Initial Investment Outlay (Year 0),2500000.0,INR,capex,true,Positive magnitude representing -2500000.0 cash outflow at Year 0.
+one_time_implementation_cost_y0,Additional Year 0 Implementation Cost,0.0,INR,capex,true,Included within canonical initial_outlay in simplified benchmark.
+annual_gross_savings,Annual Gross Operational Savings,900000.0,INR_per_year,benefits,true,Hypothetical Year 1..5 recurring cost savings from automating manual pricing reconciliations.
+annual_operating_cost,Annual Operating Expense (Opex),150000.0,INR_per_year,opex,true,Hypothetical Year 1..5 ongoing maintenance hosting and L2 support expense.
+annual_net_cash_flow,Annual Net Cash Flow (Derived),750000.0,INR_per_year,derived,true,Gross savings (900000) minus operating cost (150000) for Years 1..5.
+residual_value,Terminal Residual / Salvage Value (Year 5),0.0,INR,terminal,true,Conservative zero salvage value assumed at end of 5-year horizon.
+discount_rate,Discount / Hurdle Rate,0.12,decimal,valuation,true,12.00% corporate hurdle rate stored as decimal 0.12 per domain contract.
+reinvestment_rate,MIRR Reinvestment Rate,0.12,decimal,valuation,true,Defaults to project hurdle rate (12.00%) for MIRR computation.
+finance_rate,MIRR Finance Rate,0.12,decimal,valuation,true,Defaults to project hurdle rate (12.00%) for MIRR computation.

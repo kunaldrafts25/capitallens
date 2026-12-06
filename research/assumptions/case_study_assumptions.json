@@ -1,0 +1,177 @@
+{
+  "schema_version": "1.1.0",
+  "product": "CapitalLens — Intelligent Capital Budgeting and Investment Decision Support",
+  "academic_context": {
+    "institution": "Manipal Academy of Higher Education (MAHE)",
+    "program": "MBA Finance, Semester 4",
+    "course": "MBO649 — Capstone Project, Track 2B (Coursera Capstone Project)",
+    "student": "Sweta Kumari",
+    "reference_courses": [
+      "Introduction to Finance: The Basics (University of Illinois Urbana-Champaign — UIUC)",
+      "Corporate Finance Essentials (IESE Business School, Module 6)"
+    ],
+    "report_title": "Financial Feasibility and Investment Evaluation of Pricing Operations Automation Using NPV and IRR",
+    "submission_format": "Annexure 6"
+  },
+  "case_study_integrity": {
+    "is_hypothetical": true,
+    "organization_label": "Hypothetical Financial Services Organization",
+    "disclaimer": "All figures, workflows, cash flow schedules, and parameters represent a hypothetical financial services pricing operations automation case study developed strictly for academic evaluation. No real-world confidential corporate or HSBC data is used or claimed."
+  },
+  "benchmark_mode_a_direct": {
+    "name": "Pricing Operations Automation — Simplified Benchmark (Hypothetical)",
+    "mode": "mode_a_direct",
+    "currency": "INR",
+    "is_hypothetical": true,
+    "assumptions": {
+      "horizon_years": 5,
+      "initial_outlay": 2500000.0,
+      "one_time_implementation_cost_y0": 0.0,
+      "software_license_cost": 0.0,
+      "infrastructure_cost": 0.0,
+      "implementation_cost": 0.0,
+      "training_cost": 0.0,
+      "discount_rate": 0.12,
+      "reinvestment_rate": 0.12,
+      "finance_rate": 0.12,
+      "annual_gross_savings": 900000.0,
+      "annual_operating_cost": 150000.0,
+      "residual_value": 0.0
+    },
+    "expected_benchmark_outputs": {
+      "annual_net_cash_flow": 750000.0,
+      "npv": 203582.151759,
+      "irr": 0.15238237,
+      "irr_status": "single_root",
+      "simple_payback_years": 3.33333333,
+      "profitability_index": 1.08143286,
+      "breakeven_annual_gross_savings": 843524.329853,
+      "scenarios": {
+        "Pessimistic": {
+          "probability": 0.25,
+          "annual_gross_savings": 650000.0,
+          "annual_net_cash_flow": 500000.0,
+          "expected_npv": -697611.898827
+        },
+        "Base": {
+          "probability": 0.50,
+          "annual_gross_savings": 900000.0,
+          "annual_net_cash_flow": 750000.0,
+          "expected_npv": 203582.151759
+        },
+        "Optimistic": {
+          "probability": 0.25,
+          "annual_gross_savings": 1150000.0,
+          "annual_net_cash_flow": 1000000.0,
+          "expected_npv": 1104776.202345
+        }
+      }
+    }
+  },
+  "detailed_mode_b_fcf": {
+    "name": "Pricing Operations Automation — Detailed Mode B Enterprise Case (Hypothetical)",
+    "mode": "mode_b_detailed_fcf",
+    "currency": "INR",
+    "is_hypothetical": true,
+    "assumptions": {
+      "horizon_years": 5,
+      "initial_outlay": 2850000.0,
+      "one_time_implementation_cost_y0": 0.0,
+      "software_license_cost": 1050000.0,
+      "infrastructure_cost": 500000.0,
+      "implementation_cost": 1000000.0,
+      "training_cost": 300000.0,
+      "discount_rate": 0.12,
+      "reinvestment_rate": 0.12,
+      "finance_rate": 0.12,
+      "annual_gross_savings": 1200000.0,
+      "savings_realization_pct": 0.85,
+      "additional_annual_revenue": 120000.0,
+      "implementation_delay_months": 3,
+      "annual_operating_cost": 220000.0,
+      "revenue_growth_rate": 0.04,
+      "cost_inflation_rate": 0.05,
+      "price_basis": "nominal",
+      "inflation_rate": 0.045,
+      "tax_rate": 0.25,
+      "allow_negative_tax_shield": false,
+      "depreciation_method": "straight_line",
+      "depreciable_base": 2850000.0,
+      "useful_life_years": 5,
+      "wdv_rate": 0.40,
+      "replacement_capex_year": 3,
+      "replacement_capex_amount": 150000.0,
+      "initial_working_capital": 50000.0,
+      "working_capital_pct_of_savings": 0.05,
+      "recover_working_capital_at_end": true,
+      "residual_value": 200000.0
+    },
+    "rationale": {
+      "year_0_capex_breakdown": "Sum of software_license_cost (10,50,000), infrastructure_cost (5,00,000), implementation_cost (10,00,000), and training_cost (3,00,000) equals canonical initial_outlay (28,50,000 INR), avoiding double counting.",
+      "savings_vs_capacity": "Gross operational efficiency capacity is 12,00,000 INR/yr, but only 85% (10,20,000 INR/yr) is treated as cash-realizable cost savings; the remaining 15% reflects non-monetizable productivity capacity excluded from cash inflows.",
+      "implementation_delay": "3-month onboarding and parallel-run stabilization reduces Year 1 active operating benefit fraction to 75% ((12 - 3)/12), while recurring AMC/support opex starts from Year 1.",
+      "tax_and_depreciation": "25% corporate tax rate with 5-year straight-line depreciation (5,70,000 INR/yr) on 28,50,000 INR initial capex; negative EBIT does not auto-generate cash refunds (allow_negative_tax_shield = false).",
+      "working_capital_and_terminal": "50,000 INR initial working capital plus 5% incremental working capital intensity on realized benefit, 100% recovered at Year 5 alongside 2,00,000 INR pre-tax salvage value adjusted for capital gain tax over ending book value."
+    }
+  },
+  "wacc_reference": {
+    "risk_free_rate": 0.068,
+    "beta": 1.05,
+    "equity_risk_premium": 0.065,
+    "size_or_specific_premium": 0.005,
+    "pre_tax_cost_of_debt": 0.088,
+    "tax_rate": 0.25,
+    "equity_weight": 0.75,
+    "debt_weight": 0.25,
+    "project_risk_adjustment": 0.0,
+    "rationale": "Indicative Indian 10-year sovereign benchmark Rf (~6.8%), financial-services technology beta (1.05), ERP (6.5%), small project execution premium (0.5%), pre-tax debt cost (8.8%), 25% tax shield, 75/25 target capital structure yielding Ke = 14.125%, after-tax Kd = 6.60%, and WACC = 12.24375% supporting the 12.00% corporate hurdle rate."
+  },
+  "monte_carlo_design": {
+    "seed": 42,
+    "iterations": 10000,
+    "bins": 30,
+    "correlation_mode": "independent",
+    "distributions": [
+      {
+        "variable_key": "annual_gross_savings",
+        "distribution": "triangular",
+        "params": {
+          "min": 650000.0,
+          "mode": 900000.0,
+          "max": 1150000.0
+        },
+        "rationale": "Maps Pessimistic (6.5L), Base (9.0L), and Optimistic (11.5L) savings realizations into a continuous asymmetric/symmetric risk profile."
+      },
+      {
+        "variable_key": "annual_operating_cost",
+        "distribution": "triangular",
+        "params": {
+          "min": 120000.0,
+          "mode": 150000.0,
+          "max": 210000.0
+        },
+        "rationale": "Right-skewed cloud & vendor maintenance opex overrun risk (+40% upper tail vs -20% lower bound)."
+      },
+      {
+        "variable_key": "initial_outlay",
+        "distribution": "triangular",
+        "params": {
+          "min": 2300000.0,
+          "mode": 2500000.0,
+          "max": 2950000.0
+        },
+        "rationale": "Integration scope creep skews CapEx risk toward moderate cost overrun (+18% max)."
+      },
+      {
+        "variable_key": "discount_rate",
+        "distribution": "normal",
+        "params": {
+          "mean": 0.12,
+          "std": 0.015
+        },
+        "rationale": "Interest-rate & WACC uncertainty (+/- 150 bps 1-sigma around 12% hurdle rate)."
+      }
+    ],
+    "conditional_probability_disclaimer": "Simulation quantiles and probabilities (P(NPV > 0), VaR, CVaR) are strictly conditional on the assumed input distributions and independence/correlation structure; they do not represent unconditional objective probabilities."
+  }
+}

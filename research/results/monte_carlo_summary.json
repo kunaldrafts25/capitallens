@@ -1,0 +1,1231 @@
+{
+  "is_hypothetical": true,
+  "project_id": "benchmark-mode-a",
+  "iterations": 10000,
+  "seed": 42,
+  "hurdle_rate": 0.12,
+  "correlation_mode": "independent",
+  "disclaimer": "Monte Carlo simulation results represent conditional probabilities derived from the specified input distributions, correlation structure, and project cash flow model; they do not constitute guaranteed real-world outcomes.",
+  "mean_npv": 82259.26978429707,
+  "median_npv": 80760.57822326361,
+  "std_npv": 406659.6715008779,
+  "min_npv": -1132433.9756420013,
+  "max_npv": 1414927.4087857143,
+  "prob_npv_positive": 0.5801,
+  "prob_irr_above_hurdle": 0.5801,
+  "var_5_pct": -583680.8465710903,
+  "cvar_5_pct": -715151.6246115434,
+  "percentiles": {
+    "p5": -583680.8465710903,
+    "p10": -454114.37677115446,
+    "p25": -209314.97524209385,
+    "p50": 80760.57822326361,
+    "p75": 361304.0002502675,
+    "p90": 619174.5632413682,
+    "p95": 759294.7521821227
+  },
+  "histogram": [
+    {
+      "bin_start": -1132433.9756420013,
+      "bin_end": -1047521.9294944108,
+      "count": 4,
+      "density": 4.710756814230304e-09
+    },
+    {
+      "bin_start": -1047521.9294944108,
+      "bin_end": -962609.8833468203,
+      "count": 11,
+      "density": 1.2954581239133335e-08
+    },
+    {
+      "bin_start": -962609.8833468203,
+      "bin_end": -877697.8371992297,
+      "count": 33,
+      "density": 3.8863743717400005e-08
+    },
+    {
+      "bin_start": -877697.8371992297,
+      "bin_end": -792785.7910516392,
+      "count": 61,
+      "density": 7.183904141701214e-08
+    },
+    {
+      "bin_start": -792785.7910516392,
+      "bin_end": -707873.7449040487,
+      "count": 102,
+      "density": 1.2012429876287275e-07
+    },
+    {
+      "bin_start": -707873.7449040487,
+      "bin_end": -622961.6987564581,
+      "count": 182,
+      "density": 2.1433943504747851e-07
+    },
+    {
+      "bin_start": -622961.6987564581,
+      "bin_end": -538049.6526088676,
+      "count": 269,
+      "density": 3.167983957569879e-07
+    },
+    {
+      "bin_start": -538049.6526088676,
+      "bin_end": -453137.6064612771,
+      "count": 341,
+      "density": 4.015920184131334e-07
+    },
+    {
+      "bin_start": -453137.6064612771,
+      "bin_end": -368225.5603136866,
+      "count": 421,
+      "density": 4.958071546977395e-07
+    },
+    {
+      "bin_start": -368225.5603136866,
+      "bin_end": -283313.5141660961,
+      "count": 528,
+      "density": 6.218198994784001e-07
+    },
+    {
+      "bin_start": -283313.5141660961,
+      "bin_end": -198401.4680185056,
+      "count": 618,
+      "density": 7.278119277985819e-07
+    },
+    {
+      "bin_start": -198401.4680185056,
+      "bin_end": -113489.42187091499,
+      "count": 653,
+      "density": 7.69031049923096e-07
+    },
+    {
+      "bin_start": -113489.42187091499,
+      "bin_end": -28577.375723324483,
+      "count": 716,
+      "density": 8.432254697472244e-07
+    },
+    {
+      "bin_start": -28577.375723324483,
+      "bin_end": 56334.67042426602,
+      "count": 840,
+      "density": 9.892589309883639e-07
+    },
+    {
+      "bin_start": 56334.67042426602,
+      "bin_end": 141246.71657185652,
+      "count": 812,
+      "density": 9.562836332887517e-07
+    },
+    {
+      "bin_start": 141246.71657185652,
+      "bin_end": 226158.76271944703,
+      "count": 751,
+      "density": 8.844445918717395e-07
+    },
+    {
+      "bin_start": 226158.76271944703,
+      "bin_end": 311070.80886703753,
+      "count": 754,
+      "density": 8.879776594824122e-07
+    },
+    {
+      "bin_start": 311070.80886703753,
+      "bin_end": 395982.85501462803,
+      "count": 643,
+      "density": 7.572541578875213e-07
+    },
+    {
+      "bin_start": 395982.85501462803,
+      "bin_end": 480894.90116221854,
+      "count": 523,
+      "density": 6.159314534606122e-07
+    },
+    {
+      "bin_start": 480894.90116221854,
+      "bin_end": 565806.947309809,
+      "count": 507,
+      "density": 5.97088426203691e-07
+    },
+    {
+      "bin_start": 565806.947309809,
+      "bin_end": 650718.9934573995,
+      "count": 357,
+      "density": 4.204350456700546e-07
+    },
+    {
+      "bin_start": 650718.9934573995,
+      "bin_end": 735631.03960499,
+      "count": 301,
+      "density": 3.5448445027083035e-07
+    },
+    {
+      "bin_start": 735631.03960499,
+      "bin_end": 820543.0857525805,
+      "count": 213,
+      "density": 2.508478003577637e-07
+    },
+    {
+      "bin_start": 820543.0857525805,
+      "bin_end": 905455.1319001713,
+      "count": 154,
+      "density": 1.8136413734786622e-07
+    },
+    {
+      "bin_start": 905455.1319001713,
+      "bin_end": 990367.1780477618,
+      "count": 103,
+      "density": 1.2130198796643033e-07
+    },
+    {
+      "bin_start": 990367.1780477618,
+      "bin_end": 1075279.2241953523,
+      "count": 46,
+      "density": 5.4173703363648496e-08
+    },
+    {
+      "bin_start": 1075279.2241953523,
+      "bin_end": 1160191.2703429428,
+      "count": 35,
+      "density": 4.121912212451516e-08
+    },
+    {
+      "bin_start": 1160191.2703429428,
+      "bin_end": 1245103.3164905333,
+      "count": 16,
+      "density": 1.8843027256921217e-08
+    },
+    {
+      "bin_start": 1245103.3164905333,
+      "bin_end": 1330015.3626381238,
+      "count": 4,
+      "density": 4.710756814230304e-09
+    },
+    {
+      "bin_start": 1330015.3626381238,
+      "bin_end": 1414927.4087857143,
+      "count": 2,
+      "density": 2.355378407115152e-09
+    }
+  ],
+  "cdf_curve": [
+    {
+      "value": -1132433.9756420013,
+      "cumulative_prob": 0.0
+    },
+    {
+      "value": -797599.3754558938,
+      "cumulative_prob": 0.01
+    },
+    {
+      "value": -719129.6719407561,
+      "cumulative_prob": 0.02
+    },
+    {
+      "value": -660938.3601642408,
+      "cumulative_prob": 0.03
+    },
+    {
+      "value": -617948.8705201491,
+      "cumulative_prob": 0.04
+    },
+    {
+      "value": -583680.8465710903,
+      "cumulative_prob": 0.05
+    },
+    {
+      "value": -554827.799371231,
+      "cumulative_prob": 0.06
+    },
+    {
+      "value": -529314.7074561969,
+      "cumulative_prob": 0.07
+    },
+    {
+      "value": -500285.60083680716,
+      "cumulative_prob": 0.08
+    },
+    {
+      "value": -475309.7084487143,
+      "cumulative_prob": 0.09
+    },
+    {
+      "value": -454114.37677115446,
+      "cumulative_prob": 0.1
+    },
+    {
+      "value": -429115.72415086336,
+      "cumulative_prob": 0.11
+    },
+    {
+      "value": -408807.1809207871,
+      "cumulative_prob": 0.12
+    },
+    {
+      "value": -390895.0342906611,
+      "cumulative_prob": 0.13
+    },
+    {
+      "value": -373194.74287078495,
+      "cumulative_prob": 0.14
+    },
+    {
+      "value": -354999.0148312121,
+      "cumulative_prob": 0.15
+    },
+    {
+      "value": -337526.46407624014,
+      "cumulative_prob": 0.16
+    },
+    {
+      "value": -323771.97249172244,
+      "cumulative_prob": 0.17
+    },
+    {
+      "value": -306810.2966865792,
+      "cumulative_prob": 0.18
+    },
+    {
+      "value": -290823.6984903746,
+      "cumulative_prob": 0.19
+    },
+    {
+      "value": -276308.55447050073,
+      "cumulative_prob": 0.2
+    },
+    {
+      "value": -262357.24022324174,
+      "cumulative_prob": 0.21
+    },
+    {
+      "value": -248072.18417452183,
+      "cumulative_prob": 0.22
+    },
+    {
+      "value": -233943.9733927204,
+      "cumulative_prob": 0.23
+    },
+    {
+      "value": -223563.58260354018,
+      "cumulative_prob": 0.24
+    },
+    {
+      "value": -209314.97524209385,
+      "cumulative_prob": 0.25
+    },
+    {
+      "value": -193647.0115929891,
+      "cumulative_prob": 0.26
+    },
+    {
+      "value": -178503.06339111997,
+      "cumulative_prob": 0.27
+    },
+    {
+      "value": -164646.85361542544,
+      "cumulative_prob": 0.28
+    },
+    {
+      "value": -152474.8495397473,
+      "cumulative_prob": 0.29
+    },
+    {
+      "value": -139368.60155856184,
+      "cumulative_prob": 0.3
+    },
+    {
+      "value": -126842.33515280984,
+      "cumulative_prob": 0.31
+    },
+    {
+      "value": -115919.61801158614,
+      "cumulative_prob": 0.32
+    },
+    {
+      "value": -105081.41330476163,
+      "cumulative_prob": 0.33
+    },
+    {
+      "value": -94453.66038818953,
+      "cumulative_prob": 0.34
+    },
+    {
+      "value": -82754.1901598929,
+      "cumulative_prob": 0.35000000000000003
+    },
+    {
+      "value": -70750.78287637973,
+      "cumulative_prob": 0.36
+    },
+    {
+      "value": -57243.0286447164,
+      "cumulative_prob": 0.37
+    },
+    {
+      "value": -45321.178608519476,
+      "cumulative_prob": 0.38
+    },
+    {
+      "value": -32606.076565110125,
+      "cumulative_prob": 0.39
+    },
+    {
+      "value": -21936.358416960426,
+      "cumulative_prob": 0.4
+    },
+    {
+      "value": -12759.868564157348,
+      "cumulative_prob": 0.41000000000000003
+    },
+    {
+      "value": 87.97481146852633,
+      "cumulative_prob": 0.42
+    },
+    {
+      "value": 9132.778901544556,
+      "cumulative_prob": 0.43
+    },
+    {
+      "value": 18282.704310111287,
+      "cumulative_prob": 0.44
+    },
+    {
+      "value": 27618.990326927742,
+      "cumulative_prob": 0.45
+    },
+    {
+      "value": 37083.38251246783,
+      "cumulative_prob": 0.46
+    },
+    {
+      "value": 47991.57630936375,
+      "cumulative_prob": 0.47000000000000003
+    },
+    {
+      "value": 58428.567559664734,
+      "cumulative_prob": 0.48
+    },
+    {
+      "value": 69646.52782341478,
+      "cumulative_prob": 0.49
+    },
+    {
+      "value": 80760.57822326361,
+      "cumulative_prob": 0.5
+    },
+    {
+      "value": 90286.0329404815,
+      "cumulative_prob": 0.51
+    },
+    {
+      "value": 100708.05069189947,
+      "cumulative_prob": 0.52
+    },
+    {
+      "value": 110991.27511271836,
+      "cumulative_prob": 0.53
+    },
+    {
+      "value": 120378.84876012946,
+      "cumulative_prob": 0.54
+    },
+    {
+      "value": 132076.43086454787,
+      "cumulative_prob": 0.55
+    },
+    {
+      "value": 142175.75178015584,
+      "cumulative_prob": 0.56
+    },
+    {
+      "value": 153249.11113660177,
+      "cumulative_prob": 0.5700000000000001
+    },
+    {
+      "value": 163543.85827653165,
+      "cumulative_prob": 0.58
+    },
+    {
+      "value": 174197.06798948545,
+      "cumulative_prob": 0.59
+    },
+    {
+      "value": 184954.62458085702,
+      "cumulative_prob": 0.6
+    },
+    {
+      "value": 196397.13098920055,
+      "cumulative_prob": 0.61
+    },
+    {
+      "value": 208633.3001558429,
+      "cumulative_prob": 0.62
+    },
+    {
+      "value": 220834.82471292626,
+      "cumulative_prob": 0.63
+    },
+    {
+      "value": 232682.58163830359,
+      "cumulative_prob": 0.64
+    },
+    {
+      "value": 242937.20509206544,
+      "cumulative_prob": 0.65
+    },
+    {
+      "value": 254476.408521783,
+      "cumulative_prob": 0.66
+    },
+    {
+      "value": 265540.87066256406,
+      "cumulative_prob": 0.67
+    },
+    {
+      "value": 276743.7878889171,
+      "cumulative_prob": 0.68
+    },
+    {
+      "value": 287017.7850371916,
+      "cumulative_prob": 0.6900000000000001
+    },
+    {
+      "value": 299360.97300953016,
+      "cumulative_prob": 0.7000000000000001
+    },
+    {
+      "value": 311373.70344984106,
+      "cumulative_prob": 0.71
+    },
+    {
+      "value": 322933.0235486475,
+      "cumulative_prob": 0.72
+    },
+    {
+      "value": 334005.7123248652,
+      "cumulative_prob": 0.73
+    },
+    {
+      "value": 345862.43059074914,
+      "cumulative_prob": 0.74
+    },
+    {
+      "value": 361304.0002502675,
+      "cumulative_prob": 0.75
+    },
+    {
+      "value": 375770.02468023513,
+      "cumulative_prob": 0.76
+    },
+    {
+      "value": 389444.4751512068,
+      "cumulative_prob": 0.77
+    },
+    {
+      "value": 406578.2884072703,
+      "cumulative_prob": 0.78
+    },
+    {
+      "value": 421339.6899373991,
+      "cumulative_prob": 0.79
+    },
+    {
+      "value": 438643.47889889876,
+      "cumulative_prob": 0.8
+    },
+    {
+      "value": 453505.4087249297,
+      "cumulative_prob": 0.81
+    },
+    {
+      "value": 468730.4243684628,
+      "cumulative_prob": 0.8200000000000001
+    },
+    {
+      "value": 486918.57036579016,
+      "cumulative_prob": 0.8300000000000001
+    },
+    {
+      "value": 502400.2349041396,
+      "cumulative_prob": 0.84
+    },
+    {
+      "value": 518087.82222359447,
+      "cumulative_prob": 0.85
+    },
+    {
+      "value": 534835.8752011826,
+      "cumulative_prob": 0.86
+    },
+    {
+      "value": 552591.456156871,
+      "cumulative_prob": 0.87
+    },
+    {
+      "value": 573219.403281707,
+      "cumulative_prob": 0.88
+    },
+    {
+      "value": 594911.746985781,
+      "cumulative_prob": 0.89
+    },
+    {
+      "value": 619174.5632413682,
+      "cumulative_prob": 0.9
+    },
+    {
+      "value": 644726.1888858115,
+      "cumulative_prob": 0.91
+    },
+    {
+      "value": 670565.3509351705,
+      "cumulative_prob": 0.92
+    },
+    {
+      "value": 694477.1797275835,
+      "cumulative_prob": 0.93
+    },
+    {
+      "value": 727559.6433842508,
+      "cumulative_prob": 0.9400000000000001
+    },
+    {
+      "value": 759294.7521821231,
+      "cumulative_prob": 0.9500000000000001
+    },
+    {
+      "value": 802019.7407875604,
+      "cumulative_prob": 0.96
+    },
+    {
+      "value": 847905.8425613925,
+      "cumulative_prob": 0.97
+    },
+    {
+      "value": 908588.5969464891,
+      "cumulative_prob": 0.98
+    },
+    {
+      "value": 992933.7635247748,
+      "cumulative_prob": 0.99
+    },
+    {
+      "value": 1414927.4087857143,
+      "cumulative_prob": 1.0
+    }
+  ],
+  "warnings": [],
+  "mode_b_simulation": {
+    "project_id": "detailed-mode-b",
+    "iterations": 10000,
+    "seed": 42,
+    "hurdle_rate": 0.12,
+    "correlation_mode": "independent",
+    "disclaimer": "Monte Carlo simulation results represent conditional probabilities derived from the specified input distributions, correlation structure, and project cash flow model; they do not constitute guaranteed real-world outcomes.",
+    "mean_npv": -113718.98675190136,
+    "median_npv": -113056.36243937095,
+    "std_npv": 359598.7555463252,
+    "min_npv": -1245212.3912599827,
+    "max_npv": 1064559.2180142812,
+    "prob_npv_positive": 0.3837,
+    "prob_irr_above_hurdle": 0.3837,
+    "var_5_pct": -697187.0633707063,
+    "cvar_5_pct": -839418.1406598513,
+    "percentiles": {
+      "p5": -697187.0633707063,
+      "p10": -580020.6432903596,
+      "p25": -364824.67070699297,
+      "p50": -113056.36243937095,
+      "p75": 130119.65334152375,
+      "p90": 353872.3802775665,
+      "p95": 478825.6278784921
+    },
+    "histogram": [
+      {
+        "bin_start": -1245212.3912599827,
+        "bin_end": -1168220.004284174,
+        "count": 6,
+        "density": 7.79297828743148e-09
+      },
+      {
+        "bin_start": -1168220.004284174,
+        "bin_end": -1091227.6173083652,
+        "count": 10,
+        "density": 1.2988297145719133e-08
+      },
+      {
+        "bin_start": -1091227.6173083652,
+        "bin_end": -1014235.2303325563,
+        "count": 28,
+        "density": 3.636723200801352e-08
+      },
+      {
+        "bin_start": -1014235.2303325563,
+        "bin_end": -937242.8433567475,
+        "count": 52,
+        "density": 6.75391451577395e-08
+      },
+      {
+        "bin_start": -937242.8433567475,
+        "bin_end": -860250.4563809388,
+        "count": 82,
+        "density": 1.065040365948969e-07
+      },
+      {
+        "bin_start": -860250.4563809388,
+        "bin_end": -783258.0694051299,
+        "count": 119,
+        "density": 1.5456073603405745e-07
+      },
+      {
+        "bin_start": -783258.0694051299,
+        "bin_end": -706265.6824293211,
+        "count": 170,
+        "density": 2.208010514772253e-07
+      },
+      {
+        "bin_start": -706265.6824293211,
+        "bin_end": -629273.2954535123,
+        "count": 293,
+        "density": 3.8055710636957064e-07
+      },
+      {
+        "bin_start": -629273.2954535123,
+        "bin_end": -552280.9084777036,
+        "count": 383,
+        "density": 4.974517806810429e-07
+      },
+      {
+        "bin_start": -552280.9084777036,
+        "bin_end": -475288.5215018948,
+        "count": 526,
+        "density": 6.831844298648265e-07
+      },
+      {
+        "bin_start": -475288.5215018948,
+        "bin_end": -398296.1345260859,
+        "count": 551,
+        "density": 7.156551727291232e-07
+      },
+      {
+        "bin_start": -398296.1345260859,
+        "bin_end": -321303.74755027716,
+        "count": 666,
+        "density": 8.650205899048943e-07
+      },
+      {
+        "bin_start": -321303.74755027716,
+        "bin_end": -244311.3605744684,
+        "count": 740,
+        "density": 9.611339887832158e-07
+      },
+      {
+        "bin_start": -244311.3605744684,
+        "bin_end": -167318.9735986595,
+        "count": 792,
+        "density": 1.028673133940954e-06
+      },
+      {
+        "bin_start": -167318.9735986595,
+        "bin_end": -90326.58662285074,
+        "count": 788,
+        "density": 1.0234778150826678e-06
+      },
+      {
+        "bin_start": -90326.58662285074,
+        "bin_end": -13334.199647041969,
+        "count": 810,
+        "density": 1.0520520688032499e-06
+      },
+      {
+        "bin_start": -13334.199647041969,
+        "bin_end": 63658.1873287668,
+        "count": 844,
+        "density": 1.096212279098695e-06
+      },
+      {
+        "bin_start": 63658.1873287668,
+        "bin_end": 140650.57430457557,
+        "count": 726,
+        "density": 9.429503727792091e-07
+      },
+      {
+        "bin_start": 140650.57430457557,
+        "bin_end": 217642.96128038433,
+        "count": 606,
+        "density": 7.870908070305795e-07
+      },
+      {
+        "bin_start": 217642.96128038433,
+        "bin_end": 294635.3482561931,
+        "count": 497,
+        "density": 6.45518368142241e-07
+      },
+      {
+        "bin_start": 294635.3482561931,
+        "bin_end": 371627.7352320021,
+        "count": 397,
+        "density": 5.15635396685048e-07
+      },
+      {
+        "bin_start": 371627.7352320021,
+        "bin_end": 448620.12220781087,
+        "count": 308,
+        "density": 4.0003955208814933e-07
+      },
+      {
+        "bin_start": 448620.12220781087,
+        "bin_end": 525612.5091836196,
+        "count": 217,
+        "density": 2.818460480621052e-07
+      },
+      {
+        "bin_start": 525612.5091836196,
+        "bin_end": 602604.8961594284,
+        "count": 156,
+        "density": 2.026174354732185e-07
+      },
+      {
+        "bin_start": 602604.8961594284,
+        "bin_end": 679597.2831352372,
+        "count": 94,
+        "density": 1.2208999316975986e-07
+      },
+      {
+        "bin_start": 679597.2831352372,
+        "bin_end": 756589.6701110459,
+        "count": 78,
+        "density": 1.0130871773660925e-07
+      },
+      {
+        "bin_start": 756589.6701110459,
+        "bin_end": 833582.0570868547,
+        "count": 36,
+        "density": 4.6757869724588884e-08
+      },
+      {
+        "bin_start": 833582.0570868547,
+        "bin_end": 910574.4440626637,
+        "count": 15,
+        "density": 1.9482445718578642e-08
+      },
+      {
+        "bin_start": 910574.4440626637,
+        "bin_end": 987566.8310384722,
+        "count": 9,
+        "density": 1.1689467431147256e-08
+      },
+      {
+        "bin_start": 987566.8310384722,
+        "bin_end": 1064559.2180142812,
+        "count": 1,
+        "density": 1.2988297145719094e-09
+      }
+    ],
+    "cdf_curve": [
+      {
+        "value": -1245212.3912599827,
+        "cumulative_prob": 0.0
+      },
+      {
+        "value": -934054.1617619824,
+        "cumulative_prob": 0.01
+      },
+      {
+        "value": -849212.3743485337,
+        "cumulative_prob": 0.02
+      },
+      {
+        "value": -782728.1670427006,
+        "cumulative_prob": 0.03
+      },
+      {
+        "value": -737717.1085760521,
+        "cumulative_prob": 0.04
+      },
+      {
+        "value": -697187.0633707063,
+        "cumulative_prob": 0.05
+      },
+      {
+        "value": -667059.231008794,
+        "cumulative_prob": 0.06
+      },
+      {
+        "value": -643204.2885535907,
+        "cumulative_prob": 0.07
+      },
+      {
+        "value": -621024.6439667554,
+        "cumulative_prob": 0.08
+      },
+      {
+        "value": -599420.2459657452,
+        "cumulative_prob": 0.09
+      },
+      {
+        "value": -580020.6432903596,
+        "cumulative_prob": 0.1
+      },
+      {
+        "value": -560620.8478945624,
+        "cumulative_prob": 0.11
+      },
+      {
+        "value": -541848.0303909571,
+        "cumulative_prob": 0.12
+      },
+      {
+        "value": -526604.8358283098,
+        "cumulative_prob": 0.13
+      },
+      {
+        "value": -512318.6411937916,
+        "cumulative_prob": 0.14
+      },
+      {
+        "value": -496978.3734664571,
+        "cumulative_prob": 0.15
+      },
+      {
+        "value": -485148.31164823315,
+        "cumulative_prob": 0.16
+      },
+      {
+        "value": -468904.4459213197,
+        "cumulative_prob": 0.17
+      },
+      {
+        "value": -454321.2164456929,
+        "cumulative_prob": 0.18
+      },
+      {
+        "value": -440612.9891428625,
+        "cumulative_prob": 0.19
+      },
+      {
+        "value": -427043.4674538053,
+        "cumulative_prob": 0.2
+      },
+      {
+        "value": -412910.73154812865,
+        "cumulative_prob": 0.21
+      },
+      {
+        "value": -400898.6602193975,
+        "cumulative_prob": 0.22
+      },
+      {
+        "value": -389763.2376150929,
+        "cumulative_prob": 0.23
+      },
+      {
+        "value": -377808.72071685805,
+        "cumulative_prob": 0.24
+      },
+      {
+        "value": -364824.67070699297,
+        "cumulative_prob": 0.25
+      },
+      {
+        "value": -352301.74689670047,
+        "cumulative_prob": 0.26
+      },
+      {
+        "value": -342161.5647567796,
+        "cumulative_prob": 0.27
+      },
+      {
+        "value": -331011.6608570004,
+        "cumulative_prob": 0.28
+      },
+      {
+        "value": -319410.1224013466,
+        "cumulative_prob": 0.29
+      },
+      {
+        "value": -308499.73233793455,
+        "cumulative_prob": 0.3
+      },
+      {
+        "value": -297711.32124776935,
+        "cumulative_prob": 0.31
+      },
+      {
+        "value": -289468.2679021721,
+        "cumulative_prob": 0.32
+      },
+      {
+        "value": -278673.4414785166,
+        "cumulative_prob": 0.33
+      },
+      {
+        "value": -267690.8286427568,
+        "cumulative_prob": 0.34
+      },
+      {
+        "value": -256876.02254678556,
+        "cumulative_prob": 0.35000000000000003
+      },
+      {
+        "value": -247097.05493996933,
+        "cumulative_prob": 0.36
+      },
+      {
+        "value": -235580.2443063094,
+        "cumulative_prob": 0.37
+      },
+      {
+        "value": -226275.5319166232,
+        "cumulative_prob": 0.38
+      },
+      {
+        "value": -217604.93560813897,
+        "cumulative_prob": 0.39
+      },
+      {
+        "value": -207226.27539073894,
+        "cumulative_prob": 0.4
+      },
+      {
+        "value": -199332.29903549084,
+        "cumulative_prob": 0.41000000000000003
+      },
+      {
+        "value": -189547.87744483232,
+        "cumulative_prob": 0.42
+      },
+      {
+        "value": -179424.53445412157,
+        "cumulative_prob": 0.43
+      },
+      {
+        "value": -169706.58344258668,
+        "cumulative_prob": 0.44
+      },
+      {
+        "value": -160085.73896986374,
+        "cumulative_prob": 0.45
+      },
+      {
+        "value": -151689.82925227625,
+        "cumulative_prob": 0.46
+      },
+      {
+        "value": -142125.00525785124,
+        "cumulative_prob": 0.47000000000000003
+      },
+      {
+        "value": -131765.7265919912,
+        "cumulative_prob": 0.48
+      },
+      {
+        "value": -122289.95744978398,
+        "cumulative_prob": 0.49
+      },
+      {
+        "value": -113056.36243937095,
+        "cumulative_prob": 0.5
+      },
+      {
+        "value": -102010.83451596976,
+        "cumulative_prob": 0.51
+      },
+      {
+        "value": -91126.59785155994,
+        "cumulative_prob": 0.52
+      },
+      {
+        "value": -81679.31712113644,
+        "cumulative_prob": 0.53
+      },
+      {
+        "value": -71914.42696330538,
+        "cumulative_prob": 0.54
+      },
+      {
+        "value": -62808.462889083035,
+        "cumulative_prob": 0.55
+      },
+      {
+        "value": -52392.755455971965,
+        "cumulative_prob": 0.56
+      },
+      {
+        "value": -42394.80195638286,
+        "cumulative_prob": 0.5700000000000001
+      },
+      {
+        "value": -32476.50033120578,
+        "cumulative_prob": 0.58
+      },
+      {
+        "value": -24098.600589725836,
+        "cumulative_prob": 0.59
+      },
+      {
+        "value": -14731.371440475163,
+        "cumulative_prob": 0.6
+      },
+      {
+        "value": -6044.703978111301,
+        "cumulative_prob": 0.61
+      },
+      {
+        "value": 3681.0941286410634,
+        "cumulative_prob": 0.62
+      },
+      {
+        "value": 12848.465656615848,
+        "cumulative_prob": 0.63
+      },
+      {
+        "value": 20354.5979561035,
+        "cumulative_prob": 0.64
+      },
+      {
+        "value": 29924.893338116563,
+        "cumulative_prob": 0.65
+      },
+      {
+        "value": 39319.733577677776,
+        "cumulative_prob": 0.66
+      },
+      {
+        "value": 47998.830324077564,
+        "cumulative_prob": 0.67
+      },
+      {
+        "value": 58638.154868009406,
+        "cumulative_prob": 0.68
+      },
+      {
+        "value": 68691.76742143102,
+        "cumulative_prob": 0.6900000000000001
+      },
+      {
+        "value": 79264.82593731007,
+        "cumulative_prob": 0.7000000000000001
+      },
+      {
+        "value": 90310.43314526725,
+        "cumulative_prob": 0.71
+      },
+      {
+        "value": 98787.27947382862,
+        "cumulative_prob": 0.72
+      },
+      {
+        "value": 108263.687295813,
+        "cumulative_prob": 0.73
+      },
+      {
+        "value": 117790.16535402356,
+        "cumulative_prob": 0.74
+      },
+      {
+        "value": 130119.65334152375,
+        "cumulative_prob": 0.75
+      },
+      {
+        "value": 142149.98854288264,
+        "cumulative_prob": 0.76
+      },
+      {
+        "value": 153153.43647579296,
+        "cumulative_prob": 0.77
+      },
+      {
+        "value": 167041.24915048774,
+        "cumulative_prob": 0.78
+      },
+      {
+        "value": 178617.64729751012,
+        "cumulative_prob": 0.79
+      },
+      {
+        "value": 192452.71192427503,
+        "cumulative_prob": 0.8
+      },
+      {
+        "value": 204171.22065047175,
+        "cumulative_prob": 0.81
+      },
+      {
+        "value": 219312.7942333204,
+        "cumulative_prob": 0.8200000000000001
+      },
+      {
+        "value": 234069.42764200733,
+        "cumulative_prob": 0.8300000000000001
+      },
+      {
+        "value": 248163.929855953,
+        "cumulative_prob": 0.84
+      },
+      {
+        "value": 262728.9790387353,
+        "cumulative_prob": 0.85
+      },
+      {
+        "value": 278773.51555621554,
+        "cumulative_prob": 0.86
+      },
+      {
+        "value": 297152.6396856418,
+        "cumulative_prob": 0.87
+      },
+      {
+        "value": 314562.30254478677,
+        "cumulative_prob": 0.88
+      },
+      {
+        "value": 333729.90630653984,
+        "cumulative_prob": 0.89
+      },
+      {
+        "value": 353872.3802775665,
+        "cumulative_prob": 0.9
+      },
+      {
+        "value": 374679.75276548456,
+        "cumulative_prob": 0.91
+      },
+      {
+        "value": 396912.47576198896,
+        "cumulative_prob": 0.92
+      },
+      {
+        "value": 419511.199704715,
+        "cumulative_prob": 0.93
+      },
+      {
+        "value": 451024.5903688708,
+        "cumulative_prob": 0.9400000000000001
+      },
+      {
+        "value": 478825.6278784926,
+        "cumulative_prob": 0.9500000000000001
+      },
+      {
+        "value": 522250.90867828036,
+        "cumulative_prob": 0.96
+      },
+      {
+        "value": 566687.0940925115,
+        "cumulative_prob": 0.97
+      },
+      {
+        "value": 626629.6504642405,
+        "cumulative_prob": 0.98
+      },
+      {
+        "value": 709952.0391727157,
+        "cumulative_prob": 0.99
+      },
+      {
+        "value": 1064559.2180142812,
+        "cumulative_prob": 1.0
+      }
+    ],
+    "warnings": []
+  }
+}

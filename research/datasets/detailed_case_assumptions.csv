@@ -1,0 +1,36 @@
+parameter_key,parameter_label,value,unit,category,is_hypothetical,rationale
+case_title,Case Study Title,Pricing Operations Automation — Detailed Mode B Enterprise Case (Hypothetical),text,metadata,true,Explicitly labeled hypothetical financial services case study extending the simplified benchmark with realistic corporate cash flow mechanics.
+organization_label,Organization Label,Hypothetical Financial Services Organization,text,metadata,true,Academic MBO649 Track 2B comprehensive FCF analysis.
+mode,Cash Flow Mode,mode_b_detailed_fcf,enum,scope,true,Mode B Detailed unlevered Free Cash Flow incorporating taxes depreciation escalation delay and working capital.
+currency,Base Currency,INR,code,scope,true,All cash flows modeled in Indian Rupees (INR).
+horizon_years,Evaluation Horizon,5,years,timing,true,5-year enterprise automation lifecycle horizon.
+initial_outlay,Total Initial Investment Outlay (Year 0),2850000.0,INR,capex,true,Canonical Year 0 CapEx equal to sum of license infrastructure implementation and training components (never double-counted).
+software_license_cost,Year 0 Software License Cost,1050000.0,INR,capex_breakdown,true,Enterprise pricing rules engine and workflow orchestration software licenses.
+infrastructure_cost,Year 0 Infrastructure Cost,500000.0,INR,capex_breakdown,true,Secure staging production compute encrypted storage and HA failover setup.
+implementation_cost,Year 0 Integration & Implementation Cost,1000000.0,INR,capex_breakdown,true,Upstream pricing feed adapters ETL reconciliation scripts UAT and parallel-run cutover.
+training_cost,Year 0 Training & Change Management Cost,300000.0,INR,capex_breakdown,true,Analyst onboarding exception SOP documentation and control sign-off training.
+one_time_implementation_cost_y0,Additional Uncapitalized Year 0 Cost,0.0,INR,capex,true,Set to zero because implementation and training are captured in initial_outlay breakdown.
+annual_gross_savings,Gross Operational Savings Capacity (Full Run-Rate),1200000.0,INR_per_year,benefits,true,Theoretical annual FTE effort reallocation and manual error-rework avoidance prior to realization haircut.
+savings_realization_pct,Cash-Realizable Savings Ratio,0.85,decimal,benefits,true,85% converts to hard cash cost savings (1020000/yr); remaining 15% is non-monetizable capacity excluded to avoid double-counting.
+additional_annual_revenue,Incremental Annual Revenue / Fee Capture,120000.0,INR_per_year,benefits,true,Modest revenue recovery from reduced pricing quote leakage and faster institutional turnaround.
+implementation_delay_months,Implementation & Ramp Delay,3,months,timing,true,3-month onboarding and parallel-run stabilization reduces Year 1 operating benefit realization to 75%.
+annual_operating_cost,Annual Operating & Maintenance Cost (Year 1 Base),220000.0,INR_per_year,opex,true,Vendor AMC cloud runtime monitoring and Tier-2 operational support.
+revenue_growth_rate,Annual Benefit Escalation Rate,0.04,decimal,escalation,true,4.0% annual nominal escalation reflecting transaction volume growth and avoided wage inflation.
+cost_inflation_rate,Annual Operating Cost Inflation Rate,0.05,decimal,escalation,true,5.0% annual vendor support and cloud infrastructure cost inflation.
+price_basis,Price & Discounting Basis,nominal,enum,escalation,true,Nominal cash flows escalated explicitly and discounted at nominal corporate hurdle rate.
+inflation_rate,Reference Macro Inflation Rate,0.045,decimal,escalation,true,4.5% reference inflation index for real-vs-nominal Fisher diagnostics.
+tax_rate,Corporate Income Tax Rate,0.25,decimal,tax,true,25.0% baseline corporate tax rate applied to positive EBIT.
+allow_negative_tax_shield,Allow Negative EBIT Cash Tax Refund,false,boolean,tax,true,Conservative setting: operating losses do not generate immediate cash tax refunds unless offset at firm level.
+depreciation_method,Tax Depreciation Method,straight_line,enum,depreciation,true,Straight-line depreciation over 5-year useful life for software and infrastructure assets.
+depreciable_base,Depreciable Asset Base,2850000.0,INR,depreciation,true,Full initial capitalized outlay of 2850000.0 depreciated over useful life.
+useful_life_years,Depreciable Useful Life,5,years,depreciation,true,5-year straight-line amortization schedule (570000.0/yr).
+wdv_rate,Written-Down Value Rate (Reference),0.40,decimal,depreciation,true,40% WDV rate used when evaluating accelerated IT asset depreciation sensitivity.
+replacement_capex_year,Mid-Cycle Upgrade Year,3,year,capex,true,Planned Year 3 connector security and schema refresh.
+replacement_capex_amount,Mid-Cycle Replacement CapEx,150000.0,INR,capex,true,150000.0 Year 3 lifecycle refresh investment.
+initial_working_capital,Initial Onboarding Working Capital (Year 0),50000.0,INR,working_capital,true,Initial settlement float and operational buffer committed at deployment.
+working_capital_pct_of_savings,Incremental Working Capital Intensity,0.05,decimal,working_capital,true,5.0% of gross realized benefit tied up in settlement/billing timing buffers.
+recover_working_capital_at_end,Recover Working Capital at Horizon End,true,boolean,working_capital,true,Full cumulative net working capital released at Year 5 project closure.
+residual_value,Pre-Tax Terminal Salvage / Reusable Value,200000.0,INR,terminal,true,200000.0 Year 5 reusable hardware and license transfer value (taxed on gain over book value).
+discount_rate,Corporate Nominal Hurdle Rate,0.12,decimal,valuation,true,12.00% canonical nominal hurdle rate (aligned closely with 12.24% CAPM+WACC benchmark).
+reinvestment_rate,MIRR Reinvestment Rate,0.12,decimal,valuation,true,Interim positive cash flows reinvested at 12.00% cost of capital.
+finance_rate,MIRR Finance Rate,0.12,decimal,valuation,true,Negative cash outflows financed at 12.00% cost of capital.

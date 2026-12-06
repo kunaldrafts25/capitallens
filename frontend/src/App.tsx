@@ -1,34 +1,79 @@
-import { formatDecimalPercent, formatINR } from "./utils/formatters";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { useState } from "react";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { AppShell } from "./components/layout/AppShell";
+import { ProjectProvider } from "./context/ProjectContext";
+import { SettingsProvider } from "./context/SettingsContext";
+import { ThemeProvider } from "./context/ThemeContext";
+import { AssumptionsPage } from "./pages/AssumptionsPage";
+import { CashFlowsPage } from "./pages/CashFlowsPage";
+import { ComparePage } from "./pages/ComparePage";
+import { DashboardPage } from "./pages/DashboardPage";
+import { DecisionReportPage } from "./pages/DecisionReportPage";
+import { IrrLabPage } from "./pages/IrrLabPage";
+import { MonteCarloPage } from "./pages/MonteCarloPage";
+import { ProjectsPage } from "./pages/ProjectsPage";
+import { ResearchPage } from "./pages/ResearchPage";
+import { ScenariosPage } from "./pages/ScenariosPage";
+import { SensitivityPage } from "./pages/SensitivityPage";
+import { SettingsPage } from "./pages/SettingsPage";
+import { ValuationPage } from "./pages/ValuationPage";
+import { WaccPage } from "./pages/WaccPage";
 
-export function App() {
+function AppRoutes() {
   return (
-    <main className="min-h-screen bg-slate-50 px-6 py-10 text-slate-900">
-      <div className="mx-auto max-w-4xl rounded-xl border border-slate-200 bg-white p-8 shadow-sm">
-        <p className="text-xs font-semibold tracking-wider text-indigo-600 uppercase">
-          Hypothetical Financial Services Case Study
-        </p>
-        <h1 className="mt-2 text-3xl font-bold tracking-tight">CapitalLens</h1>
-        <p className="mt-1 text-slate-600">
-          Intelligent Capital Budgeting and Investment Decision Support
-        </p>
-        <dl className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
-          <div className="rounded-lg bg-slate-50 p-4">
-            <dt className="text-xs text-slate-500">Benchmark Outlay</dt>
-            <dd className="mt-1 text-lg font-semibold">{formatINR(2500000, 0)}</dd>
-          </div>
-          <div className="rounded-lg bg-slate-50 p-4">
-            <dt className="text-xs text-slate-500">Benchmark NPV (12%)</dt>
-            <dd className="mt-1 text-lg font-semibold text-emerald-700">
-              {formatINR(203582.15)}
-            </dd>
-          </div>
-          <div className="rounded-lg bg-slate-50 p-4">
-            <dt className="text-xs text-slate-500">Benchmark IRR</dt>
-            <dd className="mt-1 text-lg font-semibold">{formatDecimalPercent(0.15238237, 2)}</dd>
-          </div>
-        </dl>
-      </div>
-    </main>
+    <AppShell>
+      <Routes>
+        <Route path="/" element={<DashboardPage />} />
+        <Route path="/projects" element={<ProjectsPage />} />
+        <Route path="/projects/:id/assumptions" element={<AssumptionsPage />} />
+        <Route path="/projects/:id/cash-flows" element={<CashFlowsPage />} />
+        <Route path="/projects/:id/valuation" element={<ValuationPage />} />
+        <Route path="/projects/:id/wacc" element={<WaccPage />} />
+        <Route path="/projects/:id/scenarios" element={<ScenariosPage />} />
+        <Route path="/projects/:id/sensitivity" element={<SensitivityPage />} />
+        <Route path="/projects/:id/monte-carlo" element={<MonteCarloPage />} />
+        <Route path="/irr-lab" element={<IrrLabPage />} />
+        <Route path="/compare" element={<ComparePage />} />
+        <Route path="/projects/:id/report" element={<DecisionReportPage />} />
+        <Route path="/research" element={<ResearchPage />} />
+        <Route path="/settings" element={<SettingsPage />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+    </AppShell>
+  );
+}
+
+export function App({
+  queryClient: externalClient,
+}: {
+  queryClient?: QueryClient;
+} = {}) {
+  const [defaultClient] = useState(
+    () =>
+      externalClient ??
+      new QueryClient({
+        defaultOptions: {
+          queries: {
+            refetchOnWindowFocus: false,
+            retry: 1,
+          },
+        },
+      }),
+  );
+
+  return (
+    <QueryClientProvider client={defaultClient}>
+      <ThemeProvider>
+        <SettingsProvider>
+          <BrowserRouter>
+            <ProjectProvider>
+              <AppRoutes />
+            </ProjectProvider>
+          </BrowserRouter>
+        </SettingsProvider>
+      </ThemeProvider>
+    </QueryClientProvider>
   );
 }
 

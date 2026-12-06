@@ -1,0 +1,464 @@
+{
+  "is_hypothetical": true,
+  "mode_a_items": [
+    {
+      "variable_key": "annual_gross_savings",
+      "variable_label": "Annual Gross Savings",
+      "base_value": 900000.0,
+      "break_even_value": 843524.3298526222,
+      "margin_of_safety_pct": 0.06275074460819752,
+      "achieved": true,
+      "interpretation": "Project breaks even at \u20b98,43,524.33 annual gross savings (6.28% margin of safety)."
+    },
+    {
+      "variable_key": "initial_outlay",
+      "variable_label": "Initial Capital Outlay",
+      "base_value": 2500000.0,
+      "break_even_value": 2703582.1517587537,
+      "margin_of_safety_pct": 0.08143286070350148,
+      "achieved": true,
+      "interpretation": "Maximum tolerable initial outlay for NPV = 0 is \u20b927,03,582.15 (8.14% CapEx tolerance buffer)."
+    },
+    {
+      "variable_key": "annual_operating_cost",
+      "variable_label": "Annual Operating Cost",
+      "base_value": 150000.0,
+      "break_even_value": 206475.67014737765,
+      "margin_of_safety_pct": 0.3765044676491843,
+      "achieved": true,
+      "interpretation": "Annual operating cost can rise up to \u20b92,06,475.67 before NPV turns negative (37.65% opex headroom)."
+    },
+    {
+      "variable_key": "discount_rate",
+      "variable_label": "Discount / Hurdle Rate",
+      "base_value": 0.12,
+      "break_even_value": 0.1523823711663064,
+      "margin_of_safety_pct": 0.2698530930525534,
+      "achieved": true,
+      "interpretation": "NPV reaches zero at a hurdle rate of 15.2382% (vs baseline 12.00%)."
+    },
+    {
+      "variable_key": "savings_realization_pct",
+      "variable_label": "Savings Realization %",
+      "base_value": 1.0,
+      "break_even_value": null,
+      "margin_of_safety_pct": null,
+      "achieved": false,
+      "interpretation": "savings_realization_pct applies only in Mode B (Detailed FCF); Mode A Direct assumes 100% baseline savings. Equivalent Mode A gross savings threshold is 93.72% of baseline gross savings."
+    }
+  ],
+  "mode_b_items": [
+    {
+      "variable_key": "annual_gross_savings",
+      "variable_label": "Annual Gross Savings",
+      "base_value": 1200000.0,
+      "break_even_value": 1159154.140835497,
+      "margin_of_safety_pct": 0.03403821597041912,
+      "achieved": true,
+      "interpretation": "Project breaks even at \u20b911,59,154.14 annual gross savings (3.40% margin of safety)."
+    },
+    {
+      "variable_key": "initial_outlay",
+      "variable_label": "Initial Capital Outlay",
+      "base_value": 2850000.0,
+      "break_even_value": 2944417.1255416623,
+      "margin_of_safety_pct": 0.03312881597953064,
+      "achieved": true,
+      "interpretation": "Maximum tolerable initial outlay for NPV = 0 is \u20b929,44,417.13 (3.31% CapEx tolerance buffer)."
+    },
+    {
+      "variable_key": "annual_operating_cost",
+      "variable_label": "Annual Operating Cost",
+      "base_value": 220000.0,
+      "break_even_value": 251951.23681332695,
+      "margin_of_safety_pct": 0.1452328946060316,
+      "achieved": true,
+      "interpretation": "Annual operating cost can rise up to \u20b92,51,951.24 before NPV turns negative (14.52% opex headroom)."
+    },
+    {
+      "variable_key": "discount_rate",
+      "variable_label": "Discount / Hurdle Rate",
+      "base_value": 0.12,
+      "break_even_value": 0.1317124487956894,
+      "margin_of_safety_pct": 0.09760373996407848,
+      "achieved": true,
+      "interpretation": "NPV reaches zero at a hurdle rate of 13.1712% (vs baseline 12.00%)."
+    },
+    {
+      "variable_key": "savings_realization_pct",
+      "variable_label": "Savings Realization %",
+      "base_value": 0.85,
+      "break_even_value": 0.8210675164251442,
+      "margin_of_safety_pct": 0.03403821597041857,
+      "achieved": true,
+      "interpretation": "At least 82.11% of baseline gross savings must be realized for NPV = 0 (3.40% margin of safety)."
+    }
+  ],
+  "items": [
+    {
+      "variable_key": "annual_gross_savings",
+      "variable_label": "Annual Gross Savings",
+      "base_value": 900000.0,
+      "break_even_value": 843524.3298526222,
+      "margin_of_safety_pct": 0.06275074460819752,
+      "achieved": true,
+      "interpretation": "Project breaks even at \u20b98,43,524.33 annual gross savings (6.28% margin of safety)."
+    },
+    {
+      "variable_key": "initial_outlay",
+      "variable_label": "Initial Capital Outlay",
+      "base_value": 2500000.0,
+      "break_even_value": 2703582.1517587537,
+      "margin_of_safety_pct": 0.08143286070350148,
+      "achieved": true,
+      "interpretation": "Maximum tolerable initial outlay for NPV = 0 is \u20b927,03,582.15 (8.14% CapEx tolerance buffer)."
+    },
+    {
+      "variable_key": "annual_operating_cost",
+      "variable_label": "Annual Operating Cost",
+      "base_value": 150000.0,
+      "break_even_value": 206475.67014737765,
+      "margin_of_safety_pct": 0.3765044676491843,
+      "achieved": true,
+      "interpretation": "Annual operating cost can rise up to \u20b92,06,475.67 before NPV turns negative (37.65% opex headroom)."
+    },
+    {
+      "variable_key": "discount_rate",
+      "variable_label": "Discount / Hurdle Rate",
+      "base_value": 0.12,
+      "break_even_value": 0.1523823711663064,
+      "margin_of_safety_pct": 0.2698530930525534,
+      "achieved": true,
+      "interpretation": "NPV reaches zero at a hurdle rate of 15.2382% (vs baseline 12.00%)."
+    },
+    {
+      "variable_key": "savings_realization_pct",
+      "variable_label": "Savings Realization %",
+      "base_value": 1.0,
+      "break_even_value": null,
+      "margin_of_safety_pct": null,
+      "achieved": false,
+      "interpretation": "savings_realization_pct applies only in Mode B (Detailed FCF); Mode A Direct assumes 100% baseline savings. Equivalent Mode A gross savings threshold is 93.72% of baseline gross savings."
+    }
+  ],
+  "two_way_grid": {
+    "x_variable": "discount_rate",
+    "y_variable": "annual_gross_savings",
+    "x_values": [
+      0.08,
+      0.09,
+      0.1,
+      0.11,
+      0.12,
+      0.13,
+      0.14,
+      0.15,
+      0.16,
+      0.17,
+      0.18
+    ],
+    "y_values": [
+      650000.0,
+      700000.0,
+      750000.0,
+      800000.0,
+      850000.0,
+      900000.0,
+      950000.0,
+      1000000.0,
+      1050000.0,
+      1100000.0,
+      1150000.0
+    ],
+    "npv_matrix": [
+      [
+        -503644.98146095825,
+        -555174.368324142,
+        -604606.6152957759,
+        -652051.4911752681,
+        -697611.8988274978,
+        -741384.3692286471,
+        -783459.51557077,
+        -823922.4509942988,
+        -862853.1731693819,
+        -900326.9186353923,
+        -936414.4895290511
+      ],
+      [
+        -304009.47960705403,
+        -360691.8051565564,
+        -415067.27682535374,
+        -467256.6402927949,
+        -517373.08871024754,
+        -565522.8061515116,
+        -611805.467127847,
+        -656314.6960937288,
+        -699138.4904863201,
+        -740359.6104989315,
+        -780055.9384819563
+      ],
+      [
+        -104373.97775314935,
+        -166209.24198897043,
+        -225527.9383549313,
+        -282461.7894103215,
+        -337134.27859299723,
+        -389661.2430743766,
+        -440151.41868492425,
+        -488706.9411931583,
+        -535423.8078032583,
+        -580392.3023624702,
+        -623697.3874348612
+      ],
+      [
+        95261.52410075488,
+        28273.32117861556,
+        -35988.59988450864,
+        -97666.9385278481,
+        -156895.46847574692,
+        -213799.6799972416,
+        -268497.370242001,
+        -321099.1862925887,
+        -371709.1251201965,
+        -420424.99422601005,
+        -467338.8363877665
+      ],
+      [
+        294897.02595465863,
+        222755.88434620108,
+        153550.73858591355,
+        87127.9123546253,
+        23343.34164150292,
+        -37938.11692010565,
+        -96843.32179907849,
+        -153491.43139201822,
+        -207994.44243713515,
+        -260457.6860895492,
+        -310980.2853406719
+      ],
+      [
+        494532.5278085633,
+        417238.4475137871,
+        343090.0770563362,
+        271922.76323709823,
+        203582.1517587537,
+        137923.44615702983,
+        74810.72664384497,
+        14116.323508552276,
+        -44279.759754072875,
+        -100490.37795308838,
+        -154621.7342935768
+      ],
+      [
+        694168.0296624675,
+        611721.0106813731,
+        532629.4155267589,
+        456717.61411957117,
+        383820.96187600354,
+        313785.0092341653,
+        246464.77508676797,
+        181724.0784091223,
+        119434.92292898893,
+        59476.93018337246,
+        1736.816753518302
+      ],
+      [
+        893803.5315163713,
+        806203.5738489591,
+        722168.7539971811,
+        641512.4650020446,
+        564059.7719932534,
+        489646.57231129985,
+        418118.82352969097,
+        349331.83330969233,
+        283149.60561205074,
+        219444.23831983376,
+        158095.36780061293
+      ],
+      [
+        1093439.033370276,
+        1000686.1370165446,
+        911708.0924676028,
+        826307.3158845175,
+        744298.5821105037,
+        665508.1353884358,
+        589772.871972614,
+        516939.5882102628,
+        446864.28829511255,
+        379411.54645629367,
+        314453.9188477085
+      ],
+      [
+        1293074.5352241802,
+        1195168.70018413,
+        1101247.430938026,
+        1011102.1667669904,
+        924537.392227754,
+        841369.6984655713,
+        761426.920415537,
+        684547.3431108329,
+        610578.9709781744,
+        539378.8545927554,
+        470812.46989480313
+      ],
+      [
+        1492710.0370780835,
+        1389651.263351716,
+        1290786.7694084481,
+        1195897.0176494638,
+        1104776.2023450043,
+        1017231.2615427058,
+        933080.96885846,
+        852155.0980114024,
+        774293.6536612362,
+        699346.1627292153,
+        627171.0209418978
+      ]
+    ],
+    "irr_matrix": [
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.03263495817782641,
+        0.03263495817782641,
+        0.03263495817782641,
+        0.03263495817782641,
+        0.03263495817782641,
+        0.03263495817782641,
+        0.03263495817782641,
+        0.03263495817782641,
+        0.03263495817782641,
+        0.03263495817782641,
+        0.03263495817782641
+      ],
+      [
+        0.06402240764310106,
+        0.06402240764310106,
+        0.06402240764310106,
+        0.06402240764310106,
+        0.06402240764310106,
+        0.06402240764310106,
+        0.06402240764310106,
+        0.06402240764310106,
+        0.06402240764310106,
+        0.06402240764310106,
+        0.06402240764310106
+      ],
+      [
+        0.09434890745185996,
+        0.09434890745185996,
+        0.09434890745185996,
+        0.09434890745185996,
+        0.09434890745185996,
+        0.09434890745185996,
+        0.09434890745185996,
+        0.09434890745185996,
+        0.09434890745185996,
+        0.09434890745185996,
+        0.09434890745185996
+      ],
+      [
+        0.12376241456867564,
+        0.12376241456867564,
+        0.12376241456867564,
+        0.12376241456867564,
+        0.12376241456867564,
+        0.12376241456867564,
+        0.12376241456867564,
+        0.12376241456867564,
+        0.12376241456867564,
+        0.12376241456867564,
+        0.12376241456867564
+      ],
+      [
+        0.1523823711663064,
+        0.1523823711663064,
+        0.1523823711663064,
+        0.1523823711663064,
+        0.1523823711663064,
+        0.1523823711663064,
+        0.1523823711663064,
+        0.1523823711663064,
+        0.1523823711663064,
+        0.1523823711663064,
+        0.1523823711663064
+      ],
+      [
+        0.18030666893029257,
+        0.18030666893029257,
+        0.18030666893029257,
+        0.18030666893029257,
+        0.18030666893029257,
+        0.18030666893029257,
+        0.18030666893029257,
+        0.18030666893029257,
+        0.18030666893029257,
+        0.18030666893029257,
+        0.18030666893029257
+      ],
+      [
+        0.20761658990373363,
+        0.20761658990373363,
+        0.20761658990373363,
+        0.20761658990373363,
+        0.20761658990373363,
+        0.20761658990373363,
+        0.20761658990373363,
+        0.20761658990373363,
+        0.20761658990373363,
+        0.20761658990373363,
+        0.20761658990373363
+      ],
+      [
+        0.23438039495420046,
+        0.23438039495420046,
+        0.23438039495420046,
+        0.23438039495420046,
+        0.23438039495420046,
+        0.23438039495420046,
+        0.23438039495420046,
+        0.23438039495420046,
+        0.23438039495420046,
+        0.23438039495420046,
+        0.23438039495420046
+      ],
+      [
+        0.2606559837967328,
+        0.2606559837967328,
+        0.2606559837967328,
+        0.2606559837967328,
+        0.2606559837967328,
+        0.2606559837967328,
+        0.2606559837967328,
+        0.2606559837967328,
+        0.2606559837967328,
+        0.2606559837967328,
+        0.2606559837967328
+      ],
+      [
+        0.2864929024976759,
+        0.2864929024976759,
+        0.2864929024976759,
+        0.2864929024976759,
+        0.2864929024976759,
+        0.2864929024976759,
+        0.2864929024976759,
+        0.2864929024976759,
+        0.2864929024976759,
+        0.2864929024976759,
+        0.2864929024976759
+      ]
+    ]
+  }
+}

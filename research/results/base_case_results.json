@@ -1,0 +1,304 @@
+{
+  "case_id": "base_mode_a_benchmark",
+  "is_hypothetical": true,
+  "organization_label": "Hypothetical Financial Services Organization",
+  "disclaimer": "All figures, workflows, cash flow schedules, and parameters represent a hypothetical financial services pricing operations automation case study developed strictly for academic evaluation. No real-world confidential corporate or HSBC data is used or claimed.",
+  "academic_context": {
+    "institution": "Manipal Academy of Higher Education (MAHE)",
+    "program": "MBA Finance, Semester 4",
+    "course": "MBO649 \u2014 Capstone Project, Track 2B (Coursera Capstone Project)",
+    "student": "Sweta Kumari",
+    "reference_courses": [
+      "Introduction to Finance: The Basics (University of Illinois Urbana-Champaign \u2014 UIUC)",
+      "Corporate Finance Essentials (IESE Business School, Module 6)"
+    ],
+    "report_title": "Financial Feasibility and Investment Evaluation of Pricing Operations Automation Using NPV and IRR",
+    "submission_format": "Annexure 6"
+  },
+  "discount_rate": 0.12,
+  "npv": 203582.1517587537,
+  "irr": 0.1523823711663064,
+  "irr_status": "single_root",
+  "mirr": 0.1376742674301603,
+  "profitability_index": 1.0814328607035013,
+  "simple_payback_years": 3.3333333333333335,
+  "discounted_payback_years": 4.521624917333335,
+  "total_roi": 0.5,
+  "annualized_roi": 0.1,
+  "pv_of_inflows": 2703582.151758753,
+  "pv_of_outflows": 2500000.0,
+  "irr_roots": [
+    0.1523823711663064
+  ],
+  "sign_changes_count": 1,
+  "irr_warning": null,
+  "mirr_finance_rate": 0.12,
+  "mirr_reinvestment_rate": 0.12,
+  "npv_profile": [
+    {
+      "rate": 0.0,
+      "npv": 1250000.0
+    },
+    {
+      "rate": 0.01,
+      "npv": 1140073.4294938403
+    },
+    {
+      "rate": 0.02,
+      "npv": 1035094.6313781529
+    },
+    {
+      "rate": 0.03,
+      "npv": 934780.3903959002
+    },
+    {
+      "rate": 0.04,
+      "npv": 838866.7482621535
+    },
+    {
+      "rate": 0.05,
+      "npv": 747107.5029731141
+    },
+    {
+      "rate": 0.06,
+      "npv": 659272.8391742841
+    },
+    {
+      "rate": 0.07,
+      "npv": 575148.0769606954
+    },
+    {
+      "rate": 0.08,
+      "npv": 494532.5278085633
+    },
+    {
+      "rate": 0.09,
+      "npv": 417238.4475137871
+    },
+    {
+      "rate": 0.1,
+      "npv": 343090.0770563362
+    },
+    {
+      "rate": 0.11,
+      "npv": 271922.76323709823
+    },
+    {
+      "rate": 0.12,
+      "npv": 203582.1517587537
+    },
+    {
+      "rate": 0.13,
+      "npv": 137923.44615702983
+    },
+    {
+      "rate": 0.14,
+      "npv": 74810.72664384497
+    },
+    {
+      "rate": 0.15,
+      "npv": 14116.323508552276
+    },
+    {
+      "rate": 0.1523823711663064,
+      "npv": 1.3969838619232178e-09
+    },
+    {
+      "rate": 0.16,
+      "npv": -44279.759754072875
+    },
+    {
+      "rate": 0.17,
+      "npv": -100490.37795308838
+    },
+    {
+      "rate": 0.18,
+      "npv": -154621.7342935768
+    },
+    {
+      "rate": 0.19,
+      "npv": -206773.83262239397
+    },
+    {
+      "rate": 0.2,
+      "npv": -257040.89506172854
+    },
+    {
+      "rate": 0.21,
+      "npv": -305511.7479626131
+    },
+    {
+      "rate": 0.22,
+      "npv": -352270.1788389669
+    },
+    {
+      "rate": 0.23,
+      "npv": -397395.2666984289
+    },
+    {
+      "rate": 0.24,
+      "npv": -440961.68796622683
+    },
+    {
+      "rate": 0.25,
+      "npv": -483040.0
+    },
+    {
+      "rate": 0.26,
+      "npv": -523696.90401454736
+    },
+    {
+      "rate": 0.27,
+      "npv": -562995.4890739571
+    },
+    {
+      "rate": 0.28,
+      "npv": -600995.4586625099
+    },
+    {
+      "rate": 0.29,
+      "npv": -637753.3412137192
+    },
+    {
+      "rate": 0.3,
+      "npv": -673322.6858572613
+    },
+    {
+      "rate": 0.31,
+      "npv": -707754.2445352764
+    },
+    {
+      "rate": 0.32,
+      "npv": -741096.1415412384
+    },
+    {
+      "rate": 0.33,
+      "npv": -773394.0314454916
+    },
+    {
+      "rate": 0.34,
+      "npv": -804691.2462905566
+    },
+    {
+      "rate": 0.35,
+      "npv": -835028.9328657582
+    }
+  ],
+  "cash_flows": [
+    {
+      "period": 0,
+      "label": "Year 0",
+      "gross_benefit": 0.0,
+      "operating_cost": 0.0,
+      "ebitda": 0.0,
+      "depreciation": 0.0,
+      "ebit": 0.0,
+      "tax": 0.0,
+      "nopat": 0.0,
+      "capex_outflow": 2500000.0,
+      "delta_working_capital": 0.0,
+      "terminal_value": 0.0,
+      "net_cash_flow": -2500000.0,
+      "discount_factor": 1.0,
+      "present_value": -2500000.0,
+      "cumulative_cash_flow": -2500000.0,
+      "cumulative_present_value": -2500000.0
+    },
+    {
+      "period": 1,
+      "label": "Year 1",
+      "gross_benefit": 900000.0,
+      "operating_cost": 150000.0,
+      "ebitda": 750000.0,
+      "depreciation": 0.0,
+      "ebit": 750000.0,
+      "tax": 0.0,
+      "nopat": 750000.0,
+      "capex_outflow": 0.0,
+      "delta_working_capital": 0.0,
+      "terminal_value": 0.0,
+      "net_cash_flow": 750000.0,
+      "discount_factor": 0.8928571428571428,
+      "present_value": 669642.857142857,
+      "cumulative_cash_flow": -1750000.0,
+      "cumulative_present_value": -1830357.142857143
+    },
+    {
+      "period": 2,
+      "label": "Year 2",
+      "gross_benefit": 900000.0,
+      "operating_cost": 150000.0,
+      "ebitda": 750000.0,
+      "depreciation": 0.0,
+      "ebit": 750000.0,
+      "tax": 0.0,
+      "nopat": 750000.0,
+      "capex_outflow": 0.0,
+      "delta_working_capital": 0.0,
+      "terminal_value": 0.0,
+      "net_cash_flow": 750000.0,
+      "discount_factor": 0.7971938775510203,
+      "present_value": 597895.4081632652,
+      "cumulative_cash_flow": -1000000.0,
+      "cumulative_present_value": -1232461.7346938779
+    },
+    {
+      "period": 3,
+      "label": "Year 3",
+      "gross_benefit": 900000.0,
+      "operating_cost": 150000.0,
+      "ebitda": 750000.0,
+      "depreciation": 0.0,
+      "ebit": 750000.0,
+      "tax": 0.0,
+      "nopat": 750000.0,
+      "capex_outflow": 0.0,
+      "delta_working_capital": 0.0,
+      "terminal_value": 0.0,
+      "net_cash_flow": 750000.0,
+      "discount_factor": 0.7117802478134109,
+      "present_value": 533835.1858600582,
+      "cumulative_cash_flow": -250000.0,
+      "cumulative_present_value": -698626.5488338197
+    },
+    {
+      "period": 4,
+      "label": "Year 4",
+      "gross_benefit": 900000.0,
+      "operating_cost": 150000.0,
+      "ebitda": 750000.0,
+      "depreciation": 0.0,
+      "ebit": 750000.0,
+      "tax": 0.0,
+      "nopat": 750000.0,
+      "capex_outflow": 0.0,
+      "delta_working_capital": 0.0,
+      "terminal_value": 0.0,
+      "net_cash_flow": 750000.0,
+      "discount_factor": 0.6355180784048311,
+      "present_value": 476638.5588036233,
+      "cumulative_cash_flow": 500000.0,
+      "cumulative_present_value": -221987.99003019638
+    },
+    {
+      "period": 5,
+      "label": "Year 5",
+      "gross_benefit": 900000.0,
+      "operating_cost": 150000.0,
+      "ebitda": 750000.0,
+      "depreciation": 0.0,
+      "ebit": 750000.0,
+      "tax": 0.0,
+      "nopat": 750000.0,
+      "capex_outflow": 0.0,
+      "delta_working_capital": 0.0,
+      "terminal_value": 0.0,
+      "net_cash_flow": 750000.0,
+      "discount_factor": 0.5674268557185992,
+      "present_value": 425570.1417889494,
+      "cumulative_cash_flow": 1250000.0,
+      "cumulative_present_value": 203582.151758753
+    }
+  ],
+  "warnings": []
+}

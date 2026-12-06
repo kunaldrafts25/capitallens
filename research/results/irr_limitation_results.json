@@ -1,0 +1,3431 @@
+{
+  "case_count": 7,
+  "cases": [
+    {
+      "case_id": "multiple_roots",
+      "title": "Multiple IRRs on Non-Conventional Cash Flows",
+      "academic_concept": "Descartes' Rule of Signs & Non-Conventional Cash Flow Polynomials",
+      "discount_rate": 0.15,
+      "options": [
+        {
+          "label": "Non-Conventional Project ([-100, +230, -132])",
+          "cash_flows": [
+            -100.0,
+            230.0,
+            -132.0
+          ],
+          "valuation": {
+            "discount_rate": 0.15,
+            "npv": 0.18903591682419574,
+            "irr": null,
+            "irr_status": "multiple_roots",
+            "mirr": 0.1505438638279908,
+            "profitability_index": 1.0018903591682422,
+            "simple_payback_years": 0.43478260869565216,
+            "discounted_payback_years": 0.49999999999999994,
+            "total_roi": -0.02,
+            "annualized_roi": -0.01,
+            "pv_of_inflows": 200.00000000000003,
+            "pv_of_outflows": 199.8109640831758,
+            "irr_roots": [
+              0.10000000000000009,
+              0.19999999999999976
+            ],
+            "sign_changes_count": 2,
+            "irr_warning": "Multiple real IRRs detected (2 roots: 10.0000%, 20.0000%) due to 2 cash flow sign changes. Unique IRR is undefined; rely on NPV and MIRR.",
+            "mirr_finance_rate": 0.15,
+            "mirr_reinvestment_rate": 0.15,
+            "npv_profile": [
+              {
+                "rate": 0.0,
+                "npv": -2.0
+              },
+              {
+                "rate": 0.05,
+                "npv": -0.6802721088435391
+              },
+              {
+                "rate": 0.1,
+                "npv": 0.0
+              },
+              {
+                "rate": 0.15,
+                "npv": 0.18903591682419574
+              },
+              {
+                "rate": 0.19999999999999976,
+                "npv": 0.0
+              },
+              {
+                "rate": 0.25,
+                "npv": -0.480000000000004
+              },
+              {
+                "rate": 0.3,
+                "npv": -1.183431952662744
+              }
+            ],
+            "cash_flows": [
+              {
+                "period": 0,
+                "label": "Year 0",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 100.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": -100.0,
+                "discount_factor": 1.0,
+                "present_value": -100.0,
+                "cumulative_cash_flow": -100.0,
+                "cumulative_present_value": -100.0
+              },
+              {
+                "period": 1,
+                "label": "Year 1",
+                "gross_benefit": 230.0,
+                "operating_cost": 0.0,
+                "ebitda": 230.0,
+                "depreciation": 0.0,
+                "ebit": 230.0,
+                "tax": 0.0,
+                "nopat": 230.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 230.0,
+                "discount_factor": 0.8695652173913044,
+                "present_value": 200.00000000000003,
+                "cumulative_cash_flow": 130.0,
+                "cumulative_present_value": 100.00000000000003
+              },
+              {
+                "period": 2,
+                "label": "Year 2",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": -132.0,
+                "discount_factor": 0.7561436672967865,
+                "present_value": -99.81096408317582,
+                "cumulative_cash_flow": -2.0,
+                "cumulative_present_value": 0.18903591682420995
+              }
+            ],
+            "warnings": [
+              "Simple Payback initially recovered by Year 1, but later negative cash flows reverse cumulative recovery in Year(s) 2.",
+              "Cash flows include negative outflows / CapEx beyond Year 0; standard Year-0 Profitability Index (PV(t>=1)/|CF0|) does not separate later capital outlays.",
+              "Multiple real IRRs detected (2 roots: 10.0000%, 20.0000%) due to 2 cash flow sign changes. Unique IRR is undefined; rely on NPV and MIRR."
+            ]
+          }
+        }
+      ],
+      "crossover_rate": null,
+      "incremental_cash_flows": null,
+      "incremental_valuation": null,
+      "naive_irr_choice": "Ambiguous (two valid IRRs: 10.00% and 20.00%)",
+      "npv_recommended_choice": "Accept at 15% hurdle (NPV = +0.19 > 0; reject outside 10%\u201320%)",
+      "explanation": "Because the cash flow stream changes sign twice (- -> + -> -), the NPV equation has two positive real roots: 10.00% and 20.00%. Standard IRR rules break down; NPV is positive only between 10% and 20% and negative outside that band."
+    },
+    {
+      "case_id": "no_real_irr",
+      "title": "Absence of Any Real IRR Root",
+      "academic_concept": "Sign-Invariant & Complex-Root NPV Polynomials",
+      "discount_rate": 0.1,
+      "options": [
+        {
+          "label": "All-Positive Stream ([+1L, +1.2L, +1.4L])",
+          "cash_flows": [
+            100000.0,
+            120000.0,
+            140000.0
+          ],
+          "valuation": {
+            "discount_rate": 0.1,
+            "npv": 324793.3884297521,
+            "irr": null,
+            "irr_status": "no_real_root",
+            "mirr": null,
+            "profitability_index": null,
+            "simple_payback_years": null,
+            "discounted_payback_years": null,
+            "total_roi": null,
+            "annualized_roi": null,
+            "pv_of_inflows": 324793.3884297521,
+            "pv_of_outflows": 0.0,
+            "irr_roots": [],
+            "sign_changes_count": 0,
+            "irr_warning": "Cash flows have no sign change (all non-negative or all non-positive); no real IRR exists.",
+            "mirr_finance_rate": 0.1,
+            "mirr_reinvestment_rate": 0.1,
+            "npv_profile": [
+              {
+                "rate": 0.0,
+                "npv": 360000.0
+              },
+              {
+                "rate": 0.01,
+                "npv": 356053.32810508774
+              },
+              {
+                "rate": 0.02,
+                "npv": 352210.68819684733
+              },
+              {
+                "rate": 0.03,
+                "npv": 348468.2816476576
+              },
+              {
+                "rate": 0.04,
+                "npv": 344822.4852071005
+              },
+              {
+                "rate": 0.05,
+                "npv": 341269.84126984124
+              },
+              {
+                "rate": 0.06,
+                "npv": 337807.0487718049
+              },
+              {
+                "rate": 0.07,
+                "npv": 334430.95466853003
+              },
+              {
+                "rate": 0.08,
+                "npv": 331138.54595336074
+              },
+              {
+                "rate": 0.09,
+                "npv": 327926.94217658445
+              },
+              {
+                "rate": 0.1,
+                "npv": 324793.3884297521
+              },
+              {
+                "rate": 0.11,
+                "npv": 321735.24876227573
+              },
+              {
+                "rate": 0.12,
+                "npv": 318750.0
+              },
+              {
+                "rate": 0.13,
+                "npv": 315835.2259378182
+              },
+              {
+                "rate": 0.14,
+                "npv": 312988.6118805787
+              },
+              {
+                "rate": 0.15,
+                "npv": 310207.9395085067
+              },
+              {
+                "rate": 0.16,
+                "npv": 307491.08204518433
+              },
+              {
+                "rate": 0.17,
+                "npv": 304835.99970779463
+              },
+              {
+                "rate": 0.18,
+                "npv": 302240.7354208561
+              },
+              {
+                "rate": 0.19,
+                "npv": 299703.4107760751
+              },
+              {
+                "rate": 0.2,
+                "npv": 297222.22222222225
+              },
+              {
+                "rate": 0.21,
+                "npv": 294795.43747011817
+              },
+              {
+                "rate": 0.22,
+                "npv": 292421.3920988982
+              },
+              {
+                "rate": 0.23,
+                "npv": 290098.48635071714
+              },
+              {
+                "rate": 0.24,
+                "npv": 287825.1821019772
+              },
+              {
+                "rate": 0.25,
+                "npv": 285600.0
+              },
+              {
+                "rate": 0.26,
+                "npv": 283421.51675485005
+              },
+              {
+                "rate": 0.27,
+                "npv": 281288.36257672514
+              },
+              {
+                "rate": 0.28,
+                "npv": 279199.21875
+              },
+              {
+                "rate": 0.29,
+                "npv": 277152.8153356168
+              },
+              {
+                "rate": 0.3,
+                "npv": 275147.92899408285
+              },
+              {
+                "rate": 0.31,
+                "npv": 273183.38092185766
+              },
+              {
+                "rate": 0.32,
+                "npv": 271258.03489439853
+              },
+              {
+                "rate": 0.33,
+                "npv": 269370.79540957656
+              },
+              {
+                "rate": 0.34,
+                "npv": 267520.60592559585
+              },
+              {
+                "rate": 0.35,
+                "npv": 265706.44718792866
+              }
+            ],
+            "cash_flows": [
+              {
+                "period": 0,
+                "label": "Year 0",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 100000.0,
+                "discount_factor": 1.0,
+                "present_value": 100000.0,
+                "cumulative_cash_flow": 100000.0,
+                "cumulative_present_value": 100000.0
+              },
+              {
+                "period": 1,
+                "label": "Year 1",
+                "gross_benefit": 120000.0,
+                "operating_cost": 0.0,
+                "ebitda": 120000.0,
+                "depreciation": 0.0,
+                "ebit": 120000.0,
+                "tax": 0.0,
+                "nopat": 120000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 120000.0,
+                "discount_factor": 0.9090909090909091,
+                "present_value": 109090.90909090909,
+                "cumulative_cash_flow": 220000.0,
+                "cumulative_present_value": 209090.9090909091
+              },
+              {
+                "period": 2,
+                "label": "Year 2",
+                "gross_benefit": 140000.0,
+                "operating_cost": 0.0,
+                "ebitda": 140000.0,
+                "depreciation": 0.0,
+                "ebit": 140000.0,
+                "tax": 0.0,
+                "nopat": 140000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 140000.0,
+                "discount_factor": 0.8264462809917354,
+                "present_value": 115702.47933884297,
+                "cumulative_cash_flow": 360000.0,
+                "cumulative_present_value": 324793.3884297521
+              }
+            ],
+            "warnings": [
+              "Cash flows have no sign change (all non-negative or all non-positive); no real IRR exists."
+            ]
+          }
+        },
+        {
+          "label": "Complex-Root Stream ([+1L, -3L, +2.5L])",
+          "cash_flows": [
+            100000.0,
+            -300000.0,
+            250000.0
+          ],
+          "valuation": {
+            "discount_rate": 0.1,
+            "npv": 33884.29752066116,
+            "irr": null,
+            "irr_status": "no_real_root",
+            "mirr": 0.1663332857006754,
+            "profitability_index": null,
+            "simple_payback_years": null,
+            "discounted_payback_years": null,
+            "total_roi": null,
+            "annualized_roi": null,
+            "pv_of_inflows": 306611.57024793385,
+            "pv_of_outflows": 272727.2727272727,
+            "irr_roots": [],
+            "sign_changes_count": 2,
+            "irr_warning": "Cash flows exhibit 2 sign changes, but the NPV polynomial has no real root in (-1, +inf); NPV never crosses zero.",
+            "mirr_finance_rate": 0.1,
+            "mirr_reinvestment_rate": 0.1,
+            "npv_profile": [
+              {
+                "rate": 0.0,
+                "npv": 50000.0
+              },
+              {
+                "rate": 0.01,
+                "npv": 48044.30938143318
+              },
+              {
+                "rate": 0.02,
+                "npv": 46174.548250672815
+              },
+              {
+                "rate": 0.03,
+                "npv": 44386.84136110849
+              },
+              {
+                "rate": 0.04,
+                "npv": 42677.514792899405
+              },
+              {
+                "rate": 0.05,
+                "npv": 41043.083900226746
+              },
+              {
+                "rate": 0.06,
+                "npv": 39480.24207903166
+              },
+              {
+                "rate": 0.07,
+                "npv": 37985.850292601965
+              },
+              {
+                "rate": 0.08,
+                "npv": 36556.92729766802
+              },
+              {
+                "rate": 0.09,
+                "npv": 35190.64051847486
+              },
+              {
+                "rate": 0.1,
+                "npv": 33884.29752066116
+              },
+              {
+                "rate": 0.11,
+                "npv": 32635.33804074343
+              },
+              {
+                "rate": 0.12,
+                "npv": 31441.32653061225
+              },
+              {
+                "rate": 0.13,
+                "npv": 30299.945179732153
+              },
+              {
+                "rate": 0.14,
+                "npv": 29208.987380732535
+              },
+              {
+                "rate": 0.15,
+                "npv": 28166.3516068053
+              },
+              {
+                "rate": 0.16,
+                "npv": 27170.035671819263
+              },
+              {
+                "rate": 0.17,
+                "npv": 26218.13134633648
+              },
+              {
+                "rate": 0.18,
+                "npv": 25308.819304797493
+              },
+              {
+                "rate": 0.19,
+                "npv": 24440.364381046544
+              },
+              {
+                "rate": 0.2,
+                "npv": 23611.11111111111
+              },
+              {
+                "rate": 0.21,
+                "npv": 22819.479543747002
+              },
+              {
+                "rate": 0.22,
+                "npv": 22063.961300725612
+              },
+              {
+                "rate": 0.23,
+                "npv": 21343.115870183072
+              },
+              {
+                "rate": 0.24,
+                "npv": 20655.567117585844
+              },
+              {
+                "rate": 0.25,
+                "npv": 20000.0
+              },
+              {
+                "rate": 0.26,
+                "npv": 19375.157470395556
+              },
+              {
+                "rate": 0.27,
+                "npv": 18779.837559675114
+              },
+              {
+                "rate": 0.28,
+                "npv": 18212.890625
+              },
+              {
+                "rate": 0.29,
+                "npv": 17673.21675380085
+              },
+              {
+                "rate": 0.3,
+                "npv": 17159.763313609452
+              },
+              {
+                "rate": 0.31,
+                "npv": 16671.522638540875
+              },
+              {
+                "rate": 0.32,
+                "npv": 16207.529843893484
+              },
+              {
+                "rate": 0.33,
+                "npv": 15766.860760924872
+              },
+              {
+                "rate": 0.34,
+                "npv": 15348.629984406332
+              },
+              {
+                "rate": 0.35,
+                "npv": 14951.989026063093
+              }
+            ],
+            "cash_flows": [
+              {
+                "period": 0,
+                "label": "Year 0",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 100000.0,
+                "discount_factor": 1.0,
+                "present_value": 100000.0,
+                "cumulative_cash_flow": 100000.0,
+                "cumulative_present_value": 100000.0
+              },
+              {
+                "period": 1,
+                "label": "Year 1",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": -300000.0,
+                "discount_factor": 0.9090909090909091,
+                "present_value": -272727.2727272727,
+                "cumulative_cash_flow": -200000.0,
+                "cumulative_present_value": -172727.2727272727
+              },
+              {
+                "period": 2,
+                "label": "Year 2",
+                "gross_benefit": 250000.0,
+                "operating_cost": 0.0,
+                "ebitda": 250000.0,
+                "depreciation": 0.0,
+                "ebit": 250000.0,
+                "tax": 0.0,
+                "nopat": 250000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 250000.0,
+                "discount_factor": 0.8264462809917354,
+                "present_value": 206611.57024793385,
+                "cumulative_cash_flow": 50000.0,
+                "cumulative_present_value": 33884.297520661145
+              }
+            ],
+            "warnings": [
+              "Cash flows exhibit 2 sign changes, but the NPV polynomial has no real root in (-1, +inf); NPV never crosses zero."
+            ]
+          }
+        }
+      ],
+      "crossover_rate": null,
+      "incremental_cash_flows": null,
+      "incremental_valuation": null,
+      "naive_irr_choice": "Undefined (No real IRR exists for either stream)",
+      "npv_recommended_choice": "Evaluate via NPV: both streams have strictly positive NPV at 10%",
+      "explanation": "An all-positive stream never changes sign, and [+1L, -3L, +2.5L] has two sign changes with a negative quadratic discriminant (complex roots only). In both cases NPV never crosses zero across (-100%, +inf), making IRR undefined while NPV remains exact and well-defined."
+    },
+    {
+      "case_id": "scale_disparity",
+      "title": "Mutually Exclusive Scale Disparity (40% IRR vs \u20b91.82L NPV)",
+      "academic_concept": "Percentage Return vs Absolute Wealth Creation (Value Additivity)",
+      "discount_rate": 0.1,
+      "options": [
+        {
+          "label": "Option A \u2014 Small Scale (\u20b91,00,000 -> \u20b91,40,000)",
+          "cash_flows": [
+            -100000.0,
+            140000.0
+          ],
+          "valuation": {
+            "discount_rate": 0.1,
+            "npv": 27272.727272727265,
+            "irr": 0.40000000000000013,
+            "irr_status": "single_root",
+            "mirr": 0.3999999999999999,
+            "profitability_index": 1.2727272727272727,
+            "simple_payback_years": 0.7142857142857143,
+            "discounted_payback_years": 0.7857142857142858,
+            "total_roi": 0.4,
+            "annualized_roi": 0.4,
+            "pv_of_inflows": 127272.72727272726,
+            "pv_of_outflows": 100000.0,
+            "irr_roots": [
+              0.40000000000000013
+            ],
+            "sign_changes_count": 1,
+            "irr_warning": null,
+            "mirr_finance_rate": 0.1,
+            "mirr_reinvestment_rate": 0.1,
+            "npv_profile": [
+              {
+                "rate": 0.0,
+                "npv": 40000.0
+              },
+              {
+                "rate": 0.013714,
+                "npv": 38106.01412232642
+              },
+              {
+                "rate": 0.027429,
+                "npv": 36262.457065159746
+              },
+              {
+                "rate": 0.041143,
+                "npv": 34467.59955164662
+              },
+              {
+                "rate": 0.054857,
+                "npv": 32719.411256691674
+              },
+              {
+                "rate": 0.068571,
+                "npv": 31016.095327310963
+              },
+              {
+                "rate": 0.082286,
+                "npv": 29355.82646361497
+              },
+              {
+                "rate": 0.096,
+                "npv": 27737.226277372247
+              },
+              {
+                "rate": 0.1,
+                "npv": 27272.727272727265
+              },
+              {
+                "rate": 0.109714,
+                "npv": 26158.631863705406
+              },
+              {
+                "rate": 0.123429,
+                "npv": 24618.467210655945
+              },
+              {
+                "rate": 0.137143,
+                "npv": 23115.562422668037
+              },
+              {
+                "rate": 0.150857,
+                "npv": 21648.475874934942
+              },
+              {
+                "rate": 0.164571,
+                "npv": 20215.942179566555
+              },
+              {
+                "rate": 0.178286,
+                "npv": 18816.65402117993
+              },
+              {
+                "rate": 0.192,
+                "npv": 17449.664429530196
+              },
+              {
+                "rate": 0.205714,
+                "npv": 16113.771590941134
+              },
+              {
+                "rate": 0.219429,
+                "npv": 14807.832190312009
+              },
+              {
+                "rate": 0.233143,
+                "npv": 13531.034113642934
+              },
+              {
+                "rate": 0.246857,
+                "npv": 12282.3226721268
+              },
+              {
+                "rate": 0.260571,
+                "npv": 11060.781185669024
+              },
+              {
+                "rate": 0.274286,
+                "npv": 9865.446218509824
+              },
+              {
+                "rate": 0.288,
+                "npv": 8695.65217391304
+              },
+              {
+                "rate": 0.301714,
+                "npv": 7550.506486063765
+              },
+              {
+                "rate": 0.315429,
+                "npv": 6429.157331942668
+              },
+              {
+                "rate": 0.329143,
+                "npv": 5331.029091677861
+              },
+              {
+                "rate": 0.342857,
+                "npv": 4255.3302399287495
+              },
+              {
+                "rate": 0.356571,
+                "npv": 3201.380539610531
+              },
+              {
+                "rate": 0.370286,
+                "npv": 2168.452425260126
+              },
+              {
+                "rate": 0.384,
+                "npv": 1156.0693641618564
+              },
+              {
+                "rate": 0.397714,
+                "npv": 163.5527725986758
+              },
+              {
+                "rate": 0.40000000000000013,
+                "npv": -1.4551915228366852e-11
+              },
+              {
+                "rate": 0.411429,
+                "npv": -809.7467176882492
+              },
+              {
+                "rate": 0.425143,
+                "npv": -1764.244009197675
+              },
+              {
+                "rate": 0.438857,
+                "npv": -2700.5463364323223
+              },
+              {
+                "rate": 0.452571,
+                "npv": -3619.1690457815857
+              },
+              {
+                "rate": 0.466286,
+                "npv": -4520.673320211747
+              },
+              {
+                "rate": 0.48,
+                "npv": -5405.405405405414
+              }
+            ],
+            "cash_flows": [
+              {
+                "period": 0,
+                "label": "Year 0",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 100000.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": -100000.0,
+                "discount_factor": 1.0,
+                "present_value": -100000.0,
+                "cumulative_cash_flow": -100000.0,
+                "cumulative_present_value": -100000.0
+              },
+              {
+                "period": 1,
+                "label": "Year 1",
+                "gross_benefit": 140000.0,
+                "operating_cost": 0.0,
+                "ebitda": 140000.0,
+                "depreciation": 0.0,
+                "ebit": 140000.0,
+                "tax": 0.0,
+                "nopat": 140000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 140000.0,
+                "discount_factor": 0.9090909090909091,
+                "present_value": 127272.72727272726,
+                "cumulative_cash_flow": 40000.0,
+                "cumulative_present_value": 27272.727272727265
+              }
+            ],
+            "warnings": []
+          }
+        },
+        {
+          "label": "Option B \u2014 Large Scale (\u20b910,00,000 -> \u20b913,00,000)",
+          "cash_flows": [
+            -1000000.0,
+            1300000.0
+          ],
+          "valuation": {
+            "discount_rate": 0.1,
+            "npv": 181818.18181818188,
+            "irr": 0.30000000000000004,
+            "irr_status": "single_root",
+            "mirr": 0.30000000000000004,
+            "profitability_index": 1.1818181818181817,
+            "simple_payback_years": 0.7692307692307693,
+            "discounted_payback_years": 0.8461538461538461,
+            "total_roi": 0.3,
+            "annualized_roi": 0.3,
+            "pv_of_inflows": 1181818.1818181819,
+            "pv_of_outflows": 1000000.0,
+            "irr_roots": [
+              0.30000000000000004
+            ],
+            "sign_changes_count": 1,
+            "irr_warning": null,
+            "mirr_finance_rate": 0.1,
+            "mirr_reinvestment_rate": 0.1,
+            "npv_profile": [
+              {
+                "rate": 0.0,
+                "npv": 300000.0
+              },
+              {
+                "rate": 0.010857,
+                "npv": 286037.4909606406
+              },
+              {
+                "rate": 0.021714,
+                "npv": 272371.72046189057
+              },
+              {
+                "rate": 0.032571,
+                "npv": 258993.3283038165
+              },
+              {
+                "rate": 0.043429,
+                "npv": 245892.1498252398
+              },
+              {
+                "rate": 0.054286,
+                "npv": 233061.9964601635
+              },
+              {
+                "rate": 0.065143,
+                "npv": 220493.3985389755
+              },
+              {
+                "rate": 0.076,
+                "npv": 208178.43866171013
+              },
+              {
+                "rate": 0.086857,
+                "npv": 196109.5157872655
+              },
+              {
+                "rate": 0.097714,
+                "npv": 184279.3295885811
+              },
+              {
+                "rate": 0.1,
+                "npv": 181818.18181818188
+              },
+              {
+                "rate": 0.108571,
+                "npv": 172680.86572713894
+              },
+              {
+                "rate": 0.119429,
+                "npv": 161306.34457388544
+              },
+              {
+                "rate": 0.130286,
+                "npv": 150151.37761593098
+              },
+              {
+                "rate": 0.141143,
+                "npv": 139208.6706048234
+              },
+              {
+                "rate": 0.152,
+                "npv": 128472.22222222225
+              },
+              {
+                "rate": 0.162857,
+                "npv": 117936.25527472422
+              },
+              {
+                "rate": 0.173714,
+                "npv": 107595.20632794709
+              },
+              {
+                "rate": 0.184571,
+                "npv": 97443.71591065452
+              },
+              {
+                "rate": 0.195429,
+                "npv": 87475.70955698751
+              },
+              {
+                "rate": 0.206286,
+                "npv": 77688.04412883846
+              },
+              {
+                "rate": 0.217143,
+                "npv": 68074.99200997734
+              },
+              {
+                "rate": 0.228,
+                "npv": 58631.921824104385
+              },
+              {
+                "rate": 0.238857,
+                "npv": 49354.36454732041
+              },
+              {
+                "rate": 0.249714,
+                "npv": 40238.0064558771
+              },
+              {
+                "rate": 0.260571,
+                "npv": 31278.68243835529
+              },
+              {
+                "rate": 0.271429,
+                "npv": 22471.565459022997
+              },
+              {
+                "rate": 0.282286,
+                "npv": 13814.390861321124
+              },
+              {
+                "rate": 0.293143,
+                "npv": 5302.584478282719
+              },
+              {
+                "rate": 0.30000000000000004,
+                "npv": -1.1641532182693481e-10
+              },
+              {
+                "rate": 0.304,
+                "npv": -3067.484662576695
+              },
+              {
+                "rate": 0.314857,
+                "npv": -11299.327607488842
+              },
+              {
+                "rate": 0.325714,
+                "npv": -19396.34038714238
+              },
+              {
+                "rate": 0.336571,
+                "npv": -27361.808688053163
+              },
+              {
+                "rate": 0.347429,
+                "npv": -35199.62832921068
+              },
+              {
+                "rate": 0.358286,
+                "npv": -42911.43396898743
+              },
+              {
+                "rate": 0.369143,
+                "npv": -50500.93379581242
+              },
+              {
+                "rate": 0.38,
+                "npv": -57971.01449275343
+              }
+            ],
+            "cash_flows": [
+              {
+                "period": 0,
+                "label": "Year 0",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 1000000.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": -1000000.0,
+                "discount_factor": 1.0,
+                "present_value": -1000000.0,
+                "cumulative_cash_flow": -1000000.0,
+                "cumulative_present_value": -1000000.0
+              },
+              {
+                "period": 1,
+                "label": "Year 1",
+                "gross_benefit": 1300000.0,
+                "operating_cost": 0.0,
+                "ebitda": 1300000.0,
+                "depreciation": 0.0,
+                "ebit": 1300000.0,
+                "tax": 0.0,
+                "nopat": 1300000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 1300000.0,
+                "discount_factor": 0.9090909090909091,
+                "present_value": 1181818.1818181819,
+                "cumulative_cash_flow": 300000.0,
+                "cumulative_present_value": 181818.18181818188
+              }
+            ],
+            "warnings": []
+          }
+        }
+      ],
+      "crossover_rate": 0.2888888888888889,
+      "incremental_cash_flows": [
+        -900000.0,
+        1160000.0
+      ],
+      "incremental_valuation": {
+        "discount_rate": 0.1,
+        "npv": 154545.4545454546,
+        "irr": 0.2888888888888889,
+        "irr_status": "single_root",
+        "mirr": 0.288888888888889,
+        "profitability_index": 1.1717171717171715,
+        "simple_payback_years": 0.7758620689655172,
+        "discounted_payback_years": 0.853448275862069,
+        "total_roi": 0.28888888888888886,
+        "annualized_roi": 0.28888888888888886,
+        "pv_of_inflows": 1054545.4545454546,
+        "pv_of_outflows": 900000.0,
+        "irr_roots": [
+          0.2888888888888889
+        ],
+        "sign_changes_count": 1,
+        "irr_warning": null,
+        "mirr_finance_rate": 0.1,
+        "mirr_reinvestment_rate": 0.1,
+        "npv_profile": [
+          {
+            "rate": 0.0,
+            "npv": 260000.0
+          },
+          {
+            "rate": 0.01054,
+            "npv": 247901.12217230396
+          },
+          {
+            "rate": 0.021079,
+            "npv": 236053.13594736555
+          },
+          {
+            "rate": 0.031619,
+            "npv": 224446.13757598493
+          },
+          {
+            "rate": 0.042159,
+            "npv": 213073.91674399003
+          },
+          {
+            "rate": 0.052698,
+            "npv": 201930.46818745742
+          },
+          {
+            "rate": 0.063238,
+            "npv": 191006.90532129235
+          },
+          {
+            "rate": 0.073778,
+            "npv": 180297.78967347066
+          },
+          {
+            "rate": 0.084317,
+            "npv": 169797.8543175105
+          },
+          {
+            "rate": 0.094857,
+            "npv": 159499.09440228273
+          },
+          {
+            "rate": 0.1,
+            "npv": 154545.4545454546
+          },
+          {
+            "rate": 0.105397,
+            "npv": 149396.7325766217
+          },
+          {
+            "rate": 0.115937,
+            "npv": 139485.20391384105
+          },
+          {
+            "rate": 0.126476,
+            "npv": 129760.0659046442
+          },
+          {
+            "rate": 0.137016,
+            "npv": 120214.31536583474
+          },
+          {
+            "rate": 0.147556,
+            "npv": 110843.91524248046
+          },
+          {
+            "rate": 0.158095,
+            "npv": 101644.94277239766
+          },
+          {
+            "rate": 0.168635,
+            "npv": 92611.0376635989
+          },
+          {
+            "rate": 0.179175,
+            "npv": 83738.63082239695
+          },
+          {
+            "rate": 0.189714,
+            "npv": 75024.24952551618
+          },
+          {
+            "rate": 0.200254,
+            "npv": 66462.09885574225
+          },
+          {
+            "rate": 0.210794,
+            "npv": 58049.015769817284
+          },
+          {
+            "rate": 0.221333,
+            "npv": 49781.91860860225
+          },
+          {
+            "rate": 0.231873,
+            "npv": 41655.51156653324
+          },
+          {
+            "rate": 0.242413,
+            "npv": 33666.98513296305
+          },
+          {
+            "rate": 0.252952,
+            "npv": 25813.59860553313
+          },
+          {
+            "rate": 0.263492,
+            "npv": 18090.498396507348
+          },
+          {
+            "rate": 0.274032,
+            "npv": 10495.183794441633
+          },
+          {
+            "rate": 0.284571,
+            "npv": 3025.212308233604
+          },
+          {
+            "rate": 0.2888888888888889,
+            "npv": 0.0
+          },
+          {
+            "rate": 0.295111,
+            "npv": -4323.876486262539
+          },
+          {
+            "rate": 0.305651,
+            "npv": -11554.312752795406
+          },
+          {
+            "rate": 0.31619,
+            "npv": -18668.277376366663
+          },
+          {
+            "rate": 0.32673,
+            "npv": -25669.88008110167
+          },
+          {
+            "rate": 0.33727,
+            "npv": -32561.113312943606
+          },
+          {
+            "rate": 0.34781,
+            "npv": -39344.56637063087
+          },
+          {
+            "rate": 0.358349,
+            "npv": -46022.119499480585
+          },
+          {
+            "rate": 0.368889,
+            "npv": -52597.47138007532
+          }
+        ],
+        "cash_flows": [
+          {
+            "period": 0,
+            "label": "Year 0",
+            "gross_benefit": 0.0,
+            "operating_cost": 0.0,
+            "ebitda": 0.0,
+            "depreciation": 0.0,
+            "ebit": 0.0,
+            "tax": 0.0,
+            "nopat": 0.0,
+            "capex_outflow": 900000.0,
+            "delta_working_capital": 0.0,
+            "terminal_value": 0.0,
+            "net_cash_flow": -900000.0,
+            "discount_factor": 1.0,
+            "present_value": -900000.0,
+            "cumulative_cash_flow": -900000.0,
+            "cumulative_present_value": -900000.0
+          },
+          {
+            "period": 1,
+            "label": "Year 1",
+            "gross_benefit": 1160000.0,
+            "operating_cost": 0.0,
+            "ebitda": 1160000.0,
+            "depreciation": 0.0,
+            "ebit": 1160000.0,
+            "tax": 0.0,
+            "nopat": 1160000.0,
+            "capex_outflow": 0.0,
+            "delta_working_capital": 0.0,
+            "terminal_value": 0.0,
+            "net_cash_flow": 1160000.0,
+            "discount_factor": 0.9090909090909091,
+            "present_value": 1054545.4545454546,
+            "cumulative_cash_flow": 260000.0,
+            "cumulative_present_value": 154545.4545454546
+          }
+        ],
+        "warnings": []
+      },
+      "naive_irr_choice": "Option A (Small Scale \u2014 40.00% IRR > 30.00% IRR)",
+      "npv_recommended_choice": "Option B (Large Scale \u2014 \u20b91,81,818.18 NPV > \u20b927,272.73 NPV)",
+      "explanation": "IRR ignores investment scale. Option A earns 40% on \u20b91,00,000 (\u20b927,272.73 NPV), whereas Option B earns 30% on \u20b910,00,000 (\u20b91,81,818.18 NPV). Incremental analysis (B - A = [-\u20b99L, +\u20b911.6L]) yields 28.89% IRR > 10% hurdle (+\u20b91,54,545.45 incremental NPV)."
+    },
+    {
+      "case_id": "timing_crossover",
+      "title": "Cash Flow Timing & Fisher Crossover Rate",
+      "academic_concept": "Fisher Intersection & Discount-Rate Sensitivity of Back-Loaded Flows",
+      "discount_rate": 0.08,
+      "options": [
+        {
+          "label": "Option A \u2014 Front-Loaded Cash Flows",
+          "cash_flows": [
+            -1000000.0,
+            800000.0,
+            400000.0,
+            100000.0
+          ],
+          "valuation": {
+            "discount_rate": 0.08,
+            "npv": 163059.49296347075,
+            "irr": 0.20199442719755886,
+            "irr_status": "single_root",
+            "mirr": 0.13577175868172642,
+            "profitability_index": 1.163059492963471,
+            "simple_payback_years": 1.5,
+            "discounted_payback_years": 1.7560000000000002,
+            "total_roi": 0.3,
+            "annualized_roi": 0.09999999999999999,
+            "pv_of_inflows": 1163059.492963471,
+            "pv_of_outflows": 1000000.0,
+            "irr_roots": [
+              0.20199442719755886
+            ],
+            "sign_changes_count": 1,
+            "irr_warning": null,
+            "mirr_finance_rate": 0.08,
+            "mirr_reinvestment_rate": 0.08,
+            "npv_profile": [
+              {
+                "rate": 0.0,
+                "npv": 300000.0
+              },
+              {
+                "rate": 0.01,
+                "npv": 281256.6424763249
+              },
+              {
+                "rate": 0.02,
+                "npv": 263013.4714400945
+              },
+              {
+                "rate": 0.03,
+                "npv": 245251.55871503148
+              },
+              {
+                "rate": 0.04,
+                "npv": 227952.89030496124
+              },
+              {
+                "rate": 0.05,
+                "npv": 211100.31314112945
+              },
+              {
+                "rate": 0.06,
+                "npv": 194677.48544100136
+              },
+              {
+                "rate": 0.07,
+                "npv": 178668.83040023898
+              },
+              {
+                "rate": 0.08,
+                "npv": 163059.49296347075
+              },
+              {
+                "rate": 0.09,
+                "npv": 147835.29944117065
+              },
+              {
+                "rate": 0.1,
+                "npv": 132982.71975957905
+              },
+              {
+                "rate": 0.11,
+                "npv": 118488.83214843739
+              },
+              {
+                "rate": 0.12,
+                "npv": 104341.29008746333
+              },
+              {
+                "rate": 0.13,
+                "npv": 90528.29134719959
+              },
+              {
+                "rate": 0.14,
+                "npv": 77038.5489732332
+              },
+              {
+                "rate": 0.15,
+                "npv": 63861.264074957
+              },
+              {
+                "rate": 0.16,
+                "npv": 50986.100291115
+              },
+              {
+                "rate": 0.17,
+                "npv": 38403.159814512124
+              },
+              {
+                "rate": 0.18,
+                "npv": 26102.96086746955
+              },
+              {
+                "rate": 0.19,
+                "npv": 14076.416528054746
+              },
+              {
+                "rate": 0.2,
+                "npv": 2314.814814814832
+              },
+              {
+                "rate": 0.20199442719755886,
+                "npv": 0.0
+              },
+              {
+                "rate": 0.21,
+                "npv": -9190.200055205496
+              },
+              {
+                "rate": 0.22,
+                "npv": -20446.645313924993
+              },
+              {
+                "rate": 0.23,
+                "npv": -31462.21626800846
+              },
+              {
+                "rate": 0.24,
+                "npv": -42244.30197039363
+              },
+              {
+                "rate": 0.25,
+                "npv": -52800.0
+              },
+              {
+                "rate": 0.26,
+                "npv": -63136.13040748355
+              },
+              {
+                "rate": 0.27,
+                "npv": -73259.24888070254
+              },
+              {
+                "rate": 0.28,
+                "npv": -83175.6591796875
+              },
+              {
+                "rate": 0.29,
+                "npv": -92891.42488734983
+              },
+              {
+                "rate": 0.3,
+                "npv": -102412.38051888952
+              },
+              {
+                "rate": 0.31,
+                "npv": -111744.14202983782
+              },
+              {
+                "rate": 0.32,
+                "npv": -120892.11675988534
+              },
+              {
+                "rate": 0.33,
+                "npv": -129861.51284707338
+              },
+              {
+                "rate": 0.34,
+                "npv": -138657.34814455244
+              },
+              {
+                "rate": 0.35,
+                "npv": -147284.45866991824
+              }
+            ],
+            "cash_flows": [
+              {
+                "period": 0,
+                "label": "Year 0",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 1000000.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": -1000000.0,
+                "discount_factor": 1.0,
+                "present_value": -1000000.0,
+                "cumulative_cash_flow": -1000000.0,
+                "cumulative_present_value": -1000000.0
+              },
+              {
+                "period": 1,
+                "label": "Year 1",
+                "gross_benefit": 800000.0,
+                "operating_cost": 0.0,
+                "ebitda": 800000.0,
+                "depreciation": 0.0,
+                "ebit": 800000.0,
+                "tax": 0.0,
+                "nopat": 800000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 800000.0,
+                "discount_factor": 0.9259259259259258,
+                "present_value": 740740.7407407407,
+                "cumulative_cash_flow": -200000.0,
+                "cumulative_present_value": -259259.25925925933
+              },
+              {
+                "period": 2,
+                "label": "Year 2",
+                "gross_benefit": 400000.0,
+                "operating_cost": 0.0,
+                "ebitda": 400000.0,
+                "depreciation": 0.0,
+                "ebit": 400000.0,
+                "tax": 0.0,
+                "nopat": 400000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 400000.0,
+                "discount_factor": 0.8573388203017832,
+                "present_value": 342935.5281207133,
+                "cumulative_cash_flow": 200000.0,
+                "cumulative_present_value": 83676.26886145398
+              },
+              {
+                "period": 3,
+                "label": "Year 3",
+                "gross_benefit": 100000.0,
+                "operating_cost": 0.0,
+                "ebitda": 100000.0,
+                "depreciation": 0.0,
+                "ebit": 100000.0,
+                "tax": 0.0,
+                "nopat": 100000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 100000.0,
+                "discount_factor": 0.7938322410201696,
+                "present_value": 79383.22410201696,
+                "cumulative_cash_flow": 300000.0,
+                "cumulative_present_value": 163059.49296347093
+              }
+            ],
+            "warnings": []
+          }
+        },
+        {
+          "label": "Option B \u2014 Back-Loaded Growth Cash Flows",
+          "cash_flows": [
+            -1000000.0,
+            100000.0,
+            400000.0,
+            1050000.0
+          ],
+          "valuation": {
+            "discount_rate": 0.08,
+            "npv": 269051.97378448374,
+            "irr": 0.18511629364309587,
+            "irr_status": "single_root",
+            "mirr": 0.16927561267032676,
+            "profitability_index": 1.2690519737844839,
+            "simple_payback_years": 2.4761904761904763,
+            "discounted_payback_years": 2.677211428571429,
+            "total_roi": 0.55,
+            "annualized_roi": 0.18333333333333335,
+            "pv_of_inflows": 1269051.973784484,
+            "pv_of_outflows": 1000000.0,
+            "irr_roots": [
+              0.18511629364309587
+            ],
+            "sign_changes_count": 1,
+            "irr_warning": null,
+            "mirr_finance_rate": 0.08,
+            "mirr_reinvestment_rate": 0.08,
+            "npv_profile": [
+              {
+                "rate": 0.0,
+                "npv": 550000.0
+              },
+              {
+                "rate": 0.01,
+                "npv": 510247.976076894
+              },
+              {
+                "rate": 0.02,
+                "npv": 471945.1794558654
+              },
+              {
+                "rate": 0.03,
+                "npv": 435024.4846150959
+              },
+              {
+                "rate": 0.04,
+                "npv": 399422.5079654071
+              },
+              {
+                "rate": 0.05,
+                "npv": 365079.365079365
+              },
+              {
+                "rate": 0.06,
+                "npv": 331938.4458311219
+              },
+              {
+                "rate": 0.07,
+                "npv": 299946.20596991293
+              },
+              {
+                "rate": 0.08,
+                "npv": 269051.97378448374
+              },
+              {
+                "rate": 0.09,
+                "npv": 239207.77063679625
+              },
+              {
+                "rate": 0.1,
+                "npv": 210368.14425244182
+              },
+              {
+                "rate": 0.11,
+                "npv": 182490.01375370938
+              },
+              {
+                "rate": 0.12,
+                "npv": 155532.5255102038
+              },
+              {
+                "rate": 0.13,
+                "npv": 129456.91896233778
+              },
+              {
+                "rate": 0.14,
+                "npv": 104226.40164585039
+              },
+              {
+                "rate": 0.15,
+                "npv": 79806.03271143278
+              },
+              {
+                "rate": 0.16,
+                "npv": 56162.614293329185
+              },
+              {
+                "rate": 0.17,
+                "npv": 33264.59013507038
+              },
+              {
+                "rate": 0.18,
+                "npv": 11081.950929744635
+              },
+              {
+                "rate": 0.18511629364309587,
+                "npv": 0.0
+              },
+              {
+                "rate": 0.19,
+                "npv": -10413.854122964083
+              },
+              {
+                "rate": 0.2,
+                "npv": -31250.0
+              },
+              {
+                "rate": 0.21,
+                "npv": -51452.36319833167
+              },
+              {
+                "rate": 0.22,
+                "npv": -71045.59412461834
+              },
+              {
+                "rate": 0.23,
+                "npv": -90053.18488639977
+              },
+              {
+                "rate": 0.24,
+                "npv": -108497.53281192284
+              },
+              {
+                "rate": 0.25,
+                "npv": -126400.0
+              },
+              {
+                "rate": 0.26,
+                "npv": -143780.96917779464
+              },
+              {
+                "rate": 0.27,
+                "npv": -160659.89612294198
+              },
+              {
+                "rate": 0.28,
+                "npv": -177055.35888671875
+              },
+              {
+                "rate": 0.29,
+                "npv": -192985.10403696122
+              },
+              {
+                "rate": 0.3,
+                "npv": -208466.09012289508
+              },
+              {
+                "rate": 0.31,
+                "npv": -223514.52854888886
+              },
+              {
+                "rate": 0.32,
+                "npv": -238145.92203021958
+              },
+              {
+                "rate": 0.33,
+                "npv": -252375.10079115478
+              },
+              {
+                "rate": 0.34,
+                "npv": -266216.2566539105
+              },
+              {
+                "rate": 0.35,
+                "npv": -279682.9751562263
+              }
+            ],
+            "cash_flows": [
+              {
+                "period": 0,
+                "label": "Year 0",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 1000000.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": -1000000.0,
+                "discount_factor": 1.0,
+                "present_value": -1000000.0,
+                "cumulative_cash_flow": -1000000.0,
+                "cumulative_present_value": -1000000.0
+              },
+              {
+                "period": 1,
+                "label": "Year 1",
+                "gross_benefit": 100000.0,
+                "operating_cost": 0.0,
+                "ebitda": 100000.0,
+                "depreciation": 0.0,
+                "ebit": 100000.0,
+                "tax": 0.0,
+                "nopat": 100000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 100000.0,
+                "discount_factor": 0.9259259259259258,
+                "present_value": 92592.59259259258,
+                "cumulative_cash_flow": -900000.0,
+                "cumulative_present_value": -907407.4074074074
+              },
+              {
+                "period": 2,
+                "label": "Year 2",
+                "gross_benefit": 400000.0,
+                "operating_cost": 0.0,
+                "ebitda": 400000.0,
+                "depreciation": 0.0,
+                "ebit": 400000.0,
+                "tax": 0.0,
+                "nopat": 400000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 400000.0,
+                "discount_factor": 0.8573388203017832,
+                "present_value": 342935.5281207133,
+                "cumulative_cash_flow": -500000.0,
+                "cumulative_present_value": -564471.8792866941
+              },
+              {
+                "period": 3,
+                "label": "Year 3",
+                "gross_benefit": 1050000.0,
+                "operating_cost": 0.0,
+                "ebitda": 1050000.0,
+                "depreciation": 0.0,
+                "ebit": 1050000.0,
+                "tax": 0.0,
+                "nopat": 1050000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 1050000.0,
+                "discount_factor": 0.7938322410201696,
+                "present_value": 833523.8530711781,
+                "cumulative_cash_flow": 550000.0,
+                "cumulative_present_value": 269051.97378448397
+              }
+            ],
+            "warnings": []
+          }
+        }
+      ],
+      "crossover_rate": 0.16496474502143496,
+      "incremental_cash_flows": [
+        0.0,
+        -700000.0,
+        0.0,
+        950000.0
+      ],
+      "incremental_valuation": {
+        "discount_rate": 0.08,
+        "npv": 105992.48082101284,
+        "irr": 0.16496474502143496,
+        "irr_status": "single_root",
+        "mirr": 0.13592530280325876,
+        "profitability_index": null,
+        "simple_payback_years": null,
+        "discounted_payback_years": null,
+        "total_roi": null,
+        "annualized_roi": null,
+        "pv_of_inflows": 754140.6289691611,
+        "pv_of_outflows": 648148.1481481481,
+        "irr_roots": [
+          0.16496474502143496
+        ],
+        "sign_changes_count": 1,
+        "irr_warning": null,
+        "mirr_finance_rate": 0.08,
+        "mirr_reinvestment_rate": 0.08,
+        "npv_profile": [
+          {
+            "rate": 0.0,
+            "npv": 250000.0
+          },
+          {
+            "rate": 0.01,
+            "npv": 228991.3336005691
+          },
+          {
+            "rate": 0.02,
+            "npv": 208931.70801577062
+          },
+          {
+            "rate": 0.03,
+            "npv": 189772.9259000647
+          },
+          {
+            "rate": 0.04,
+            "npv": 171469.61766044595
+          },
+          {
+            "rate": 0.05,
+            "npv": 153979.05193823556
+          },
+          {
+            "rate": 0.06,
+            "npv": 137260.96039012045
+          },
+          {
+            "rate": 0.07,
+            "npv": 121277.37556967382
+          },
+          {
+            "rate": 0.08,
+            "npv": 105992.48082101284
+          },
+          {
+            "rate": 0.09,
+            "npv": 91372.47119562555
+          },
+          {
+            "rate": 0.1,
+            "npv": 77385.4244928625
+          },
+          {
+            "rate": 0.11,
+            "npv": 64001.18160527199
+          },
+          {
+            "rate": 0.12,
+            "npv": 51191.23542274049
+          },
+          {
+            "rate": 0.13,
+            "npv": 38928.62761513818
+          },
+          {
+            "rate": 0.14,
+            "npv": 27187.852672617086
+          },
+          {
+            "rate": 0.15,
+            "npv": 15944.768636475887
+          },
+          {
+            "rate": 0.16,
+            "npv": 5176.514002214214
+          },
+          {
+            "rate": 0.16496474502143496,
+            "npv": 9.993033894325516e-11
+          },
+          {
+            "rate": 0.17,
+            "npv": -5138.569679441882
+          },
+          {
+            "rate": 0.18,
+            "npv": -15021.009937724715
+          },
+          {
+            "rate": 0.19,
+            "npv": -24490.27065101868
+          },
+          {
+            "rate": 0.2,
+            "npv": -33564.8148148147
+          },
+          {
+            "rate": 0.21,
+            "npv": -42262.163143126345
+          },
+          {
+            "rate": 0.22,
+            "npv": -50598.94881069338
+          },
+          {
+            "rate": 0.23,
+            "npv": -58590.96861839137
+          },
+          {
+            "rate": 0.24,
+            "npv": -66253.2308415292
+          },
+          {
+            "rate": 0.25,
+            "npv": -73600.0
+          },
+          {
+            "rate": 0.26,
+            "npv": -80644.83877031118
+          },
+          {
+            "rate": 0.27,
+            "npv": -87400.64724223947
+          },
+          {
+            "rate": 0.28,
+            "npv": -93879.69970703125
+          },
+          {
+            "rate": 0.29,
+            "npv": -100093.67914961139
+          },
+          {
+            "rate": 0.3,
+            "npv": -106053.70960400546
+          },
+          {
+            "rate": 0.31,
+            "npv": -111770.3865190511
+          },
+          {
+            "rate": 0.32,
+            "npv": -117253.80527033421
+          },
+          {
+            "rate": 0.33,
+            "npv": -122513.58794408152
+          },
+          {
+            "rate": 0.34,
+            "npv": -127558.90850935793
+          },
+          {
+            "rate": 0.35,
+            "npv": -132398.51648630798
+          }
+        ],
+        "cash_flows": [
+          {
+            "period": 0,
+            "label": "Year 0",
+            "gross_benefit": 0.0,
+            "operating_cost": 0.0,
+            "ebitda": 0.0,
+            "depreciation": 0.0,
+            "ebit": 0.0,
+            "tax": 0.0,
+            "nopat": 0.0,
+            "capex_outflow": 0.0,
+            "delta_working_capital": 0.0,
+            "terminal_value": 0.0,
+            "net_cash_flow": 0.0,
+            "discount_factor": 1.0,
+            "present_value": 0.0,
+            "cumulative_cash_flow": 0.0,
+            "cumulative_present_value": 0.0
+          },
+          {
+            "period": 1,
+            "label": "Year 1",
+            "gross_benefit": 0.0,
+            "operating_cost": 0.0,
+            "ebitda": 0.0,
+            "depreciation": 0.0,
+            "ebit": 0.0,
+            "tax": 0.0,
+            "nopat": 0.0,
+            "capex_outflow": 0.0,
+            "delta_working_capital": 0.0,
+            "terminal_value": 0.0,
+            "net_cash_flow": -700000.0,
+            "discount_factor": 0.9259259259259258,
+            "present_value": -648148.1481481481,
+            "cumulative_cash_flow": -700000.0,
+            "cumulative_present_value": -648148.1481481481
+          },
+          {
+            "period": 2,
+            "label": "Year 2",
+            "gross_benefit": 0.0,
+            "operating_cost": 0.0,
+            "ebitda": 0.0,
+            "depreciation": 0.0,
+            "ebit": 0.0,
+            "tax": 0.0,
+            "nopat": 0.0,
+            "capex_outflow": 0.0,
+            "delta_working_capital": 0.0,
+            "terminal_value": 0.0,
+            "net_cash_flow": 0.0,
+            "discount_factor": 0.8573388203017832,
+            "present_value": 0.0,
+            "cumulative_cash_flow": -700000.0,
+            "cumulative_present_value": -648148.1481481481
+          },
+          {
+            "period": 3,
+            "label": "Year 3",
+            "gross_benefit": 950000.0,
+            "operating_cost": 0.0,
+            "ebitda": 950000.0,
+            "depreciation": 0.0,
+            "ebit": 950000.0,
+            "tax": 0.0,
+            "nopat": 950000.0,
+            "capex_outflow": 0.0,
+            "delta_working_capital": 0.0,
+            "terminal_value": 0.0,
+            "net_cash_flow": 950000.0,
+            "discount_factor": 0.7938322410201696,
+            "present_value": 754140.6289691611,
+            "cumulative_cash_flow": 250000.0,
+            "cumulative_present_value": 105992.48082101298
+          }
+        ],
+        "warnings": []
+      },
+      "naive_irr_choice": "Option A (Front-Loaded \u2014 higher IRR)",
+      "npv_recommended_choice": "Option B (Back-Loaded \u2014 higher NPV below Fisher crossover rate)",
+      "explanation": "At 8% hurdle (below the ~16.50% Fisher crossover rate), back-loaded Option B creates higher NPV than front-loaded Option A despite having a lower IRR. Above the crossover rate, Option A dominates both on IRR and NPV."
+    },
+    {
+      "case_id": "reinvestment_assumption",
+      "title": "Unrealistic IRR Reinvestment Assumption vs MIRR",
+      "academic_concept": "Implicit IRR Compounding vs Cost-of-Capital Reinvestment (MIRR)",
+      "discount_rate": 0.12,
+      "options": [
+        {
+          "label": "Front-Loaded Automation Project",
+          "cash_flows": [
+            -1000000.0,
+            900000.0,
+            400000.0,
+            200000.0
+          ],
+          "valuation": {
+            "discount_rate": 0.12,
+            "npv": 264805.0291545186,
+            "irr": 0.3184434521365208,
+            "irr_status": "single_root",
+            "mirr": 0.211227949960751,
+            "profitability_index": 1.2648050291545188,
+            "simple_payback_years": 1.25,
+            "discounted_payback_years": 1.616,
+            "total_roi": 0.5,
+            "annualized_roi": 0.16666666666666666,
+            "pv_of_inflows": 1264805.0291545189,
+            "pv_of_outflows": 1000000.0,
+            "irr_roots": [
+              0.3184434521365208
+            ],
+            "sign_changes_count": 1,
+            "irr_warning": null,
+            "mirr_finance_rate": 0.12,
+            "mirr_reinvestment_rate": 0.12,
+            "npv_profile": [
+              {
+                "rate": 0.0,
+                "npv": 500000.0
+              },
+              {
+                "rate": 0.011384,
+                "npv": 474237.92376518506
+              },
+              {
+                "rate": 0.022768,
+                "npv": 449292.6895113783
+              },
+              {
+                "rate": 0.034152,
+                "npv": 425127.8263495141
+              },
+              {
+                "rate": 0.045536,
+                "npv": 401708.92678264854
+              },
+              {
+                "rate": 0.05692,
+                "npv": 379003.50680338405
+              },
+              {
+                "rate": 0.068305,
+                "npv": 356978.97157961293
+              },
+              {
+                "rate": 0.079689,
+                "npv": 335610.1743222154
+              },
+              {
+                "rate": 0.091073,
+                "npv": 314867.70318457624
+              },
+              {
+                "rate": 0.102457,
+                "npv": 294725.5748131962
+              },
+              {
+                "rate": 0.113841,
+                "npv": 275159.17644590046
+              },
+              {
+                "rate": 0.12,
+                "npv": 264805.0291545186
+              },
+              {
+                "rate": 0.125225,
+                "npv": 256145.17905593268
+              },
+              {
+                "rate": 0.136609,
+                "npv": 237661.45688091568
+              },
+              {
+                "rate": 0.147993,
+                "npv": 219687.01280502975
+              },
+              {
+                "rate": 0.159377,
+                "npv": 202201.90911204554
+              },
+              {
+                "rate": 0.170761,
+                "npv": 185187.20317111933
+              },
+              {
+                "rate": 0.182146,
+                "npv": 168623.45214395574
+              },
+              {
+                "rate": 0.19353,
+                "npv": 152496.43693631794
+              },
+              {
+                "rate": 0.204914,
+                "npv": 136788.3834359923
+              },
+              {
+                "rate": 0.216298,
+                "npv": 121483.7717208371
+              },
+              {
+                "rate": 0.227682,
+                "npv": 106567.81661241315
+              },
+              {
+                "rate": 0.239066,
+                "npv": 92026.42573197884
+              },
+              {
+                "rate": 0.25045,
+                "npv": 77846.16034195572
+              },
+              {
+                "rate": 0.261834,
+                "npv": 64014.198762849905
+              },
+              {
+                "rate": 0.273218,
+                "npv": 50518.30217328947
+              },
+              {
+                "rate": 0.284602,
+                "npv": 37346.78261685243
+              },
+              {
+                "rate": 0.295987,
+                "npv": 24487.35698847915
+              },
+              {
+                "rate": 0.307371,
+                "npv": 11931.609365138575
+              },
+              {
+                "rate": 0.3184434521365208,
+                "npv": -2.3283064365386963e-10
+              },
+              {
+                "rate": 0.318755,
+                "npv": -331.81091693101916
+              },
+              {
+                "rate": 0.330139,
+                "npv": -12312.66950444784
+              },
+              {
+                "rate": 0.341523,
+                "npv": -24020.31326787651
+              },
+              {
+                "rate": 0.352907,
+                "npv": -35463.69202693086
+              },
+              {
+                "rate": 0.364291,
+                "npv": -46651.37896161631
+              },
+              {
+                "rate": 0.375675,
+                "npv": -57591.58979927562
+              },
+              {
+                "rate": 0.387059,
+                "npv": -68292.20086116018
+              },
+              {
+                "rate": 0.398443,
+                "npv": -78760.76604567294
+              }
+            ],
+            "cash_flows": [
+              {
+                "period": 0,
+                "label": "Year 0",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 1000000.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": -1000000.0,
+                "discount_factor": 1.0,
+                "present_value": -1000000.0,
+                "cumulative_cash_flow": -1000000.0,
+                "cumulative_present_value": -1000000.0
+              },
+              {
+                "period": 1,
+                "label": "Year 1",
+                "gross_benefit": 900000.0,
+                "operating_cost": 0.0,
+                "ebitda": 900000.0,
+                "depreciation": 0.0,
+                "ebit": 900000.0,
+                "tax": 0.0,
+                "nopat": 900000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 900000.0,
+                "discount_factor": 0.8928571428571428,
+                "present_value": 803571.4285714285,
+                "cumulative_cash_flow": -100000.0,
+                "cumulative_present_value": -196428.57142857148
+              },
+              {
+                "period": 2,
+                "label": "Year 2",
+                "gross_benefit": 400000.0,
+                "operating_cost": 0.0,
+                "ebitda": 400000.0,
+                "depreciation": 0.0,
+                "ebit": 400000.0,
+                "tax": 0.0,
+                "nopat": 400000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 400000.0,
+                "discount_factor": 0.7971938775510203,
+                "present_value": 318877.5510204081,
+                "cumulative_cash_flow": 300000.0,
+                "cumulative_present_value": 122448.97959183663
+              },
+              {
+                "period": 3,
+                "label": "Year 3",
+                "gross_benefit": 200000.0,
+                "operating_cost": 0.0,
+                "ebitda": 200000.0,
+                "depreciation": 0.0,
+                "ebit": 200000.0,
+                "tax": 0.0,
+                "nopat": 200000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 200000.0,
+                "discount_factor": 0.7117802478134109,
+                "present_value": 142356.04956268216,
+                "cumulative_cash_flow": 500000.0,
+                "cumulative_present_value": 264805.0291545188
+              }
+            ],
+            "warnings": []
+          }
+        }
+      ],
+      "crossover_rate": null,
+      "incremental_cash_flows": null,
+      "incremental_valuation": null,
+      "naive_irr_choice": "Projects 31.84% return assuming interim reinvestment at 31.84%",
+      "npv_recommended_choice": "MIRR = 21.12% (reinvesting interim inflows at 12.00% hurdle)",
+      "explanation": "Standard IRR mathematically assumes every intermediate cash inflow is reinvested at the project's own high IRR (~30.3%). MIRR corrects this bias by compounding inflows at the firm's realistic 12% cost of capital, yielding a lower, more defensible return."
+    },
+    {
+      "case_id": "negative_irr",
+      "title": "Negative IRR When Total Inflows Fail to Recover Outlay",
+      "academic_concept": "Capital Erosion & Negative Real Root Detection",
+      "discount_rate": 0.1,
+      "options": [
+        {
+          "label": "Underperforming Project (\u20b97.5L total inflows vs \u20b910L outlay)",
+          "cash_flows": [
+            -1000000.0,
+            250000.0,
+            250000.0,
+            250000.0
+          ],
+          "valuation": {
+            "discount_rate": 0.1,
+            "npv": -378287.0022539444,
+            "irr": -0.13112314790418053,
+            "irr_status": "negative_irr",
+            "mirr": -0.06116486528927201,
+            "profitability_index": 0.6217129977460555,
+            "simple_payback_years": null,
+            "discounted_payback_years": null,
+            "total_roi": -0.25,
+            "annualized_roi": -0.08333333333333333,
+            "pv_of_inflows": 621712.9977460555,
+            "pv_of_outflows": 1000000.0,
+            "irr_roots": [
+              -0.13112314790418053
+            ],
+            "sign_changes_count": 1,
+            "irr_warning": "Negative IRR (-13.1123%): total undiscounted inflows are below total outflows.",
+            "mirr_finance_rate": 0.1,
+            "mirr_reinvestment_rate": 0.1,
+            "npv_profile": [
+              {
+                "rate": -0.13112314790418053,
+                "npv": 1.1641532182693481e-10
+              },
+              {
+                "rate": 0.0,
+                "npv": -250000.0
+              },
+              {
+                "rate": 0.01,
+                "npv": -264753.6981911113
+              },
+              {
+                "rate": 0.02,
+                "npv": -279029.1818380564
+              },
+              {
+                "rate": 0.03,
+                "npv": -292847.16127632966
+              },
+              {
+                "rate": 0.04,
+                "npv": -306227.24169321824
+              },
+              {
+                "rate": 0.05,
+                "npv": -319187.9926573805
+              },
+              {
+                "rate": 0.06,
+                "npv": -331747.0126345911
+              },
+              {
+                "rate": 0.07,
+                "npv": -343920.98889589997
+              },
+              {
+                "rate": 0.08,
+                "npv": -355725.75318803045
+              },
+              {
+                "rate": 0.09,
+                "npv": -367176.33350295643
+              },
+              {
+                "rate": 0.1,
+                "npv": -378287.0022539444
+              },
+              {
+                "rate": 0.11,
+                "npv": -389071.32113852364
+              },
+              {
+                "rate": 0.12,
+                "npv": -399542.1829446065
+              },
+              {
+                "rate": 0.13,
+                "npv": -409711.85053402977
+              },
+              {
+                "rate": 0.14,
+                "npv": -419591.9932178863
+              },
+              {
+                "rate": 0.15,
+                "npv": -429193.7207199802
+              },
+              {
+                "rate": 0.16,
+                "npv": -438527.6149083603
+              },
+              {
+                "rate": 0.17,
+                "npv": -447603.7594599944
+              },
+              {
+                "rate": 0.18,
+                "npv": -456431.7676101255
+              },
+              {
+                "rate": 0.19,
+                "npv": -465020.8081255241
+              },
+              {
+                "rate": 0.2,
+                "npv": -473379.62962962955
+              },
+              {
+                "rate": 0.21,
+                "npv": -481516.5833973541
+              },
+              {
+                "rate": 0.22,
+                "npv": -489439.6447279728
+              },
+              {
+                "rate": 0.23,
+                "npv": -497156.4329960175
+              },
+              {
+                "rate": 0.24,
+                "npv": -504674.2304722902
+              },
+              {
+                "rate": 0.25,
+                "npv": -512000.0
+              },
+              {
+                "rate": 0.26,
+                "npv": -519140.40160449833
+              },
+              {
+                "rate": 0.27,
+                "npv": -526101.808109128
+              },
+              {
+                "rate": 0.28,
+                "npv": -532890.3198242188
+              },
+              {
+                "rate": 0.29,
+                "npv": -539511.77837125
+              },
+              {
+                "rate": 0.3,
+                "npv": -545971.7796995905
+              },
+              {
+                "rate": 0.31,
+                "npv": -552275.6863489957
+              },
+              {
+                "rate": 0.32,
+                "npv": -558428.6390071514
+              },
+              {
+                "rate": 0.33,
+                "npv": -564435.5674079766
+              },
+              {
+                "rate": 0.34,
+                "npv": -570301.2006131074
+              },
+              {
+                "rate": 0.35,
+                "npv": -576030.0767159478
+              }
+            ],
+            "cash_flows": [
+              {
+                "period": 0,
+                "label": "Year 0",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 1000000.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": -1000000.0,
+                "discount_factor": 1.0,
+                "present_value": -1000000.0,
+                "cumulative_cash_flow": -1000000.0,
+                "cumulative_present_value": -1000000.0
+              },
+              {
+                "period": 1,
+                "label": "Year 1",
+                "gross_benefit": 250000.0,
+                "operating_cost": 0.0,
+                "ebitda": 250000.0,
+                "depreciation": 0.0,
+                "ebit": 250000.0,
+                "tax": 0.0,
+                "nopat": 250000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 250000.0,
+                "discount_factor": 0.9090909090909091,
+                "present_value": 227272.72727272726,
+                "cumulative_cash_flow": -750000.0,
+                "cumulative_present_value": -772727.2727272727
+              },
+              {
+                "period": 2,
+                "label": "Year 2",
+                "gross_benefit": 250000.0,
+                "operating_cost": 0.0,
+                "ebitda": 250000.0,
+                "depreciation": 0.0,
+                "ebit": 250000.0,
+                "tax": 0.0,
+                "nopat": 250000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 250000.0,
+                "discount_factor": 0.8264462809917354,
+                "present_value": 206611.57024793385,
+                "cumulative_cash_flow": -500000.0,
+                "cumulative_present_value": -566115.7024793389
+              },
+              {
+                "period": 3,
+                "label": "Year 3",
+                "gross_benefit": 250000.0,
+                "operating_cost": 0.0,
+                "ebitda": 250000.0,
+                "depreciation": 0.0,
+                "ebit": 250000.0,
+                "tax": 0.0,
+                "nopat": 250000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 250000.0,
+                "discount_factor": 0.7513148009015775,
+                "present_value": 187828.7002253944,
+                "cumulative_cash_flow": -250000.0,
+                "cumulative_present_value": -378287.00225394446
+              }
+            ],
+            "warnings": [
+              "Negative IRR (-13.1123%): total undiscounted inflows are below total outflows."
+            ]
+          }
+        }
+      ],
+      "crossover_rate": null,
+      "incremental_cash_flows": null,
+      "incremental_valuation": null,
+      "naive_irr_choice": "Reject (Negative IRR; capital unrecovered even at 0% discount rate)",
+      "npv_recommended_choice": "Reject (Negative NPV across all non-negative discount rates)",
+      "explanation": "Undiscounted cumulative inflows (\u20b97,50,000) fall short of the \u20b910,00,000 initial outlay, producing a unique negative real IRR (-13.10%) and undefined simple payback."
+    },
+    {
+      "case_id": "npv_irr_ranking_conflict",
+      "title": "Mutually Exclusive Ranking Conflict Resolved via Incremental (B - A)",
+      "academic_concept": "Incremental IRR & NPV Dominance for Mutually Exclusive Investments",
+      "discount_rate": 0.1,
+      "options": [
+        {
+          "label": "Option A \u2014 Rapid Payback Automation",
+          "cash_flows": [
+            -1500000.0,
+            900000.0,
+            700000.0,
+            400000.0
+          ],
+          "valuation": {
+            "discount_rate": 0.1,
+            "npv": 197220.1352366642,
+            "irr": 0.18422257428590527,
+            "irr_status": "single_root",
+            "mirr": 0.14623849767283104,
+            "profitability_index": 1.131480090157776,
+            "simple_payback_years": 1.8571428571428572,
+            "discounted_payback_years": 2.3437500000000004,
+            "total_roi": 0.3333333333333333,
+            "annualized_roi": 0.1111111111111111,
+            "pv_of_inflows": 1697220.135236664,
+            "pv_of_outflows": 1500000.0,
+            "irr_roots": [
+              0.18422257428590527
+            ],
+            "sign_changes_count": 1,
+            "irr_warning": null,
+            "mirr_finance_rate": 0.1,
+            "mirr_reinvestment_rate": 0.1,
+            "npv_profile": [
+              {
+                "rate": 0.0,
+                "npv": 500000.0
+              },
+              {
+                "rate": 0.01,
+                "npv": 465532.40266679344
+              },
+              {
+                "rate": 0.02,
+                "npv": 432100.0218618782
+              },
+              {
+                "rate": 0.03,
+                "npv": 399660.2079018825
+              },
+              {
+                "rate": 0.04,
+                "npv": 368172.50796540687
+              },
+              {
+                "rate": 0.05,
+                "npv": 337598.5314760825
+              },
+              {
+                "rate": 0.06,
+                "npv": 307901.82499647303
+              },
+              {
+                "rate": 0.07,
+                "npv": 279047.75587469176
+              },
+              {
+                "rate": 0.08,
+                "npv": 251003.4039526491
+              },
+              {
+                "rate": 0.09,
+                "npv": 223737.46070551313
+              },
+              {
+                "rate": 0.1,
+                "npv": 197220.1352366642
+              },
+              {
+                "rate": 0.11,
+                "npv": 171423.0666020289
+              },
+              {
+                "rate": 0.12,
+                "npv": 146319.24198250705
+              },
+              {
+                "rate": 0.13,
+                "npv": 121882.92026388599
+              },
+              {
+                "rate": 0.14,
+                "npv": 98089.56062054168
+              },
+              {
+                "rate": 0.15,
+                "npv": 74915.75573271979
+              },
+              {
+                "rate": 0.16,
+                "npv": 52339.16929763439
+              },
+              {
+                "rate": 0.17,
+                "npv": 30338.477522348054
+              },
+              {
+                "rate": 0.18,
+                "npv": 8893.314311590046
+              },
+              {
+                "rate": 0.18422257428590527,
+                "npv": 2.3283064365386963e-10
+              },
+              {
+                "rate": 0.19,
+                "npv": -12015.780113330577
+              },
+              {
+                "rate": 0.2,
+                "npv": -32407.407407407416
+              },
+              {
+                "rate": 0.21,
+                "npv": -52299.356330377515
+              },
+              {
+                "rate": 0.22,
+                "npv": -71708.64521700027
+              },
+              {
+                "rate": 0.23,
+                "npv": -90651.5618794898
+              },
+              {
+                "rate": 0.24,
+                "npv": -109143.70111778704
+              },
+              {
+                "rate": 0.25,
+                "npv": -127200.0
+              },
+              {
+                "rate": 0.26,
+                "npv": -144834.77106304024
+              },
+              {
+                "rate": 0.27,
+                "npv": -162061.73357228632
+              },
+              {
+                "rate": 0.28,
+                "npv": -178894.04296875
+              },
+              {
+                "rate": 0.29,
+                "npv": -195344.31862277235
+              },
+              {
+                "rate": 0.3,
+                "npv": -211424.67000455176
+              },
+              {
+                "rate": 0.31,
+                "npv": -227146.72137382347
+              },
+              {
+                "rate": 0.32,
+                "npv": -242521.63508361857
+              },
+              {
+                "rate": 0.33,
+                "npv": -257560.13358626934
+              },
+              {
+                "rate": 0.34,
+                "npv": -272272.5202235647
+              },
+              {
+                "rate": 0.35,
+                "npv": -286668.698877204
+              }
+            ],
+            "cash_flows": [
+              {
+                "period": 0,
+                "label": "Year 0",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 1500000.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": -1500000.0,
+                "discount_factor": 1.0,
+                "present_value": -1500000.0,
+                "cumulative_cash_flow": -1500000.0,
+                "cumulative_present_value": -1500000.0
+              },
+              {
+                "period": 1,
+                "label": "Year 1",
+                "gross_benefit": 900000.0,
+                "operating_cost": 0.0,
+                "ebitda": 900000.0,
+                "depreciation": 0.0,
+                "ebit": 900000.0,
+                "tax": 0.0,
+                "nopat": 900000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 900000.0,
+                "discount_factor": 0.9090909090909091,
+                "present_value": 818181.8181818181,
+                "cumulative_cash_flow": -600000.0,
+                "cumulative_present_value": -681818.1818181819
+              },
+              {
+                "period": 2,
+                "label": "Year 2",
+                "gross_benefit": 700000.0,
+                "operating_cost": 0.0,
+                "ebitda": 700000.0,
+                "depreciation": 0.0,
+                "ebit": 700000.0,
+                "tax": 0.0,
+                "nopat": 700000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 700000.0,
+                "discount_factor": 0.8264462809917354,
+                "present_value": 578512.3966942148,
+                "cumulative_cash_flow": 100000.0,
+                "cumulative_present_value": -103305.7851239671
+              },
+              {
+                "period": 3,
+                "label": "Year 3",
+                "gross_benefit": 400000.0,
+                "operating_cost": 0.0,
+                "ebitda": 400000.0,
+                "depreciation": 0.0,
+                "ebit": 400000.0,
+                "tax": 0.0,
+                "nopat": 400000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 400000.0,
+                "discount_factor": 0.7513148009015775,
+                "present_value": 300525.920360631,
+                "cumulative_cash_flow": 500000.0,
+                "cumulative_present_value": 197220.13523666392
+              }
+            ],
+            "warnings": []
+          }
+        },
+        {
+          "label": "Option B \u2014 Enterprise Platform Automation",
+          "cash_flows": [
+            -2500000.0,
+            750000.0,
+            1000000.0,
+            1650000.0
+          ],
+          "valuation": {
+            "discount_rate": 0.1,
+            "npv": 247933.8842975204,
+            "irr": 0.14856420825068556,
+            "irr_status": "single_root",
+            "mirr": 0.13522368106650529,
+            "profitability_index": 1.099173553719008,
+            "simple_payback_years": 2.4545454545454546,
+            "discounted_payback_years": 2.8000000000000007,
+            "total_roi": 0.36,
+            "annualized_roi": 0.12,
+            "pv_of_inflows": 2747933.88429752,
+            "pv_of_outflows": 2500000.0,
+            "irr_roots": [
+              0.14856420825068556
+            ],
+            "sign_changes_count": 1,
+            "irr_warning": null,
+            "mirr_finance_rate": 0.1,
+            "mirr_reinvestment_rate": 0.1,
+            "npv_profile": [
+              {
+                "rate": 0.0,
+                "npv": 900000.0
+              },
+              {
+                "rate": 0.01,
+                "npv": 824344.0509132766
+              },
+              {
+                "rate": 0.02,
+                "npv": 751294.7508876678
+              },
+              {
+                "rate": 0.03,
+                "npv": 680734.986872293
+              },
+              {
+                "rate": 0.04,
+                "npv": 612554.0509786066
+              },
+              {
+                "rate": 0.05,
+                "npv": 546647.2303206995
+              },
+              {
+                "rate": 0.06,
+                "npv": 482915.426828858
+              },
+              {
+                "rate": 0.07,
+                "npv": 421264.8045823695
+              },
+              {
+                "rate": 0.08,
+                "npv": 361606.46242950717
+              },
+              {
+                "rate": 0.09,
+                "npv": 303856.1298627285
+              },
+              {
+                "rate": 0.1,
+                "npv": 247933.8842975204
+              },
+              {
+                "rate": 0.11,
+                "npv": 193763.88806629786
+              },
+              {
+                "rate": 0.12,
+                "npv": 141274.14358600508
+              },
+              {
+                "rate": 0.13,
+                "npv": 90396.2652912857
+              },
+              {
+                "rate": 0.14,
+                "npv": 41065.26704573026
+              },
+              {
+                "rate": 0.14856420825068556,
+                "npv": 4.656612873077393e-10
+              },
+              {
+                "rate": 0.15,
+                "npv": -6780.636146954261
+              },
+              {
+                "rate": 0.16,
+                "npv": -53200.21321087377
+              },
+              {
+                "rate": 0.17,
+                "npv": -98249.38983387314
+              },
+              {
+                "rate": 0.18,
+                "npv": -141981.40997862443
+              },
+              {
+                "rate": 0.19,
+                "npv": -184446.9869015324
+              },
+              {
+                "rate": 0.2,
+                "npv": -225694.44444444403
+              },
+              {
+                "rate": 0.21,
+                "npv": -265769.8493023948
+              },
+              {
+                "rate": 0.22,
+                "npv": -304717.1349143763
+              },
+              {
+                "rate": 0.23,
+                "npv": -342578.2175727766
+              },
+              {
+                "rate": 0.24,
+                "npv": -379393.1053002579
+              },
+              {
+                "rate": 0.25,
+                "npv": -415200.0
+              },
+              {
+                "rate": 0.26,
+                "npv": -450035.393346051
+              },
+              {
+                "rate": 0.27,
+                "npv": -483934.1568446921
+              },
+              {
+                "rate": 0.28,
+                "npv": -516929.62646484375
+              },
+              {
+                "rate": 0.29,
+                "npv": -549053.6822054803
+              },
+              {
+                "rate": 0.3,
+                "npv": -580336.8229403736
+              },
+              {
+                "rate": 0.31,
+                "npv": -610808.2368551812
+              },
+              {
+                "rate": 0.32,
+                "npv": -640495.867768595
+              },
+              {
+                "rate": 0.33,
+                "npv": -669426.4776078928
+              },
+              {
+                "rate": 0.34,
+                "npv": -697625.7052895471
+              },
+              {
+                "rate": 0.35,
+                "npv": -725118.1222374642
+              }
+            ],
+            "cash_flows": [
+              {
+                "period": 0,
+                "label": "Year 0",
+                "gross_benefit": 0.0,
+                "operating_cost": 0.0,
+                "ebitda": 0.0,
+                "depreciation": 0.0,
+                "ebit": 0.0,
+                "tax": 0.0,
+                "nopat": 0.0,
+                "capex_outflow": 2500000.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": -2500000.0,
+                "discount_factor": 1.0,
+                "present_value": -2500000.0,
+                "cumulative_cash_flow": -2500000.0,
+                "cumulative_present_value": -2500000.0
+              },
+              {
+                "period": 1,
+                "label": "Year 1",
+                "gross_benefit": 750000.0,
+                "operating_cost": 0.0,
+                "ebitda": 750000.0,
+                "depreciation": 0.0,
+                "ebit": 750000.0,
+                "tax": 0.0,
+                "nopat": 750000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 750000.0,
+                "discount_factor": 0.9090909090909091,
+                "present_value": 681818.1818181818,
+                "cumulative_cash_flow": -1750000.0,
+                "cumulative_present_value": -1818181.8181818184
+              },
+              {
+                "period": 2,
+                "label": "Year 2",
+                "gross_benefit": 1000000.0,
+                "operating_cost": 0.0,
+                "ebitda": 1000000.0,
+                "depreciation": 0.0,
+                "ebit": 1000000.0,
+                "tax": 0.0,
+                "nopat": 1000000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 1000000.0,
+                "discount_factor": 0.8264462809917354,
+                "present_value": 826446.2809917354,
+                "cumulative_cash_flow": -750000.0,
+                "cumulative_present_value": -991735.537190083
+              },
+              {
+                "period": 3,
+                "label": "Year 3",
+                "gross_benefit": 1650000.0,
+                "operating_cost": 0.0,
+                "ebitda": 1650000.0,
+                "depreciation": 0.0,
+                "ebit": 1650000.0,
+                "tax": 0.0,
+                "nopat": 1650000.0,
+                "capex_outflow": 0.0,
+                "delta_working_capital": 0.0,
+                "terminal_value": 0.0,
+                "net_cash_flow": 1650000.0,
+                "discount_factor": 0.7513148009015775,
+                "present_value": 1239669.4214876029,
+                "cumulative_cash_flow": 900000.0,
+                "cumulative_present_value": 247933.88429751992
+              }
+            ],
+            "warnings": []
+          }
+        }
+      ],
+      "crossover_rate": 0.11813111894422651,
+      "incremental_cash_flows": [
+        -1000000.0,
+        -150000.0,
+        300000.0,
+        1250000.0
+      ],
+      "incremental_valuation": {
+        "discount_rate": 0.1,
+        "npv": 50713.74906085641,
+        "irr": 0.11813111894422651,
+        "irr_status": "single_root",
+        "mirr": 0.11612607183888768,
+        "profitability_index": 1.0507137490608562,
+        "simple_payback_years": 2.68,
+        "discounted_payback_years": 2.946,
+        "total_roi": 0.4,
+        "annualized_roi": 0.13333333333333333,
+        "pv_of_inflows": 1187077.3854244924,
+        "pv_of_outflows": 1136363.6363636362,
+        "irr_roots": [
+          0.11813111894422651
+        ],
+        "sign_changes_count": 1,
+        "irr_warning": null,
+        "mirr_finance_rate": 0.1,
+        "mirr_reinvestment_rate": 0.1,
+        "npv_profile": [
+          {
+            "rate": 0.0,
+            "npv": 400000.0
+          },
+          {
+            "rate": 0.01,
+            "npv": 358811.6482464834
+          },
+          {
+            "rate": 0.02,
+            "npv": 319194.7290257893
+          },
+          {
+            "rate": 0.03,
+            "npv": 281074.7789704108
+          },
+          {
+            "rate": 0.04,
+            "npv": 244381.54301319947
+          },
+          {
+            "rate": 0.05,
+            "npv": 209048.698844617
+          },
+          {
+            "rate": 0.06,
+            "npv": 175013.6018323847
+          },
+          {
+            "rate": 0.07,
+            "npv": 142217.04870767822
+          },
+          {
+            "rate": 0.08,
+            "npv": 110603.05847685784
+          },
+          {
+            "rate": 0.09,
+            "npv": 80118.66915721563
+          },
+          {
+            "rate": 0.1,
+            "npv": 50713.74906085641
+          },
+          {
+            "rate": 0.11,
+            "npv": 22340.82146426884
+          },
+          {
+            "rate": 0.11813111894422651,
+            "npv": 0.0
+          },
+          {
+            "rate": 0.12,
+            "npv": -5045.098396501737
+          },
+          {
+            "rate": 0.13,
+            "npv": -31486.654972600285
+          },
+          {
+            "rate": 0.14,
+            "npv": -57024.293574811425
+          },
+          {
+            "rate": 0.15,
+            "npv": -81696.39187967416
+          },
+          {
+            "rate": 0.16,
+            "npv": -105539.38250850758
+          },
+          {
+            "rate": 0.17,
+            "npv": -128587.86735622119
+          },
+          {
+            "rate": 0.18,
+            "npv": -150874.72429021448
+          },
+          {
+            "rate": 0.19,
+            "npv": -172431.20678820205
+          },
+          {
+            "rate": 0.2,
+            "npv": -193287.03703703685
+          },
+          {
+            "rate": 0.21,
+            "npv": -213470.49297201715
+          },
+          {
+            "rate": 0.22,
+            "npv": -233008.48969737533
+          },
+          {
+            "rate": 0.23,
+            "npv": -251926.65569328715
+          },
+          {
+            "rate": 0.24,
+            "npv": -270249.4041824711
+          },
+          {
+            "rate": 0.25,
+            "npv": -288000.0
+          },
+          {
+            "rate": 0.26,
+            "npv": -305200.62228301086
+          },
+          {
+            "rate": 0.27,
+            "npv": -321872.42327240575
+          },
+          {
+            "rate": 0.28,
+            "npv": -338035.58349609375
+          },
+          {
+            "rate": 0.29,
+            "npv": -353709.3635827082
+          },
+          {
+            "rate": 0.3,
+            "npv": -368912.1529358218
+          },
+          {
+            "rate": 0.31,
+            "npv": -383661.51548135746
+          },
+          {
+            "rate": 0.32,
+            "npv": -397974.2326849764
+          },
+          {
+            "rate": 0.33,
+            "npv": -411866.3440216236
+          },
+          {
+            "rate": 0.34,
+            "npv": -425353.1850659823
+          },
+          {
+            "rate": 0.35,
+            "npv": -438449.4233602602
+          }
+        ],
+        "cash_flows": [
+          {
+            "period": 0,
+            "label": "Year 0",
+            "gross_benefit": 0.0,
+            "operating_cost": 0.0,
+            "ebitda": 0.0,
+            "depreciation": 0.0,
+            "ebit": 0.0,
+            "tax": 0.0,
+            "nopat": 0.0,
+            "capex_outflow": 1000000.0,
+            "delta_working_capital": 0.0,
+            "terminal_value": 0.0,
+            "net_cash_flow": -1000000.0,
+            "discount_factor": 1.0,
+            "present_value": -1000000.0,
+            "cumulative_cash_flow": -1000000.0,
+            "cumulative_present_value": -1000000.0
+          },
+          {
+            "period": 1,
+            "label": "Year 1",
+            "gross_benefit": 0.0,
+            "operating_cost": 0.0,
+            "ebitda": 0.0,
+            "depreciation": 0.0,
+            "ebit": 0.0,
+            "tax": 0.0,
+            "nopat": 0.0,
+            "capex_outflow": 0.0,
+            "delta_working_capital": 0.0,
+            "terminal_value": 0.0,
+            "net_cash_flow": -150000.0,
+            "discount_factor": 0.9090909090909091,
+            "present_value": -136363.63636363635,
+            "cumulative_cash_flow": -1150000.0,
+            "cumulative_present_value": -1136363.6363636362
+          },
+          {
+            "period": 2,
+            "label": "Year 2",
+            "gross_benefit": 300000.0,
+            "operating_cost": 0.0,
+            "ebitda": 300000.0,
+            "depreciation": 0.0,
+            "ebit": 300000.0,
+            "tax": 0.0,
+            "nopat": 300000.0,
+            "capex_outflow": 0.0,
+            "delta_working_capital": 0.0,
+            "terminal_value": 0.0,
+            "net_cash_flow": 300000.0,
+            "discount_factor": 0.8264462809917354,
+            "present_value": 247933.88429752062,
+            "cumulative_cash_flow": -850000.0,
+            "cumulative_present_value": -888429.7520661156
+          },
+          {
+            "period": 3,
+            "label": "Year 3",
+            "gross_benefit": 1250000.0,
+            "operating_cost": 0.0,
+            "ebitda": 1250000.0,
+            "depreciation": 0.0,
+            "ebit": 1250000.0,
+            "tax": 0.0,
+            "nopat": 1250000.0,
+            "capex_outflow": 0.0,
+            "delta_working_capital": 0.0,
+            "terminal_value": 0.0,
+            "net_cash_flow": 1250000.0,
+            "discount_factor": 0.7513148009015775,
+            "present_value": 939143.5011269719,
+            "cumulative_cash_flow": 400000.0,
+            "cumulative_present_value": 50713.749060856295
+          }
+        ],
+        "warnings": [
+          "Cash flows include negative outflows / CapEx beyond Year 0; standard Year-0 Profitability Index (PV(t>=1)/|CF0|) does not separate later capital outlays."
+        ]
+      },
+      "naive_irr_choice": "Option A (higher standalone IRR)",
+      "npv_recommended_choice": "Option B (higher NPV and incremental B - A NPV > 0, incremental IRR > 10%)",
+      "explanation": "When mutually exclusive alternatives differ in scale and timing, Option A offers a higher percentage IRR while Option B generates greater absolute NPV at 10%. Evaluating the incremental outlay (B - A) yields positive incremental NPV and an incremental IRR exceeding the 10% hurdle rate, confirming Option B is optimal."
+    }
+  ]
+}

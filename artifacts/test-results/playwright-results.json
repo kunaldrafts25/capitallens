@@ -1,0 +1,352 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "E:\\sw\\e2e\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "E:\\sw\\e2e\\playwright.config.ts",
+    "rootDir": "E:/sw/e2e/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "E:/sw/artifacts/test-results/playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "E:/sw/e2e/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "E:\\sw\\artifacts\\test-results\\playwright-artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "E:\\sw\\e2e\\tests",
+        "snapshotDir": "E:\\sw\\e2e\\tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5173",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "acceptDownloads": true,
+          "headless": true,
+          "launchOptions": {
+            "executablePath": "C:\\Users\\kriti\\AppData\\Local\\ms-playwright\\chromium_headless_shell-1255\\chrome-headless-shell-win64\\chrome-headless-shell.exe"
+          },
+          "trace": "retain-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "../artifacts/test-results/playwright-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "capitallens.spec.ts",
+      "file": "capitallens.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "CapitalLens End-to-End Verification & Visual Audit",
+          "file": "capitallens.spec.ts",
+          "line": 93,
+          "column": 15,
+          "specs": [
+            {
+              "title": "01. Canonical Benchmark Verification, Projects, Assumptions, Mode A/B Cash Flows & Valuation",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "E:\\sw\\e2e\\tests\\capitallens.spec.ts",
+                        "line": 93,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 21412,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByText('Pricing Operations Automation — Simplified Benchmark').first()\nExpected: visible\nReceived: hidden\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Pricing Operations Automation — Simplified Benchmark').first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Pricing Operations Automation — Simplified Benchmark').first()\u001b[22m\n\u001b[2m    32 × locator resolved to <option value=\"dc6420ae-55fb-4707-ba22-0cfc6a1f3254\">Pricing Operations Automation — Simplified Benchm…</option>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByText('Pricing Operations Automation — Simplified Benchmark').first()\nExpected: visible\nReceived: hidden\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Pricing Operations Automation — Simplified Benchmark').first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Pricing Operations Automation — Simplified Benchmark').first()\u001b[22m\n\u001b[2m    32 × locator resolved to <option value=\"dc6420ae-55fb-4707-ba22-0cfc6a1f3254\">Pricing Operations Automation — Simplified Benchm…</option>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n    at E:\\sw\\e2e\\tests\\capitallens.spec.ts:149:58",
+                        "location": {
+                          "file": "E:\\sw\\e2e\\tests\\capitallens.spec.ts",
+                          "column": 58,
+                          "line": 149
+                        },
+                        "snippet": " \u001b[90m 147 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"link\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Investment Projects\"\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 148 |\u001b[39m     \u001b[36mawait\u001b[39m waitForUiSettled(page\u001b[33m,\u001b[39m \u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 149 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[33mBENCHMARK_NAME\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                          \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 150 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[33mMODE_B_NAME\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 151 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[33mALT_CLOUD_NAME\u001b[39m)\u001b[33m.\u001b[39mfirst())\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 152 |\u001b[39m     \u001b[36mawait\u001b[39m captureShot(page\u001b[33m,\u001b[39m \u001b[32m\"02_investment_projects.png\"\u001b[39m\u001b[33m,\u001b[39m { fullPage\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m;\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "E:\\sw\\e2e\\tests\\capitallens.spec.ts",
+                            "column": 58,
+                            "line": 149
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator:  getByText('Pricing Operations Automation — Simplified Benchmark').first()\nExpected: visible\nReceived: hidden\nTimeout:  15000ms\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Pricing Operations Automation — Simplified Benchmark').first() with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Pricing Operations Automation — Simplified Benchmark').first()\u001b[22m\n\u001b[2m    32 × locator resolved to <option value=\"dc6420ae-55fb-4707-ba22-0cfc6a1f3254\">Pricing Operations Automation — Simplified Benchm…</option>\u001b[22m\n\u001b[2m       - unexpected value \"hidden\"\u001b[22m\n\n\n  147 |     await page.getByRole(\"link\", { name: \"Investment Projects\" }).click();\n  148 |     await waitForUiSettled(page, false);\n> 149 |     await expect(page.getByText(BENCHMARK_NAME).first()).toBeVisible();\n      |                                                          ^\n  150 |     await expect(page.getByText(MODE_B_NAME).first()).toBeVisible();\n  151 |     await expect(page.getByText(ALT_CLOUD_NAME).first()).toBeVisible();\n  152 |     await captureShot(page, \"02_investment_projects.png\", { fullPage: true });\n    at E:\\sw\\e2e\\tests\\capitallens.spec.ts:149:58"
+                        },
+                        {
+                          "location": {
+                            "file": "E:\\sw\\e2e\\tests\\capitallens.spec.ts",
+                            "column": 89,
+                            "line": 50
+                          },
+                          "message": "Error: Console errors: Failed to load resource: the server responded with a status of 404 (Not Found)\n\n\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoEqual\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // deep equality\u001b[22m\n\n\u001b[32m- Expected  - 1\u001b[39m\n\u001b[31m+ Received  + 3\u001b[39m\n\n\u001b[32m- Array []\u001b[39m\n\u001b[31m+ Array [\u001b[39m\n\u001b[31m+   \"Failed to load resource: the server responded with a status of 404 (Not Found)\",\u001b[39m\n\u001b[31m+ ]\u001b[39m\n\n  48 |\n  49 | function assertNoRuntimeErrors(tracker: ErrorTracker) {\n> 50 |   expect(tracker.consoleErrors, `Console errors: ${tracker.consoleErrors.join(\" | \")}`).toEqual([]);\n     |                                                                                         ^\n  51 |   expect(tracker.pageErrors, `Page errors: ${tracker.pageErrors.join(\" | \")}`).toEqual([]);\n  52 |   expect(tracker.serverErrors, `HTTP 5xx errors: ${tracker.serverErrors.join(\" | \")}`).toEqual([]);\n  53 | }\n    at assertNoRuntimeErrors (E:\\sw\\e2e\\tests\\capitallens.spec.ts:50:89)\n    at E:\\sw\\e2e\\tests\\capitallens.spec.ts:127:5"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-06T17:51:56.490Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "E:\\sw\\e2e\\tests\\capitallens.spec.ts",
+                            "line": 93,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "E:\\sw\\artifacts\\test-results\\playwright-artifacts\\capitallens-CapitalLens-En-80bf7-de-A-B-Cash-Flows-Valuation\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "E:\\sw\\artifacts\\test-results\\playwright-artifacts\\capitallens-CapitalLens-En-80bf7-de-A-B-Cash-Flows-Valuation\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "E:\\sw\\e2e\\tests\\capitallens.spec.ts",
+                        "column": 58,
+                        "line": 149
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "6906da3ce4288b5b3658-b5ee0cd8a0a10512d5a2",
+              "file": "capitallens.spec.ts",
+              "line": 130,
+              "column": 3
+            },
+            {
+              "title": "02. End-to-End CRUD, Assumption Edit, Mode A Overrides, WACC Apply, Custom Scenario & SQLite Persistence Across Reload",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "E:\\sw\\e2e\\tests\\capitallens.spec.ts",
+                        "line": 93,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-06T17:52:18.671Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "6906da3ce4288b5b3658-f744f8297a50824a679b",
+              "file": "capitallens.spec.ts",
+              "line": 191,
+              "column": 3
+            },
+            {
+              "title": "03. Benchmark WACC, Scenarios, Tornado, 2-Way Heatmap, Break-Even, Monte Carlo & Executive Dashboard Screenshots",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "E:\\sw\\e2e\\tests\\capitallens.spec.ts",
+                        "line": 93,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-06T17:52:18.672Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "6906da3ce4288b5b3658-9ceba13571ac18b2b8f9",
+              "file": "capitallens.spec.ts",
+              "line": 306,
+              "column": 3
+            },
+            {
+              "title": "04. IRR Lab (7 Cases + Custom), Compare, Decision Report & 4 Exports, Research, Dark Mode & Mobile Responsive",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "E:\\sw\\e2e\\tests\\capitallens.spec.ts",
+                        "line": 93,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": -1,
+                      "parallelIndex": -1,
+                      "status": "skipped",
+                      "duration": 0,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-06T17:52:18.672Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "skipped"
+                }
+              ],
+              "id": "6906da3ce4288b5b3658-b12ba74f76b2adbfdd79",
+              "file": "capitallens.spec.ts",
+              "line": 396,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-06T17:51:55.844Z",
+    "duration": 22895.371,
+    "expected": 0,
+    "skipped": 3,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

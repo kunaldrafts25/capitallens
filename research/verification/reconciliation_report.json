@@ -1,0 +1,1062 @@
+{
+  "status": "PASS",
+  "timestamp_utc": "2026-12-06T17:42:01.961277+00:00",
+  "total_checks": 117,
+  "passed_checks": 117,
+  "failed_checks": [],
+  "checks": [
+    {
+      "section": "ModeA_Benchmark",
+      "metric": "npv",
+      "engine_value": 203582.1517587537,
+      "independent_value": 203582.1517587531,
+      "abs_diff": 5.820766091346741e-10,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeA_Benchmark",
+      "metric": "npv_vs_npf",
+      "engine_value": 203582.1517587537,
+      "independent_value": 203582.151758753,
+      "abs_diff": 6.984919309616089e-10,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeA_Benchmark",
+      "metric": "npv_vs_closed_form",
+      "engine_value": 203582.1517587537,
+      "independent_value": 203582.15175875556,
+      "abs_diff": 1.862645149230957e-09,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeA_Benchmark",
+      "metric": "irr",
+      "engine_value": 0.1523823711663064,
+      "independent_value": 0.15238237116630662,
+      "abs_diff": 2.220446049250313e-16,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "ModeA_Benchmark",
+      "metric": "irr_vs_npf",
+      "engine_value": 0.1523823711663064,
+      "independent_value": 0.1523823711663046,
+      "abs_diff": 1.8041124150158794e-15,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "ModeA_Benchmark",
+      "metric": "irr_status",
+      "engine_value": "single_root",
+      "independent_value": "single_root",
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "ModeA_Benchmark",
+      "metric": "mirr",
+      "engine_value": 0.1376742674301603,
+      "independent_value": 0.1376742674301603,
+      "abs_diff": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "ModeA_Benchmark",
+      "metric": "profitability_index",
+      "engine_value": 1.0814328607035013,
+      "independent_value": 1.0814328607035013,
+      "abs_diff": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "ModeA_Benchmark",
+      "metric": "simple_payback_years",
+      "engine_value": 3.3333333333333335,
+      "independent_value": 3.3333333333333335,
+      "abs_diff": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "ModeA_Benchmark",
+      "metric": "discounted_payback_years",
+      "engine_value": 4.521624917333335,
+      "independent_value": 4.521624917333335,
+      "abs_diff": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "ModeA_Benchmark",
+      "metric": "total_roi",
+      "engine_value": 0.5,
+      "independent_value": 0.5,
+      "abs_diff": 0.0,
+      "tolerance": 1e-09,
+      "pass": true
+    },
+    {
+      "section": "ModeA_Benchmark",
+      "metric": "annualized_roi",
+      "engine_value": 0.1,
+      "independent_value": 0.1,
+      "abs_diff": 0.0,
+      "tolerance": 1e-09,
+      "pass": true
+    },
+    {
+      "section": "BreakEven",
+      "metric": "annual_gross_savings",
+      "engine_value": 843524.3298526222,
+      "independent_value": 843524.3298526217,
+      "abs_diff": 5.820766091346741e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "BreakEven",
+      "metric": "discount_rate_equals_irr",
+      "engine_value": 0.1523823711663064,
+      "independent_value": 0.15238237116630662,
+      "abs_diff": 2.220446049250313e-16,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Schedule",
+      "metric": "Y0_net_cash_flow",
+      "engine_value": -2900000.0,
+      "independent_value": -2900000.0,
+      "abs_diff": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Schedule",
+      "metric": "Y0_present_value",
+      "engine_value": -2900000.0,
+      "independent_value": -2900000.0,
+      "abs_diff": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Schedule",
+      "metric": "Y1_net_cash_flow",
+      "engine_value": 576000.0,
+      "independent_value": 576000.0,
+      "abs_diff": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Schedule",
+      "metric": "Y1_present_value",
+      "engine_value": 514285.71428571426,
+      "independent_value": 514285.71428571426,
+      "abs_diff": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Schedule",
+      "metric": "Y2_net_cash_flow",
+      "engine_value": 841920.0,
+      "independent_value": 841920.0,
+      "abs_diff": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Schedule",
+      "metric": "Y2_present_value",
+      "engine_value": 671173.469387755,
+      "independent_value": 671173.469387755,
+      "abs_diff": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Schedule",
+      "metric": "Y3_net_cash_flow",
+      "engine_value": 745484.3000000003,
+      "independent_value": 745484.3000000003,
+      "abs_diff": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Schedule",
+      "metric": "Y3_present_value",
+      "engine_value": 530620.9997950073,
+      "independent_value": 530620.9997950073,
+      "abs_diff": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Schedule",
+      "metric": "Y4_net_cash_flow",
+      "engine_value": 923284.5470000003,
+      "independent_value": 923284.5470000003,
+      "abs_diff": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Schedule",
+      "metric": "Y4_present_value",
+      "engine_value": 586764.0211303151,
+      "independent_value": 586764.0211303151,
+      "abs_diff": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Schedule",
+      "metric": "Y5_net_cash_flow",
+      "engine_value": 1218787.7855500001,
+      "independent_value": 1218787.7855500001,
+      "abs_diff": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Schedule",
+      "metric": "Y5_present_value",
+      "engine_value": 691572.9209428709,
+      "independent_value": 691572.9209428709,
+      "abs_diff": 0.0,
+      "tolerance": 1e-06,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Valuation",
+      "metric": "npv",
+      "engine_value": 94417.12554166233,
+      "independent_value": 94417.12554166262,
+      "abs_diff": 2.9103830456733704e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Valuation",
+      "metric": "irr",
+      "engine_value": 0.1317124487956894,
+      "independent_value": 0.1317124487956834,
+      "abs_diff": 6.022959908591474e-15,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Valuation",
+      "metric": "mirr",
+      "engine_value": 0.12719974712676607,
+      "independent_value": 0.12719974712676607,
+      "abs_diff": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Valuation",
+      "metric": "profitability_index",
+      "engine_value": 1.032557629497125,
+      "independent_value": 1.032557629497125,
+      "abs_diff": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Valuation",
+      "metric": "simple_payback_years",
+      "engine_value": 3.7977992292770386,
+      "independent_value": 3.7977992292770386,
+      "abs_diff": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "ModeB_Valuation",
+      "metric": "discounted_payback_years",
+      "engine_value": 4.8634748083933985,
+      "independent_value": 4.8634748083933985,
+      "abs_diff": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "Scenarios",
+      "metric": "Pessimistic_npv",
+      "engine_value": -697611.8988274978,
+      "independent_value": -697611.898827498,
+      "abs_diff": 1.1641532182693481e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "Scenarios",
+      "metric": "Pessimistic_irr",
+      "engine_value": 0.0,
+      "independent_value": 0.0,
+      "abs_diff": 0.0,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "Scenarios",
+      "metric": "Base_npv",
+      "engine_value": 203582.1517587537,
+      "independent_value": 203582.1517587531,
+      "abs_diff": 5.820766091346741e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "Scenarios",
+      "metric": "Base_irr",
+      "engine_value": 0.1523823711663064,
+      "independent_value": 0.15238237116630662,
+      "abs_diff": 2.220446049250313e-16,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "Scenarios",
+      "metric": "Optimistic_npv",
+      "engine_value": 1104776.2023450043,
+      "independent_value": 1104776.202345004,
+      "abs_diff": 2.3283064365386963e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "Scenarios",
+      "metric": "Optimistic_irr",
+      "engine_value": 0.2864929024976759,
+      "independent_value": 0.286492902497414,
+      "abs_diff": 2.6190161150907443e-13,
+      "tolerance": 1e-08,
+      "pass": true
+    },
+    {
+      "section": "Scenarios",
+      "metric": "expected_npv",
+      "engine_value": 203582.15175875346,
+      "independent_value": 203582.15175875308,
+      "abs_diff": 3.7834979593753815e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "Scenarios",
+      "metric": "npv_std_dev",
+      "engine_value": 637240.4243345107,
+      "independent_value": 637240.4243345106,
+      "abs_diff": 1.1641532182693481e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "WACC",
+      "metric": "cost_of_equity",
+      "engine_value": 0.14125000000000001,
+      "independent_value": 0.14125000000000001,
+      "abs_diff": 0.0,
+      "tolerance": 1e-09,
+      "pass": true
+    },
+    {
+      "section": "WACC",
+      "metric": "after_tax_cost_of_debt",
+      "engine_value": 0.066,
+      "independent_value": 0.066,
+      "abs_diff": 0.0,
+      "tolerance": 1e-09,
+      "pass": true
+    },
+    {
+      "section": "WACC",
+      "metric": "wacc",
+      "engine_value": 0.12243750000000002,
+      "independent_value": 0.12243750000000002,
+      "abs_diff": 0.0,
+      "tolerance": 1e-09,
+      "pass": true
+    },
+    {
+      "section": "WACC",
+      "metric": "recommended_hurdle_rate",
+      "engine_value": 0.12243750000000002,
+      "independent_value": 0.12243750000000002,
+      "abs_diff": 0.0,
+      "tolerance": 1e-09,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "multiple_roots_Non-Conventional Project ([-100, +230, -132])_irr_status",
+      "engine_value": "multiple_roots",
+      "independent_value": "multiple_roots",
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "multiple_roots_Non-Conventional Project ([-100, +230, -132])_npv",
+      "engine_value": 0.18903591682419574,
+      "independent_value": 0.18903591682420995,
+      "abs_diff": 1.4210854715202004e-14,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "multiple_roots_Non-Conventional Project ([-100, +230, -132])_irr",
+      "engine_value": null,
+      "independent_value": null,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "multiple_roots_Non-Conventional Project ([-100, +230, -132])_roots_len",
+      "engine_value": 2,
+      "independent_value": 2,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "multiple_roots_Non-Conventional Project ([-100, +230, -132])_root_0",
+      "engine_value": 0.10000000000000009,
+      "independent_value": 0.09999999999999733,
+      "abs_diff": 2.761679773755077e-15,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "multiple_roots_Non-Conventional Project ([-100, +230, -132])_root_1",
+      "engine_value": 0.19999999999999976,
+      "independent_value": 0.19999999999999904,
+      "abs_diff": 7.216449660063518e-16,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "multiple_roots_Non-Conventional Project ([-100, +230, -132])_mirr",
+      "engine_value": 0.1505438638279908,
+      "independent_value": 0.1505438638279908,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "no_real_irr_All-Positive Stream ([+1L, +1.2L, +1.4L])_irr_status",
+      "engine_value": "no_real_root",
+      "independent_value": "no_real_root",
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "no_real_irr_All-Positive Stream ([+1L, +1.2L, +1.4L])_npv",
+      "engine_value": 324793.3884297521,
+      "independent_value": 324793.388429752,
+      "abs_diff": 5.820766091346741e-11,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "no_real_irr_All-Positive Stream ([+1L, +1.2L, +1.4L])_irr",
+      "engine_value": null,
+      "independent_value": null,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "no_real_irr_All-Positive Stream ([+1L, +1.2L, +1.4L])_roots_len",
+      "engine_value": 0,
+      "independent_value": 0,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "no_real_irr_All-Positive Stream ([+1L, +1.2L, +1.4L])_mirr",
+      "engine_value": null,
+      "independent_value": null,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "no_real_irr_Complex-Root Stream ([+1L, -3L, +2.5L])_irr_status",
+      "engine_value": "no_real_root",
+      "independent_value": "no_real_root",
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "no_real_irr_Complex-Root Stream ([+1L, -3L, +2.5L])_npv",
+      "engine_value": 33884.29752066116,
+      "independent_value": 33884.297520661145,
+      "abs_diff": 1.4551915228366852e-11,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "no_real_irr_Complex-Root Stream ([+1L, -3L, +2.5L])_irr",
+      "engine_value": null,
+      "independent_value": null,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "no_real_irr_Complex-Root Stream ([+1L, -3L, +2.5L])_roots_len",
+      "engine_value": 0,
+      "independent_value": 0,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "no_real_irr_Complex-Root Stream ([+1L, -3L, +2.5L])_mirr",
+      "engine_value": 0.1663332857006754,
+      "independent_value": 0.1663332857006754,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "scale_disparity_Option A \u2014 Small Scale (\u20b91,00,000 -> \u20b91,40,000)_irr_status",
+      "engine_value": "single_root",
+      "independent_value": "single_root",
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "scale_disparity_Option A \u2014 Small Scale (\u20b91,00,000 -> \u20b91,40,000)_npv",
+      "engine_value": 27272.727272727265,
+      "independent_value": 27272.727272727265,
+      "abs_diff": 0.0,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "scale_disparity_Option A \u2014 Small Scale (\u20b91,00,000 -> \u20b91,40,000)_irr",
+      "engine_value": 0.40000000000000013,
+      "independent_value": 0.4,
+      "abs_diff": 1.1102230246251565e-16,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "scale_disparity_Option A \u2014 Small Scale (\u20b91,00,000 -> \u20b91,40,000)_roots_len",
+      "engine_value": 1,
+      "independent_value": 1,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "scale_disparity_Option A \u2014 Small Scale (\u20b91,00,000 -> \u20b91,40,000)_root_0",
+      "engine_value": 0.40000000000000013,
+      "independent_value": 0.4,
+      "abs_diff": 1.1102230246251565e-16,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "scale_disparity_Option A \u2014 Small Scale (\u20b91,00,000 -> \u20b91,40,000)_mirr",
+      "engine_value": 0.3999999999999999,
+      "independent_value": 0.3999999999999999,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "scale_disparity_Option B \u2014 Large Scale (\u20b910,00,000 -> \u20b913,00,000)_irr_status",
+      "engine_value": "single_root",
+      "independent_value": "single_root",
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "scale_disparity_Option B \u2014 Large Scale (\u20b910,00,000 -> \u20b913,00,000)_npv",
+      "engine_value": 181818.18181818188,
+      "independent_value": 181818.18181818165,
+      "abs_diff": 2.3283064365386963e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "scale_disparity_Option B \u2014 Large Scale (\u20b910,00,000 -> \u20b913,00,000)_irr",
+      "engine_value": 0.30000000000000004,
+      "independent_value": 0.29999999999999993,
+      "abs_diff": 1.1102230246251565e-16,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "scale_disparity_Option B \u2014 Large Scale (\u20b910,00,000 -> \u20b913,00,000)_roots_len",
+      "engine_value": 1,
+      "independent_value": 1,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "scale_disparity_Option B \u2014 Large Scale (\u20b910,00,000 -> \u20b913,00,000)_root_0",
+      "engine_value": 0.30000000000000004,
+      "independent_value": 0.29999999999999993,
+      "abs_diff": 1.1102230246251565e-16,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "scale_disparity_Option B \u2014 Large Scale (\u20b910,00,000 -> \u20b913,00,000)_mirr",
+      "engine_value": 0.30000000000000004,
+      "independent_value": 0.30000000000000004,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_Option A \u2014 Front-Loaded Cash Flows_irr_status",
+      "engine_value": "single_root",
+      "independent_value": "single_root",
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_Option A \u2014 Front-Loaded Cash Flows_npv",
+      "engine_value": 163059.49296347075,
+      "independent_value": 163059.49296347087,
+      "abs_diff": 1.1641532182693481e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_Option A \u2014 Front-Loaded Cash Flows_irr",
+      "engine_value": 0.20199442719755886,
+      "independent_value": 0.2019944271975588,
+      "abs_diff": 5.551115123125783e-17,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_Option A \u2014 Front-Loaded Cash Flows_roots_len",
+      "engine_value": 1,
+      "independent_value": 1,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_Option A \u2014 Front-Loaded Cash Flows_root_0",
+      "engine_value": 0.20199442719755886,
+      "independent_value": 0.2019944271975588,
+      "abs_diff": 5.551115123125783e-17,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_Option A \u2014 Front-Loaded Cash Flows_mirr",
+      "engine_value": 0.13577175868172642,
+      "independent_value": 0.13577175868172642,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_Option B \u2014 Back-Loaded Growth Cash Flows_irr_status",
+      "engine_value": "single_root",
+      "independent_value": "single_root",
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_Option B \u2014 Back-Loaded Growth Cash Flows_npv",
+      "engine_value": 269051.97378448374,
+      "independent_value": 269051.9737844839,
+      "abs_diff": 1.7462298274040222e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_Option B \u2014 Back-Loaded Growth Cash Flows_irr",
+      "engine_value": 0.18511629364309587,
+      "independent_value": 0.18511629364309584,
+      "abs_diff": 2.7755575615628914e-17,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_Option B \u2014 Back-Loaded Growth Cash Flows_roots_len",
+      "engine_value": 1,
+      "independent_value": 1,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_Option B \u2014 Back-Loaded Growth Cash Flows_root_0",
+      "engine_value": 0.18511629364309587,
+      "independent_value": 0.18511629364309584,
+      "abs_diff": 2.7755575615628914e-17,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_Option B \u2014 Back-Loaded Growth Cash Flows_mirr",
+      "engine_value": 0.16927561267032676,
+      "independent_value": 0.16927561267032676,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "timing_crossover_rate",
+      "engine_value": 0.16496474502143496,
+      "independent_value": 0.164964745021435,
+      "abs_diff": 2.7755575615628914e-17,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "reinvestment_assumption_Front-Loaded Automation Project_irr_status",
+      "engine_value": "single_root",
+      "independent_value": "single_root",
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "reinvestment_assumption_Front-Loaded Automation Project_npv",
+      "engine_value": 264805.0291545186,
+      "independent_value": 264805.0291545188,
+      "abs_diff": 1.7462298274040222e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "reinvestment_assumption_Front-Loaded Automation Project_irr",
+      "engine_value": 0.3184434521365208,
+      "independent_value": 0.31844345213645414,
+      "abs_diff": 6.666889262874065e-14,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "reinvestment_assumption_Front-Loaded Automation Project_roots_len",
+      "engine_value": 1,
+      "independent_value": 1,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "reinvestment_assumption_Front-Loaded Automation Project_root_0",
+      "engine_value": 0.3184434521365208,
+      "independent_value": 0.31844345213645414,
+      "abs_diff": 6.666889262874065e-14,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "reinvestment_assumption_Front-Loaded Automation Project_mirr",
+      "engine_value": 0.211227949960751,
+      "independent_value": 0.211227949960751,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "negative_irr_Underperforming Project (\u20b97.5L total inflows vs \u20b910L outlay)_irr_status",
+      "engine_value": "negative_irr",
+      "independent_value": "negative_irr",
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "negative_irr_Underperforming Project (\u20b97.5L total inflows vs \u20b910L outlay)_npv",
+      "engine_value": -378287.0022539444,
+      "independent_value": -378287.0022539445,
+      "abs_diff": 1.1641532182693481e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "negative_irr_Underperforming Project (\u20b97.5L total inflows vs \u20b910L outlay)_irr",
+      "engine_value": -0.13112314790418053,
+      "independent_value": -0.1311231479041806,
+      "abs_diff": 5.551115123125783e-17,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "negative_irr_Underperforming Project (\u20b97.5L total inflows vs \u20b910L outlay)_roots_len",
+      "engine_value": 1,
+      "independent_value": 1,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "negative_irr_Underperforming Project (\u20b97.5L total inflows vs \u20b910L outlay)_root_0",
+      "engine_value": -0.13112314790418053,
+      "independent_value": -0.1311231479041806,
+      "abs_diff": 5.551115123125783e-17,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "negative_irr_Underperforming Project (\u20b97.5L total inflows vs \u20b910L outlay)_mirr",
+      "engine_value": -0.06116486528927201,
+      "independent_value": -0.06116486528927201,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "npv_irr_ranking_conflict_Option A \u2014 Rapid Payback Automation_irr_status",
+      "engine_value": "single_root",
+      "independent_value": "single_root",
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "npv_irr_ranking_conflict_Option A \u2014 Rapid Payback Automation_npv",
+      "engine_value": 197220.1352366642,
+      "independent_value": 197220.13523666392,
+      "abs_diff": 2.9103830456733704e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "npv_irr_ranking_conflict_Option A \u2014 Rapid Payback Automation_irr",
+      "engine_value": 0.18422257428590527,
+      "independent_value": 0.1842225742859052,
+      "abs_diff": 8.326672684688674e-17,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "npv_irr_ranking_conflict_Option A \u2014 Rapid Payback Automation_roots_len",
+      "engine_value": 1,
+      "independent_value": 1,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "npv_irr_ranking_conflict_Option A \u2014 Rapid Payback Automation_root_0",
+      "engine_value": 0.18422257428590527,
+      "independent_value": 0.1842225742859052,
+      "abs_diff": 8.326672684688674e-17,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "npv_irr_ranking_conflict_Option A \u2014 Rapid Payback Automation_mirr",
+      "engine_value": 0.14623849767283104,
+      "independent_value": 0.14623849767283104,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "npv_irr_ranking_conflict_Option B \u2014 Enterprise Platform Automation_irr_status",
+      "engine_value": "single_root",
+      "independent_value": "single_root",
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "npv_irr_ranking_conflict_Option B \u2014 Enterprise Platform Automation_npv",
+      "engine_value": 247933.8842975204,
+      "independent_value": 247933.88429752004,
+      "abs_diff": 3.4924596548080444e-10,
+      "tolerance": 1e-05,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "npv_irr_ranking_conflict_Option B \u2014 Enterprise Platform Automation_irr",
+      "engine_value": 0.14856420825068556,
+      "independent_value": 0.14856420825059727,
+      "abs_diff": 8.829048603331557e-14,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "npv_irr_ranking_conflict_Option B \u2014 Enterprise Platform Automation_roots_len",
+      "engine_value": 1,
+      "independent_value": 1,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "npv_irr_ranking_conflict_Option B \u2014 Enterprise Platform Automation_root_0",
+      "engine_value": 0.14856420825068556,
+      "independent_value": 0.14856420825059727,
+      "abs_diff": 8.829048603331557e-14,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "npv_irr_ranking_conflict_Option B \u2014 Enterprise Platform Automation_mirr",
+      "engine_value": 0.13522368106650529,
+      "independent_value": 0.13522368106650529,
+      "abs_diff": 0.0,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "IRR_Lab",
+      "metric": "ranking_conflict_crossover_rate",
+      "engine_value": 0.11813111894422651,
+      "independent_value": 0.11813111894422643,
+      "abs_diff": 8.326672684688674e-17,
+      "tolerance": 1e-07,
+      "pass": true
+    },
+    {
+      "section": "MonteCarlo",
+      "metric": "bit_reproducible_mean",
+      "engine_value": 82259.26978429707,
+      "independent_value": 82259.26978429707,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "MonteCarlo",
+      "metric": "bit_reproducible_p50",
+      "engine_value": 80760.57822326361,
+      "independent_value": 80760.57822326361,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "MonteCarlo",
+      "metric": "bit_reproducible_var5",
+      "engine_value": -583680.8465710903,
+      "independent_value": -583680.8465710903,
+      "abs_diff": 0.0,
+      "tolerance": 0.0,
+      "pass": true
+    },
+    {
+      "section": "MonteCarlo",
+      "metric": "mean_npv_convergence",
+      "engine_value": 82259.26978429707,
+      "independent_value": 82761.59469555855,
+      "abs_diff": 502.3249112614867,
+      "tolerance": 16443.387492202564,
+      "pass": true
+    },
+    {
+      "section": "MonteCarlo",
+      "metric": "std_npv_convergence",
+      "engine_value": 406659.6715008779,
+      "independent_value": 411084.6873050641,
+      "abs_diff": 4425.0158041862305,
+      "tolerance": 16443.387492202564,
+      "pass": true
+    },
+    {
+      "section": "MonteCarlo",
+      "metric": "prob_npv_positive_convergence",
+      "engine_value": 0.5801,
+      "independent_value": 0.5715,
+      "abs_diff": 0.008599999999999941,
+      "tolerance": 0.02,
+      "pass": true
+    }
+  ]
+}
