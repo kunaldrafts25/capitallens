@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "capitallens-backend"
+version = "0.1.0"
+description = "CapitalLens — Intelligent Capital Budgeting and Investment Decision Support backend"
+readme = "../README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi>=0.115,<1.0",
+  "uvicorn[standard]>=0.32,<1.0",
+  "pydantic>=2.9,<3.0",
+  "pydantic-settings>=2.6,<3.0",
+  "sqlalchemy>=2.0.35,<3.0",
+  "alembic>=1.14,<2.0",
+  "numpy>=2.1,<3.0",
+  "numpy-financial>=1.0.0,<2.0",
+  "scipy>=1.14,<2.0",
+  "pandas>=2.2,<3.0",
+  "openpyxl>=3.1.5,<4.0",
+  "reportlab>=4.2,<5.0",
+  "matplotlib>=3.9,<4.0",
+  "nbformat>=5.10,<6.0",
+  "ipykernel>=6.29,<7.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<9.0",
+  "pytest-cov>=6.0,<8.0",
+  "hypothesis>=6.115,<7.0",
+  "httpx>=0.27,<1.0",
+  "ruff>=0.8,<1.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["app*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
