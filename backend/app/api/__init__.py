@@ -1,2 +1,1 @@
-﻿"""CapitalLens api package."""
-
+"""CapitalLens api package."""

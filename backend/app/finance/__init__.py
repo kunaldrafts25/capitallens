@@ -1,2 +1,1 @@
-﻿"""CapitalLens finance package."""
-
+"""CapitalLens finance package."""

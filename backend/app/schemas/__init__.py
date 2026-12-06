@@ -1,2 +1,1 @@
-﻿"""CapitalLens schemas package."""
-
+"""CapitalLens schemas package."""

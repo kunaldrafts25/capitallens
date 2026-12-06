@@ -1,2 +1,1 @@
-﻿"""CapitalLens core package."""
-
+"""CapitalLens core package."""

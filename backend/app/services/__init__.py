@@ -1,2 +1,1 @@
-﻿"""CapitalLens services package."""
-
+"""CapitalLens services package."""

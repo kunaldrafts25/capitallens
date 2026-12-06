@@ -1,2 +1,1 @@
-﻿"""CapitalLens models package."""
-
+"""CapitalLens models package."""

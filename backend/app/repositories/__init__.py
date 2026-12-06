@@ -1,2 +1,1 @@
-﻿"""CapitalLens repositories package."""
-
+"""CapitalLens repositories package."""
